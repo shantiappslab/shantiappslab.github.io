@@ -1,0 +1,68 @@
+rules_version = '2';
+
+// Votos de la web de sorteos (plan gratuito Spark). Lo usa sorteos/app.js.
+// - Lectura pública de los contadores (sorteos/{id}.grados).
+// - Votar: solo con cuenta de Google o correo verificado. Un voto por cuenta y sorteo (+1 o -1), guardado en
+//   sorteos/{id}/votos/{uid} en la MISMA operación que suma el contador: si no cuadran, no se guarda nada.
+// - El voto se puede girar (de − a + o al revés): el contador se mueve 2.
+// - El contador del sorteo lo crea el primer voto. Los id son los de sorteos.json (16 caracteres hexadecimales).
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function registrado() {
+      return request.auth != null && request.auth.token.firebase.sign_in_provider != 'anonymous'
+        && request.auth.token.email_verified == true;
+    }
+
+    function voto(id) {
+      return /databases/$(database)/documents/sorteos/$(id)/votos/$(request.auth.uid);
+    }
+
+    function contador(id) {
+      return /databases/$(database)/documents/sorteos/$(id);
+    }
+
+    match /sorteos/{id} {
+      allow read: if true;
+
+      // Primer voto del sorteo: crea el contador con el valor del voto
+      allow create: if registrado() && id.matches('[0-9a-f]{16}')
+        && request.resource.data.keys().hasOnly(['grados'])
+        && !exists(voto(id)) && existsAfter(voto(id))
+        && request.resource.data.grados == getAfter(voto(id)).data.valor;
+
+      // Voto nuevo: suma su valor
+      allow update: if registrado()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['grados'])
+        && !exists(voto(id)) && existsAfter(voto(id))
+        && request.resource.data.grados == resource.data.grados + getAfter(voto(id)).data.valor;
+
+      // Voto girado: se mueve 2
+      allow update: if registrado()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['grados'])
+        && exists(voto(id))
+        && getAfter(voto(id)).data.valor == -get(voto(id)).data.valor
+        && request.resource.data.grados == resource.data.grados + 2 * getAfter(voto(id)).data.valor;
+
+      match /votos/{uid} {
+        // Cada uno puede leer su voto; nadie más
+        allow read: if request.auth != null && request.auth.uid == uid;
+
+        allow create: if registrado() && request.auth.uid == uid
+          && request.resource.data.keys().hasOnly(['valor', 'creado'])
+          && request.resource.data.keys().hasAll(['valor', 'creado'])
+          && request.resource.data.valor in [1, -1]
+          && request.resource.data.creado == request.time
+          && existsAfter(contador(id))
+          && ((!exists(contador(id)) && getAfter(contador(id)).data.grados == request.resource.data.valor)
+              || (exists(contador(id))
+                  && getAfter(contador(id)).data.grados == get(contador(id)).data.grados + request.resource.data.valor));
+
+        allow update: if registrado() && request.auth.uid == uid
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['valor'])
+          && request.resource.data.valor == -resource.data.valor
+          && getAfter(contador(id)).data.grados == get(contador(id)).data.grados + 2 * request.resource.data.valor;
+      }
+    }
+  }
+}
