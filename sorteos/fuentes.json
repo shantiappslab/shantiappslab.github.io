@@ -25,7 +25,9 @@
   "sorteosmania.es",
   "muestrasyregalosgratis.es",
   "muestrasgratisychollos.com",
-  "muestrasgratismamamimada.es"
+  "muestrasgratismamamimada.es",
+  "facesorteos.com",
+  "sortea2.com"
  ],
  "_dominios_excluidos_ayuda": "Redes sociales (no se pueden leer sin su API), otros agregadores de sorteos (no copiamos a la competencia: queremos la fuente original) y el registro notarial (lo lee aparte mantener.py, sin IA)."
 }

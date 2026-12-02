@@ -16,11 +16,14 @@ Lema: **nada se inventa; lo que no se lee en la web oficial, no sale.**
 ## Pasos
 
 1. **Pistas del registro notarial** (primero estas, son las más fiables). Para cada pista `nueva`, busca en internet la
-   página oficial de la promoción en la web de la marca con el nombre de la `empresa` y de la `promocion` (como mucho
-   3 búsquedas por pista).
+   página oficial de la promoción en la web de la marca. Haz **al menos 2 búsquedas distintas** (y como mucho 4) antes de
+   darla por perdida: por ejemplo el nombre de la `promocion` + la marca comercial (no la razón social: «Samsung», no
+   «SAMSUNG ELECTRONICS IBERIA, S.A.»), y la marca + «sorteo» o «promoción» + el premio o el mes.
    - **Nunca abras ni busques en notariado.org** (su robots.txt dice `ai-input=no`). Los datos de la pista ya los tienes.
+   - Cuidado con las promociones del mismo nombre en otros países: la página tiene que ser de España y sus fechas tienen
+     que coincidir con las de la pista (`inicio` y `fin`).
    - Si la encuentras, haz su ficha (paso 3) con `"notario_id": "<id de la pista>"`.
-   - Si no hay página oficial (solo redes sociales, o nada), apunta el id en `pistas_sin_web`.
+   - Si después de esas búsquedas no hay página oficial (solo redes sociales, o nada), apunta el id en `pistas_sin_web`.
 2. **Búsqueda libre**: con las `consultas_busqueda` de `fuentes.json` (añade el mes y el año actuales), busca sorteos y
    concursos **activos y abiertos al público en España**, en la web oficial de la marca o del organizador.
    - Nunca uses los dominios de `dominios_excluidos` (redes sociales y otros agregadores de sorteos): si un agregador
@@ -30,7 +33,8 @@ Lema: **nada se inventa; lo que no se lee en la web oficial, no sale.**
    - `fecha_fin`: último día para participar, `AAAA-MM-DD`. **Si no la encuentras, no hagas la ficha** (apúntala en
      `descartadas`); si viene de una pista notarial, puedes dejarla en `null` y se usa la del registro.
    - `titulo`: titular corto estilo «Sortean un iPhone 17 entre quienes…» (máx. 120 caracteres), con palabras propias.
-   - `requiere_compra`: `true` si hay que comprar algo para participar (ticket, código de producto, pedido mínimo).
+   - `requiere_compra`: `true` si hay que comprar o contratar algo para participar (ticket, código de producto, pedido
+     mínimo, un servicio, hacerse cliente de pago).
    - `requisitos`: en orden, cada uno `{"tipo", "descripcion"}` (descripción ≤ 160 caracteres). Tipos: seguir_cuenta,
      dar_like, comentar, mencionar_amigos, compartir, rellenar_formulario, registro_web, responder_pregunta,
      subir_foto_o_video, codigo_o_ticket_compra, suscribirse_newsletter, otro.
