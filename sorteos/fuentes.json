@@ -1,5 +1,6 @@
 {
  "_ayuda": "Configuración del bot de sorteos. La tarea de IA (INSTRUCCIONES.md) usa las consultas y los dominios excluidos; mantener.py usa registro_notarial; comprueba_fichas.py rechaza las URLs de dominios excluidos.",
+ "pais": "ES",
  "consultas_busqueda": [
   "sorteo gratis España bases legales",
   "concurso marca España participa y gana premio",

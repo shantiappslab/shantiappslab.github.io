@@ -187,6 +187,7 @@ def procesar(borrador, datos, pistas, vistos, hoy, excluidos):
     """Aplica el borrador al estado. Devuelve (publicadas, a_corregir, rechazadas, repetidas) como listas de textos."""
     publicadas, corregir, rechazadas, repetidas = [], [], [], []
     por_url = {s["url"]: s for s in datos["sorteos"]}
+    pais = comun.fuentes().get("pais", "ES")  # de momento, solo España
     huellas = {s["id"] for s in datos["sorteos"]}
 
     fichas = borrador.get("fichas", [])
@@ -227,7 +228,7 @@ def procesar(borrador, datos, pistas, vistos, hoy, excluidos):
 
         sorteo = {"id": h, "url": url, "titulo": ficha["titulo"], "organizador": ficha["organizador"],
                   "premio": ficha["premio"], "fecha_fin": ficha["fecha_fin"], "estado": "activo",
-                  "votos": 0, "origen": "bot", "creado": hoy, "ficha": ficha, "notario": datos_notario(pista)}
+                  "votos": 0, "origen": "bot", "pais": pais, "creado": hoy, "ficha": ficha, "notario": datos_notario(pista)}
         datos["sorteos"].append(sorteo)
         por_url[url] = sorteo
         huellas.add(h)

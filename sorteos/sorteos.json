@@ -44,7 +44,8 @@
     "senales_estafa": [],
     "confianza": "alta"
    },
-   "notario": null
+   "notario": null,
+   "pais": "ES"
   },
   {
    "id": "a11910bdbec00cbf",
@@ -98,7 +99,8 @@
     "senales_estafa": [],
     "confianza": "alta"
    },
-   "notario": null
+   "notario": null,
+   "pais": "ES"
   },
   {
    "id": "acd0db72d30f9cef",
@@ -140,7 +142,8 @@
     "senales_estafa": [],
     "confianza": "alta"
    },
-   "notario": null
+   "notario": null,
+   "pais": "ES"
   },
   {
    "id": "557c720d2d9695be",
@@ -182,7 +185,8 @@
     "senales_estafa": [],
     "confianza": "alta"
    },
-   "notario": null
+   "notario": null,
+   "pais": "ES"
   },
   {
    "id": "8740cfcc64cb347a",
@@ -220,7 +224,8 @@
     "senales_estafa": [],
     "confianza": "media"
    },
-   "notario": null
+   "notario": null,
+   "pais": "ES"
   },
   {
    "id": "3dcb4c8644f4cc63",
@@ -266,7 +271,8 @@
     "senales_estafa": [],
     "confianza": "media"
    },
-   "notario": null
+   "notario": null,
+   "pais": "ES"
   },
   {
    "id": "ad5f67935ee411cc",
@@ -308,7 +314,8 @@
     "senales_estafa": [],
     "confianza": "media"
    },
-   "notario": null
+   "notario": null,
+   "pais": "ES"
   },
   {
    "id": "9d75e811044de62d",
@@ -350,7 +357,8 @@
     "senales_estafa": [],
     "confianza": "media"
    },
-   "notario": null
+   "notario": null,
+   "pais": "ES"
   },
   {
    "id": "39dc8ed4612871d5",
@@ -392,7 +400,8 @@
     "senales_estafa": [],
     "confianza": "alta"
    },
-   "notario": null
+   "notario": null,
+   "pais": "ES"
   }
  ],
  "actualizado": "2026-12-02T16:48:11Z"

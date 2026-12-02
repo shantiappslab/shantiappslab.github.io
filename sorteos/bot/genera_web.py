@@ -322,7 +322,8 @@ def limpiar(slugs_vivos):
 
 def main():
     cfg = comun.leer(RUTA_WEB, {})
-    sorteos = comun.leer(comun.RUTA_SORTEOS, {"sorteos": []})["sorteos"]
+    pais = cfg.get("pais", "ES")
+    sorteos = [s for s in comun.leer(comun.RUTA_SORTEOS, {"sorteos": []})["sorteos"] if s.get("pais", "ES") == pais]
     hoy = comun.hoy()
     escribir("index.html", portada(cfg, sorteos, hoy))
     escribir("sin-compra/index.html", portada(cfg, sorteos, hoy, sin_compra=True))
