@@ -38,5 +38,25 @@
   "fecha": "2026-12-02",
   "resultado": "rechazado",
   "motivo": "no tiene fecha de fin: sin fecha de fin no se publica (no se inventa)"
+ },
+ "https://www.gng.es/noticias-gng/ofertas-y-promociones/sorteo-navidad-gng-2026.html": {
+  "fecha": "2026-12-02",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://cestasdenavidad.froiz.com/": {
+  "fecha": "2026-12-02",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://gameplusblog.es/bases-legales-sorteos-de-navidad-en-redes-sociales-game-stores-iberia-sl/": {
+  "fecha": "2026-12-02",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://blog.supermercadosmas.com/sorteo-aceite-carbonell-diciembre/": {
+  "fecha": "2026-12-02",
+  "resultado": "descartado",
+  "motivo": "no se pudo abrir (403); además requiere compra"
  }
 }

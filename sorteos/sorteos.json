@@ -267,7 +267,133 @@
     "confianza": "media"
    },
    "notario": null
+  },
+  {
+   "id": "ad5f67935ee411cc",
+   "url": "https://www.gng.es/noticias-gng/ofertas-y-promociones/sorteo-navidad-gng-2026.html",
+   "titulo": "GnG sortea un iPad con Apple Pencil entre quienes respondan su encuesta",
+   "organizador": "GnG (talleres)",
+   "premio": "iPad A16 Wi-Fi de 128 GB con Apple Pencil USB-C",
+   "fecha_fin": "2026-12-31",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "creado": "2026-12-02",
+   "ficha": {
+    "url": "https://www.gng.es/noticias-gng/ofertas-y-promociones/sorteo-navidad-gng-2026.html",
+    "titulo": "GnG sortea un iPad con Apple Pencil entre quienes respondan su encuesta",
+    "organizador": "GnG (talleres)",
+    "premio": "iPad A16 Wi-Fi de 128 GB con Apple Pencil USB-C",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-11-01",
+    "fecha_fin": "2026-12-31",
+    "ambito": "España (cupón en talleres de Euskadi o Cantabria)",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "codigo_o_ticket_compra",
+      "descripcion": "Conseguir un cupón con código en un taller GnG (basta presupuesto, albarán o factura previa)"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Entrar en el formulario, poner el código, responder la encuesta y aceptar las bases"
+     }
+    ],
+    "url_participacion": "https://www.gng.es/noticias-gng/ofertas-y-promociones/ofertas-diciembre-2026.html",
+    "url_bases_legales": "https://www.gng.es/noticias-gng/ofertas-y-promociones/sorteo-navidad-gng-2026.html",
+    "categoria": "tecnologia",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  },
+  {
+   "id": "9d75e811044de62d",
+   "url": "https://cestasdenavidad.froiz.com/",
+   "titulo": "Froiz sortea 1.000 cestas de Navidad entre sus clientes",
+   "organizador": "Froiz Supermercados",
+   "premio": "1.000 cestas de Navidad de unos 20 productos (jamón, vino, cava, turrón...)",
+   "fecha_fin": "2026-12-16",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "creado": "2026-12-02",
+   "ficha": {
+    "url": "https://cestasdenavidad.froiz.com/",
+    "titulo": "Froiz sortea 1.000 cestas de Navidad entre sus clientes",
+    "organizador": "Froiz Supermercados",
+    "premio": "1.000 cestas de Navidad de unos 20 productos (jamón, vino, cava, turrón...)",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1000,
+    "fecha_inicio": null,
+    "fecha_fin": "2026-12-16",
+    "ambito": "Tiendas adheridas de Galicia, Castilla-La Mancha, Castilla y León y Madrid",
+    "edad_minima": null,
+    "requiere_compra": true,
+    "requisitos": [
+     {
+      "tipo": "codigo_o_ticket_compra",
+      "descripcion": "Comprar 15 € o más en un Froiz adherido y conservar el código del ticket"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Introducir el código y rellenar el formulario en la web de la promoción"
+     }
+    ],
+    "url_participacion": "https://cestasdenavidad.froiz.com",
+    "url_bases_legales": "https://www.promo-highco.com/mydatastats/2026_Bases_Legales_Cestas_Navidad.pdf",
+    "categoria": "alimentacion",
+    "esfuerzo": "medio",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  },
+  {
+   "id": "39dc8ed4612871d5",
+   "url": "https://gameplusblog.es/bases-legales-sorteos-de-navidad-en-redes-sociales-game-stores-iberia-sl/",
+   "titulo": "GAME sortea cada semana un premio gaming entre sus seguidores",
+   "organizador": "GAME Stores Iberia, S.L.U.",
+   "premio": "Un premio semanal (software, hardware, merchandising, PC gaming o tarjeta regalo GAME)",
+   "fecha_fin": "2027-01-17",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "creado": "2026-12-02",
+   "ficha": {
+    "url": "https://gameplusblog.es/bases-legales-sorteos-de-navidad-en-redes-sociales-game-stores-iberia-sl/",
+    "titulo": "GAME sortea cada semana un premio gaming entre sus seguidores",
+    "organizador": "GAME Stores Iberia, S.L.U.",
+    "premio": "Un premio semanal (software, hardware, merchandising, PC gaming o tarjeta regalo GAME)",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-12-01",
+    "fecha_fin": "2027-01-17",
+    "ambito": "España (incluye Canarias, Baleares, Ceuta y Melilla)",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "seguir_cuenta",
+      "descripcion": "Seguir las cuentas oficiales de GAME en Instagram y/o TikTok"
+     },
+     {
+      "tipo": "comentar",
+      "descripcion": "Comentar la publicación mencionando a otra cuenta"
+     }
+    ],
+    "url_participacion": null,
+    "url_bases_legales": "https://gameplusblog.es/bases-legales-sorteos-de-navidad-en-redes-sociales-game-stores-iberia-sl/",
+    "categoria": "tecnologia",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-02T16:46:50Z"
+ "actualizado": "2026-12-02T16:48:11Z"
 }
