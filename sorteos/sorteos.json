@@ -1,0 +1,273 @@
+{
+ "sorteos": [
+  {
+   "id": "59ed77a9fc43dbe6",
+   "url": "https://www.bigibai.com/bases-legales",
+   "titulo": "Big Ibai sortea 24 premios entre quienes registren su calendario de Adviento",
+   "organizador": "Salad Brands (Big Ibai)",
+   "premio": "24 premios, uno por cada casilla del calendario (equipamiento, drops, planes y experiencias)",
+   "fecha_fin": "2026-12-23",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "creado": "2026-12-02",
+   "ficha": {
+    "url": "https://www.bigibai.com/bases-legales",
+    "titulo": "Big Ibai sortea 24 premios entre quienes registren su calendario de Adviento",
+    "organizador": "Salad Brands (Big Ibai)",
+    "premio": "24 premios, uno por cada casilla del calendario (equipamiento, drops, planes y experiencias)",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 24,
+    "fecha_inicio": "2026-10-22",
+    "fecha_fin": "2026-12-23",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": true,
+    "requisitos": [
+     {
+      "tipo": "codigo_o_ticket_compra",
+      "descripcion": "Comprar el Calendario de Adviento Big Ibai 2026 (Carrefour, El Corte Inglés, Alcampo, Lidl, Eroski, Caprabo, Vegalsa, Consum o Gadisa)"
+     },
+     {
+      "tipo": "registro_web",
+      "descripcion": "Registrarse en bigibai.com"
+     },
+     {
+      "tipo": "codigo_o_ticket_compra",
+      "descripcion": "Validar el código de la parte trasera del calendario (o escanear el QR)"
+     }
+    ],
+    "url_participacion": "https://www.bigibai.com/#como-participar",
+    "url_bases_legales": "https://www.bigibai.com/bases-legales",
+    "categoria": "experiencias",
+    "esfuerzo": "medio",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "a11910bdbec00cbf",
+   "url": "https://carmencita.com/noticias-carmencita/bases-legales-sorteo-10-packs-amigo-invisible/",
+   "titulo": "Carmencita sortea 10 packs de especias del Amigo Invisible en Instagram",
+   "organizador": "Carmencita (Jesús Navarro, S.A.U.)",
+   "premio": "1 pack del Amigo Invisible para cada una de las 10 personas ganadoras",
+   "fecha_fin": "2026-12-09",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "creado": "2026-12-02",
+   "ficha": {
+    "url": "https://carmencita.com/noticias-carmencita/bases-legales-sorteo-10-packs-amigo-invisible/",
+    "titulo": "Carmencita sortea 10 packs de especias del Amigo Invisible en Instagram",
+    "organizador": "Carmencita (Jesús Navarro, S.A.U.)",
+    "premio": "1 pack del Amigo Invisible para cada una de las 10 personas ganadoras",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 10,
+    "fecha_inicio": "2026-12-02",
+    "fecha_fin": "2026-12-09",
+    "ambito": "España (sin Canarias)",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "seguir_cuenta",
+      "descripcion": "Seguir a @carmencita_especias en Instagram"
+     },
+     {
+      "tipo": "dar_like",
+      "descripcion": "Dar «Me gusta» al post del sorteo"
+     },
+     {
+      "tipo": "comentar",
+      "descripcion": "Comentar cuál de los dos packs prefieres y por qué"
+     },
+     {
+      "tipo": "mencionar_amigos",
+      "descripcion": "Mencionar al menos a una persona"
+     },
+     {
+      "tipo": "compartir",
+      "descripcion": "Opcional: compartir en stories para una participación extra"
+     }
+    ],
+    "url_participacion": null,
+    "url_bases_legales": "https://carmencita.com/noticias-carmencita/bases-legales-sorteo-10-packs-amigo-invisible/",
+    "categoria": "alimentacion",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "acd0db72d30f9cef",
+   "url": "https://gameplusblog.es/bases-legales-sorteo-japan-sound-quest/",
+   "titulo": "GAME sortea una entrada doble para Japan Sound Quest entre sus socios",
+   "organizador": "GAME Stores Iberia",
+   "premio": "Entrada doble para Japan Sound Quest (18 dic, Roig Arena, Valencia) y un Meet & Greet para socios Premium",
+   "fecha_fin": "2026-12-13",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "creado": "2026-12-02",
+   "ficha": {
+    "url": "https://gameplusblog.es/bases-legales-sorteo-japan-sound-quest/",
+    "titulo": "GAME sortea una entrada doble para Japan Sound Quest entre sus socios",
+    "organizador": "GAME Stores Iberia",
+    "premio": "Entrada doble para Japan Sound Quest (18 dic, Roig Arena, Valencia) y un Meet & Greet para socios Premium",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 2,
+    "fecha_inicio": "2026-12-02",
+    "fecha_fin": "2026-12-13",
+    "ambito": "España",
+    "edad_minima": null,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser socio de GAME"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Inscribirse en el sorteo desde el Área de Socios"
+     }
+    ],
+    "url_participacion": null,
+    "url_bases_legales": "https://gameplusblog.es/bases-legales-sorteo-japan-sound-quest/",
+    "categoria": "experiencias",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "557c720d2d9695be",
+   "url": "https://www.suchard.es/",
+   "titulo": "Suchard reparte 100.000 € y 50 premios de 1.000 € con sus tabletas de turrón",
+   "organizador": "Suchard",
+   "premio": "1 premio de 100.000 € y 50 premios de 1.000 € (brutos)",
+   "fecha_fin": "2027-01-06",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "creado": "2026-12-02",
+   "ficha": {
+    "url": "https://www.suchard.es/",
+    "titulo": "Suchard reparte 100.000 € y 50 premios de 1.000 € con sus tabletas de turrón",
+    "organizador": "Suchard",
+    "premio": "1 premio de 100.000 € y 50 premios de 1.000 € (brutos)",
+    "valor_estimado_eur": 150000.0,
+    "numero_ganadores": 51,
+    "fecha_inicio": "2026-09-01",
+    "fecha_fin": "2027-01-06",
+    "ambito": "España (incluye Canarias, Baleares, Ceuta y Melilla)",
+    "edad_minima": 18,
+    "requiere_compra": true,
+    "requisitos": [
+     {
+      "tipo": "codigo_o_ticket_compra",
+      "descripcion": "Comprar una tableta de turrón Suchard de chocolate crujiente clásico con la promoción impresa"
+     },
+     {
+      "tipo": "otro",
+      "descripcion": "Guardar el envoltorio: su número y serie son la participación (resultados el 7 de enero)"
+     }
+    ],
+    "url_participacion": "https://www.suchard.es/#comoparticipar",
+    "url_bases_legales": null,
+    "categoria": "dinero",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "8740cfcc64cb347a",
+   "url": "https://www.mercavila.com/sorteo-especial-cesta-de-navidad-2026-de-mercavila/",
+   "titulo": "Mercavila sortea una cesta de Navidad gourmet con paleta entre sus pedidos online",
+   "organizador": "Mercavila",
+   "premio": "Cesta de Navidad gourmet en baúl (vinos, paleta, ibéricos, quesos, turrones…)",
+   "fecha_fin": "2026-12-21",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "creado": "2026-12-02",
+   "ficha": {
+    "url": "https://www.mercavila.com/sorteo-especial-cesta-de-navidad-2026-de-mercavila/",
+    "titulo": "Mercavila sortea una cesta de Navidad gourmet con paleta entre sus pedidos online",
+    "organizador": "Mercavila",
+    "premio": "Cesta de Navidad gourmet en baúl (vinos, paleta, ibéricos, quesos, turrones…)",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": null,
+    "fecha_fin": "2026-12-21",
+    "ambito": "No especificado",
+    "edad_minima": null,
+    "requiere_compra": true,
+    "requisitos": [
+     {
+      "tipo": "codigo_o_ticket_compra",
+      "descripcion": "Hacer un pedido en su tienda online: 1 participación (<50 €), 2 (50–99,99 €), 3 (100 € o más)"
+     }
+    ],
+    "url_participacion": "https://www.mercavila.com/sorteo-especial-cesta-de-navidad-2026-de-mercavila/",
+    "url_bases_legales": null,
+    "categoria": "alimentacion",
+    "esfuerzo": "medio",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  },
+  {
+   "id": "3dcb4c8644f4cc63",
+   "url": "https://www.promo.royalcontigo.com/main/",
+   "titulo": "Royal sortea 23 Thermomix entre quienes suban el ticket de un producto Royal",
+   "organizador": "Royal (Mondelēz International)",
+   "premio": "23 Thermomix",
+   "fecha_fin": "2026-12-31",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "creado": "2026-12-02",
+   "ficha": {
+    "url": "https://www.promo.royalcontigo.com/main/",
+    "titulo": "Royal sortea 23 Thermomix entre quienes suban el ticket de un producto Royal",
+    "organizador": "Royal (Mondelēz International)",
+    "premio": "23 Thermomix",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 23,
+    "fecha_inicio": "2026-01-16",
+    "fecha_fin": "2026-12-31",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": true,
+    "requisitos": [
+     {
+      "tipo": "codigo_o_ticket_compra",
+      "descripcion": "Comprar cualquier producto Royal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Rellenar el formulario con tus datos"
+     },
+     {
+      "tipo": "subir_foto_o_video",
+      "descripcion": "Subir una foto del ticket (se puede participar una vez al día)"
+     }
+    ],
+    "url_participacion": "https://www.promo.royalcontigo.com/main/#formulario",
+    "url_bases_legales": "https://www.promo.royalcontigo.com/main/bbll",
+    "categoria": "hogar",
+    "esfuerzo": "medio",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  }
+ ],
+ "actualizado": "2026-12-02T16:42:35Z"
+}

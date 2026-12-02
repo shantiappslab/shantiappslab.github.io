@@ -1,0 +1,31 @@
+{
+ "_ayuda": "Configuración del bot de sorteos. La tarea de IA (INSTRUCCIONES.md) usa las consultas y los dominios excluidos; mantener.py usa registro_notarial; comprueba_fichas.py rechaza las URLs de dominios excluidos.",
+ "consultas_busqueda": [
+  "sorteo gratis España bases legales",
+  "concurso marca España participa y gana premio",
+  "promoción sorteo supermercado España gana",
+  "sorteo navidad marca España participa gratis",
+  "\"bases legales\" sorteo España premio"
+ ],
+ "registro_notarial": true,
+ "fichas_por_dia": 20,
+ "dominios_excluidos": [
+  "notariado.org",
+  "instagram.com",
+  "facebook.com",
+  "tiktok.com",
+  "x.com",
+  "twitter.com",
+  "youtube.com",
+  "mitspiel.es",
+  "sorteoradar.com",
+  "sorteosespana.es",
+  "sorteoo.com",
+  "ganasorteos.es",
+  "sorteosmania.es",
+  "muestrasyregalosgratis.es",
+  "muestrasgratisychollos.com",
+  "muestrasgratismamamimada.es"
+ ],
+ "_dominios_excluidos_ayuda": "Redes sociales (no se pueden leer sin su API), otros agregadores de sorteos (no copiamos a la competencia: queremos la fuente original) y el registro notarial (lo lee aparte mantener.py, sin IA)."
+}

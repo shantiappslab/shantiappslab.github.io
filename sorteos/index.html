@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sorteometro · vista previa</title>
+<style>
+  :root { --naranja:#f2620f; --fondo:#eef0f3; --texto:#1d2430; --suave:#6b7380; --borde:#dde1e7; --rojo:#d93025; --verde:#1e8e3e; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--fondo); color:var(--texto); }
+  header { background:#20252d; color:#fff; padding:14px 20px; display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+  header h1 { font-size:20px; margin:0; } header h1 span { color:var(--naranja); }
+  header input { flex:1; min-width:200px; max-width:420px; padding:9px 12px; border-radius:20px; border:0; font-size:14px; }
+  nav { background:#fff; border-bottom:1px solid var(--borde); padding:0 20px; display:flex; gap:4px; }
+  nav button { background:none; border:0; padding:12px 14px; font-size:14px; font-weight:600; color:var(--suave); cursor:pointer; border-bottom:3px solid transparent; }
+  nav button.activo { color:var(--naranja); border-bottom-color:var(--naranja); }
+  main { max-width:860px; margin:18px auto; padding:0 12px; display:flex; flex-direction:column; gap:12px; }
+  .tarjeta { background:#fff; border:1px solid var(--borde); border-radius:10px; padding:14px 16px; display:grid; grid-template-columns:64px minmax(0,1fr); gap:14px; overflow-wrap:anywhere; }
+  .tarjeta.finalizado { opacity:.55; filter:grayscale(1); }
+  .icono { width:64px; height:64px; border-radius:8px; background:#fff3ea; display:flex; align-items:center; justify-content:center; font-size:30px; }
+  .fila1 { display:flex; align-items:center; gap:8px; flex-wrap:wrap; font-size:12px; color:var(--suave); }
+  .temp { display:inline-flex; align-items:center; border:1px solid var(--borde); border-radius:16px; overflow:hidden; font-weight:700; color:var(--naranja); }
+  .temp button { border:0; background:none; padding:3px 8px; cursor:pointer; color:var(--suave); font-size:14px; }
+  .temp b { padding:0 4px; min-width:38px; text-align:center; }
+  h2 { font-size:17px; margin:6px 0 4px; line-height:1.3; }
+  .premio { font-weight:600; color:var(--verde); margin-bottom:6px; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; margin:8px 0; }
+  .chip { font-size:12px; background:#f1f3f6; border-radius:12px; padding:3px 9px; }
+  .verificado { font-size:12px; background:#e6f4ea; color:var(--verde); border-radius:12px; padding:3px 9px; font-weight:600; }
+  .aviso { font-size:12px; background:#fdecea; color:var(--rojo); border-radius:12px; padding:3px 9px; font-weight:600; }
+  .pie { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; font-size:13px; color:var(--suave); }
+  .urgente { color:var(--rojo); font-weight:700; }
+  .boton { background:var(--naranja); color:#fff; text-decoration:none; padding:8px 14px; border-radius:18px; font-weight:700; font-size:13px; }
+  .vacio { text-align:center; color:var(--suave); padding:40px; }
+  a.fuente { color:var(--suave); }
+  .nota { text-align:center; color:var(--suave); font-size:12px; padding:0 12px 30px; }
+</style>
+</head>
+<body>
+<header><h1>Sorteo<span>metro</span> <small style="font-weight:400;opacity:.7">· vista previa del bot</small></h1>
+  <input id="buscar" type="search" placeholder="Buscar premio, marca…"></header>
+<nav>
+  <button data-vista="activos" class="activo">Activos</button>
+  <button data-vista="pronto">Terminan pronto</button>
+  <button data-vista="finalizados">Finalizados</button>
+</nav>
+<main id="lista"><div class="vacio">Cargando…</div></main>
+<p class="nota" id="nota"></p>
+<script>
+const HOY = new Date().toLocaleDateString("sv-SE");  // AAAA-MM-DD en la hora local
+let sorteos = [];
+const ICONOS = {tecnologia:"📱",viajes:"✈️",alimentacion:"🛒",belleza:"💄",hogar:"🏠",moda:"👕",dinero:"💶",experiencias:"🎟️",motor:"🚗",infantil:"🧸",deporte:"⚽",otros:"🎁"};
+const REQ = {seguir_cuenta:"Seguir cuenta",dar_like:"Dar like",comentar:"Comentar",mencionar_amigos:"Mencionar amigos",compartir:"Compartir",rellenar_formulario:"Formulario",registro_web:"Registro",responder_pregunta:"Responder pregunta",subir_foto_o_video:"Subir foto/vídeo",codigo_o_ticket_compra:"Ticket de compra",suscribirse_newsletter:"Newsletter",otro:"Otro"};
+const ESFUERZO = {muy_bajo:"Esfuerzo muy bajo",bajo:"Esfuerzo bajo",medio:"Esfuerzo medio",alto:"Esfuerzo alto"};
+let vista = "activos";
+
+function dias(fecha) { return fecha ? Math.round((new Date(fecha) - new Date(HOY)) / 86400000) : null; }
+function urlSegura(u) { try { const p = new URL(u); return /^https?:$/.test(p.protocol) ? p.href : null; } catch { return null; } }
+function el(tag, cls, texto) { const e = document.createElement(tag); if (cls) e.className = cls; if (texto != null) e.textContent = texto; return e; }
+
+function tarjeta(s) {
+  const f = s.ficha, d = dias(s.fecha_fin), fin = s.estado === "finalizado";
+  const t = el("article", "tarjeta" + (fin ? " finalizado" : ""));
+  t.append(el("div", "icono", ICONOS[f.categoria] || "🎁"));
+  const c = el("div");
+  const fila1 = el("div", "fila1");
+  const temp = el("span", "temp");
+  const menos = el("button", null, "−"), mas = el("button", null, "+"), grados = el("b", null, s.votos + "°");
+  menos.onclick = () => { s.votos -= 1; grados.textContent = s.votos + "°"; };
+  mas.onclick = () => { s.votos += 1; grados.textContent = s.votos + "°"; };
+  temp.append(menos, grados, mas);
+  fila1.append(temp, el("span", null, f.organizador + " · " + f.ambito));
+  c.append(fila1, el("h2", null, f.titulo), el("div", "premio", "🎁 " + f.premio + (f.valor_estimado_eur ? " · ~" + Math.round(f.valor_estimado_eur) + " €" : "")));
+  const chips = el("div", "chips");
+  if (s.notario) {
+    const v = el("span", "verificado", "✓ Bases ante notario");
+    v.title = "Notario: " + s.notario.notario + " · Protocolo nº " + s.notario.protocolo + " (" + s.notario.fecha_protocolo + ") · " + s.notario.colegio;
+    chips.append(v);
+  }
+  f.requisitos.forEach(r => { const ch = el("span", "chip", REQ[r.tipo] || r.tipo); ch.title = r.descripcion; chips.append(ch); });
+  chips.append(el("span", "chip", ESFUERZO[f.esfuerzo]));
+  if (f.requiere_compra) chips.append(el("span", "aviso", "Requiere compra"));
+  if (f.senales_estafa.length) { const a = el("span", "aviso", "⚠ Revisar"); a.title = f.senales_estafa.join("\n"); chips.append(a); }
+  if (f.confianza === "baja") chips.append(el("span", "aviso", "Datos poco fiables"));
+  c.append(chips);
+  const pie = el("div", "pie");
+  const cuando = fin ? el("span", null, "Finalizado el " + s.fecha_fin)
+    : d == null ? el("span", null, "Sin fecha de fin")
+    : el("span", d <= 2 ? "urgente" : null, d === 0 ? "¡Termina hoy!" : "Termina en " + d + (d === 1 ? " día" : " días") + " (" + s.fecha_fin + ")");
+  const izq = el("span"); izq.append(cuando);
+  const bases = urlSegura(f.url_bases_legales);
+  if (bases) { const b = el("a", "fuente", "Bases legales"); b.href = bases; b.target = "_blank"; b.rel = "noopener"; izq.append(" · ", b); }
+  pie.append(izq);
+  const destino = urlSegura(f.url_participacion) || urlSegura(s.url);
+  if (destino && !fin && !f.senales_estafa.length) { const b = el("a", "boton", "Ir al sorteo ↗"); b.href = destino; b.target = "_blank"; b.rel = "noopener"; pie.append(b); }
+  c.append(pie);
+  t.append(c);
+  return t;
+}
+
+function pintar() {
+  const q = document.getElementById("buscar").value.toLowerCase();
+  let lista = sorteos.filter(s => (s.titulo + " " + s.premio + " " + s.organizador).toLowerCase().includes(q));
+  if (vista === "finalizados") lista = lista.filter(s => s.estado === "finalizado").sort((a, b) => (b.fecha_fin || "").localeCompare(a.fecha_fin || ""));
+  else {
+    lista = lista.filter(s => s.estado === "activo");
+    if (vista === "pronto") lista = lista.filter(s => { const d = dias(s.fecha_fin); return d != null && d <= 7; });
+    lista.sort((a, b) => b.votos - a.votos || (a.fecha_fin || "9999").localeCompare(b.fecha_fin || "9999"));
+  }
+  const main = document.getElementById("lista");
+  main.replaceChildren(...(lista.length ? lista.map(tarjeta) : [el("div", "vacio", "No hay sorteos en esta vista.")]));
+}
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav button").forEach(x => x.classList.remove("activo"));
+  b.classList.add("activo"); vista = b.dataset.vista; pintar();
+});
+document.getElementById("buscar").oninput = pintar;
+fetch("sorteos.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
+  sorteos = d.sorteos;
+  document.getElementById("nota").textContent = "Datos recogidos automáticamente de las webs oficiales de cada sorteo. Comprueba siempre las bases antes de participar. Actualizado: " + new Date(d.actualizado).toLocaleString("es-ES");
+  pintar();
+}).catch(() => { document.getElementById("lista").replaceChildren(el("div", "vacio", "No se han podido cargar los sorteos.")); });
+</script>
+</body>
+</html>
