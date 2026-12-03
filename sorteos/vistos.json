@@ -58,5 +58,70 @@
   "fecha": "2026-12-02",
   "resultado": "descartado",
   "motivo": "no se pudo abrir (403); además requiere compra"
+ },
+ "https://www.consumer.es/?p=617843": {
+  "fecha": "2026-12-03",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/vive-fiestas-resonancias-navidad-auditorio-nacional/1_2271.html": {
+  "fecha": "2026-12-03",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/vive-experiencia-habla-seleccion-bodega-degustacion-exclusiva/1_2208.html": {
+  "fecha": "2026-12-03",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.civitatis.com/blog/?p=162067": {
+  "fecha": "2026-12-03",
+  "resultado": "descartado",
+  "motivo": "sorteo ya terminado (agosto 2026)"
+ },
+ "https://www.civitatis.com/blog/?p=157163": {
+  "fecha": "2026-12-03",
+  "resultado": "descartado",
+  "motivo": "sorteo ya terminado (mayo 2026)"
+ },
+ "https://www.coca-cola.com/es/es/legal/bases-legales-promocion-destiny": {
+  "fecha": "2026-12-03",
+  "resultado": "descartado",
+  "motivo": "promoción terminada en 2024"
+ },
+ "https://www.elespanol.com/zona_n/sorteos/navidades-magia-espera-puy-du-fou-espana/1_2249.html": {
+  "fecha": "2026-12-03",
+  "resultado": "descartado",
+  "motivo": "bases dicen 2-15 noviembre 2026: ya terminado"
+ },
+ "https://www.elespanol.com/zona_n/sorteos/participa-hazte-kodak-charmera-tarjeta-memoria-123tintaes/1_2254.html": {
+  "fecha": "2026-12-03",
+  "resultado": "descartado",
+  "motivo": "terminó el 30 de noviembre de 2026"
+ },
+ "https://www.lowi.es/bases-legales-lowi-sorteos-lowipedrea-dic25/": {
+  "fecha": "2026-12-03",
+  "resultado": "descartado",
+  "motivo": "no es un sorteo (oferta comercial) y es de 2025"
+ },
+ "https://www.lacoste.com/es/fw26-padel-sorteo.html": {
+  "fecha": "2026-12-03",
+  "resultado": "descartado",
+  "motivo": "no se pudo abrir (403)"
+ },
+ "https://www.viena.es/es/concurs/participa": {
+  "fecha": "2026-12-03",
+  "resultado": "descartado",
+  "motivo": "no se pudo abrir (403)"
+ },
+ "https://www.repsol.es/duplica-tu-saldo-waylet/": {
+  "fecha": "2026-12-03",
+  "resultado": "descartado",
+  "motivo": "no se pudo abrir (418); promoción de saldo con compra, no sorteo"
+ },
+ "https://www.digimobil.es/bases/sorteo-viaje-rayo-vallecano": {
+  "fecha": "2026-12-03",
+  "resultado": "descartado",
+  "motivo": "PDF ilegible y bases de abril 2026"
  }
 }

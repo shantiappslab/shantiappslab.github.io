@@ -402,7 +402,148 @@
    },
    "notario": null,
    "pais": "ES"
+  },
+  {
+   "id": "30ba7c9a9c3ed49f",
+   "url": "https://www.consumer.es/?p=617843",
+   "titulo": "Sortean un lote navideño de productos Eroski Consumer entre quienes participen en Instagram",
+   "organizador": "Fundación EROSKI (Eroski Consumer)",
+   "premio": "Lote de productos navideños: piquillos, espárragos, alcachofas, bonito, aceite, queso Idiazabal, foie y tejas de chocolate",
+   "fecha_fin": "2026-12-21",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-03",
+   "ficha": {
+    "url": "https://www.consumer.es/?p=617843",
+    "titulo": "Sortean un lote navideño de productos Eroski Consumer entre quienes participen en Instagram",
+    "organizador": "Fundación EROSKI (Eroski Consumer)",
+    "premio": "Lote de productos navideños: piquillos, espárragos, alcachofas, bonito, aceite, queso Idiazabal, foie y tejas de chocolate",
+    "valor_estimado_eur": 60.0,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-12-07",
+    "fecha_fin": "2026-12-21",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "seguir_cuenta",
+      "descripcion": "Seguir el perfil de Eroski Consumer en Instagram"
+     },
+     {
+      "tipo": "dar_like",
+      "descripcion": "Dar like y repost a la publicación del sorteo"
+     },
+     {
+      "tipo": "mencionar_amigos",
+      "descripcion": "Etiquetar en los comentarios al menos a 3 amigos"
+     }
+    ],
+    "url_participacion": null,
+    "url_bases_legales": "https://www.consumer.es/?p=617843",
+    "categoria": "alimentacion",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "2547ca7951c8d9d3",
+   "url": "https://www.elespanol.com/zona_n/sorteos/vive-fiestas-resonancias-navidad-auditorio-nacional/1_2271.html",
+   "titulo": "Sortean 3 experiencias dobles para el concierto Resonancias de Navidad en el Auditorio Nacional",
+   "organizador": "El León de El Español Publicaciones, S.A.",
+   "premio": "3 experiencias dobles para el concierto del 21 de diciembre de 2026 a las 19:30 en el Auditorio Nacional de Música",
+   "fecha_fin": "2026-12-17",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-03",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/vive-fiestas-resonancias-navidad-auditorio-nacional/1_2271.html",
+    "titulo": "Sortean 3 experiencias dobles para el concierto Resonancias de Navidad en el Auditorio Nacional",
+    "organizador": "El León de El Español Publicaciones, S.A.",
+    "premio": "3 experiencias dobles para el concierto del 21 de diciembre de 2026 a las 19:30 en el Auditorio Nacional de Música",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 3,
+    "fecha_inicio": "2026-11-16",
+    "fecha_fin": "2026-12-17",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/vive-fiestas-resonancias-navidad-auditorio-nacional/1_2271.html",
+    "url_bases_legales": null,
+    "categoria": "experiencias",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  },
+  {
+   "id": "dfb009513c6c6ea3",
+   "url": "https://www.elespanol.com/zona_n/sorteos/vive-experiencia-habla-seleccion-bodega-degustacion-exclusiva/1_2208.html",
+   "titulo": "Sortean una visita con cata para dos personas en las Bodegas HABLA de Trujillo",
+   "organizador": "El León de El Español Publicaciones, S.A.",
+   "premio": "Bono para dos personas: visita guiada a bodega y viñedos y cata de tres vinos con tapas, válido 1 año",
+   "fecha_fin": "2026-12-18",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-03",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/vive-experiencia-habla-seleccion-bodega-degustacion-exclusiva/1_2208.html",
+    "titulo": "Sortean una visita con cata para dos personas en las Bodegas HABLA de Trujillo",
+    "organizador": "El León de El Español Publicaciones, S.A.",
+    "premio": "Bono para dos personas: visita guiada a bodega y viñedos y cata de tres vinos con tapas, válido 1 año",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": null,
+    "fecha_fin": "2026-12-18",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/vive-experiencia-habla-seleccion-bodega-degustacion-exclusiva/1_2208.html",
+    "url_bases_legales": null,
+    "categoria": "experiencias",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-02T16:48:11Z"
+ "actualizado": "2026-12-03T07:11:36Z"
 }
