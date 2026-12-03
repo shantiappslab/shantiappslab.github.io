@@ -36,6 +36,33 @@ REQUISITOS = {"seguir_cuenta": "Seguir cuenta", "dar_like": "Dar like", "comenta
               "suscribirse_newsletter": "Newsletter", "otro": "Otro"}
 ESFUERZO = {"muy_bajo": "Esfuerzo muy bajo", "bajo": "Esfuerzo bajo", "medio": "Esfuerzo medio",
             "alto": "Esfuerzo alto"}
+# Páginas por categoría (/sorteos/<categoria>/): nombre corto, título para buscadores y una frase propia de cada una.
+CATEGORIAS_WEB = {
+    "tecnologia": ("Tecnología", "Sorteos de tecnología: móviles, consolas y gadgets",
+                   "Sorteos de móviles, consolas, portátiles, auriculares y otros aparatos que regalan marcas y tiendas en España."),
+    "viajes": ("Viajes", "Sorteos de viajes: gana un viaje gratis",
+               "Sorteos y concursos en los que se gana un viaje, una escapada o noches de hotel en España y fuera."),
+    "alimentacion": ("Comida", "Sorteos de comida y supermercados: cestas y lotes",
+                     "Sorteos de cestas, lotes de productos y compras gratis de supermercados y marcas de alimentación."),
+    "belleza": ("Belleza", "Sorteos de belleza y cosmética",
+                "Sorteos de cosmética, perfumes, maquillaje y cuidado personal de marcas y perfumerías."),
+    "hogar": ("Hogar", "Sorteos para el hogar: electrodomésticos y muebles",
+              "Sorteos de electrodomésticos, robots de cocina, muebles y cosas para casa."),
+    "moda": ("Moda", "Sorteos de moda: ropa, zapatillas y accesorios",
+             "Sorteos de ropa, zapatillas, bolsos, relojes y tarjetas regalo de tiendas de moda."),
+    "dinero": ("Dinero", "Sorteos de dinero y tarjetas regalo",
+               "Sorteos y concursos con premios en metálico, cheques y tarjetas regalo."),
+    "experiencias": ("Entradas", "Sorteos de entradas y experiencias: conciertos, cine y planes",
+                     "Sorteos de entradas para conciertos, festivales, cine, partidos y experiencias."),
+    "motor": ("Motor", "Sorteos de coches y motos",
+              "Sorteos de coches, motos, patinetes y accesorios de motor."),
+    "infantil": ("Niños", "Sorteos para niños y bebés: juguetes y más",
+                 "Sorteos de juguetes, productos para bebés y planes en familia."),
+    "deporte": ("Deporte", "Sorteos de deporte: material, camisetas y entradas",
+                "Sorteos de material deportivo, camisetas, bicis y entradas para eventos deportivos."),
+}
+MIN_INDEXAR = 3          # una categoría con menos sorteos activos se genera, pero sin indexar (contenido escaso)
+RUTA_GUIAS = os.path.join(comun.CARPETA, "_guias")   # con «_» delante, Jekyll no publica los originales
 
 e = html.escape
 
@@ -83,8 +110,14 @@ def cabecera(cfg, titulo, descripcion, url, indexar=True, jsonld=None, buscador=
         '<meta property="og:type" content="website">', '<meta property="og:locale" content="es_ES">',
         f'<meta property="og:site_name" content="{e(marca)}">', f'<meta property="og:title" content="{e(titulo)}">',
         f'<meta property="og:description" content="{e(descripcion)}">', f'<meta property="og:url" content="{e(url)}">',
-        '<meta name="twitter:card" content="summary">',
+        f'<meta property="og:image" content="{e(cfg["url_base"])}og.png?v={version("og.png")}">',
+        '<meta property="og:image:width" content="1200">', '<meta property="og:image:height" content="630">',
+        f'<meta property="og:image:alt" content="{e(marca)}: {e(cfg["lema"])}">',
+        '<meta name="twitter:card" content="summary_large_image">',
         f'<link rel="icon" href="/sorteos/icono.svg?v={vi}" type="image/svg+xml">',
+        f'<link rel="icon" href="/sorteos/icono-192.png?v={vi}" sizes="192x192" type="image/png">',
+        f'<link rel="apple-touch-icon" href="/sorteos/apple-touch-icon.png?v={vi}">',
+        '<link rel="manifest" href="/sorteos/manifest.webmanifest">',
         f'<link rel="stylesheet" href="/sorteos/estilo.css?v={v}">',
     ]
     if jsonld:
@@ -104,14 +137,44 @@ def pie(cfg):
               "version": cfg["firebase"]["version_js"]}
     return f"""<footer class="pie-web">
 <p>{e(cfg['marca'])} recoge cada día sorteos de las webs oficiales de las marcas y del registro de sorteos ante notario, y los resume con sus requisitos. No organizamos ningún sorteo: lee siempre las bases legales antes de participar.</p>
-<p><a href="/sorteos/">Sorteos activos</a> · <a href="/sorteos/sin-compra/">Sorteos sin compra</a> · <a href="/sorteos/privacidad/">Privacidad</a></p>
+<p><a href="/sorteos/">Sorteos activos</a> · <a href="/sorteos/sin-compra/">Sorteos sin compra</a>{enlaces_categorias(cfg)}</p>
+<p><a href="/sorteos/guia/">Guías</a>{"".join(f' · <a href="/sorteos/guia/{g["slug"]}/">{e(g["corto"])}</a>' for g in cfg.get("_guias", []))}{enlace_app(cfg, " · ", "pie")} · <a href="/sorteos/privacidad/">Privacidad</a></p>
 </footer>
 <dialog class="dlg" id="dlg-cuenta"><div id="cuenta-cos"></div></dialog>
 <div class="aviso-flotante" id="toast" role="status" hidden></div>
-<script id="cfg" type="application/json">{json.dumps(config)}</script>
+<script id="cfg" type="application/json">{json.dumps(config)}</script>{analitica(cfg)}
 </body>
 </html>
 """
+
+
+def analitica(cfg):
+    """Cloudflare Web Analytics: cuenta las visitas sin cookies ni datos personales (no necesita aviso de cookies)."""
+    token = cfg.get("analitica_web", {}).get("cloudflare_token", "").strip()
+    if not token:
+        return ""
+    return ("\n<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
+            f"data-cf-beacon='{json.dumps({'token': token})}'></script>")
+
+
+def url_app(cfg, medio):
+    """Enlace a Google Play con utm para ver en Play Console cuántas instalaciones vienen de la web."""
+    app = cfg.get("app_android", {})
+    return (f"https://play.google.com/store/apps/details?id={app.get('paquete', '')}"
+            f"&referrer=utm_source%3Dweb%26utm_medium%3D{medio}")
+
+
+def enlace_app(cfg, prefijo, medio):
+    if not cfg.get("app_android", {}).get("publicada"):
+        return ""
+    return f'{prefijo}<a href="{e(url_app(cfg, medio))}" rel="noopener">App para Android</a>'
+
+
+def enlaces_categorias(cfg):
+    cats = cfg.get("_categorias", [])
+    if not cats:
+        return ""
+    return "</p>\n<p>Por categoría: " + " · ".join(f'<a href="/sorteos/{c}/">{e(CATEGORIAS_WEB[c][0])}</a>' for c in cats)
 
 
 def widget_votos(s):
@@ -160,52 +223,183 @@ def datos_js(sorteos):
              "compra": s["ficha"]["requiere_compra"], "creado": s["creado"]} for s in sorteos]
 
 
-def portada(cfg, sorteos, hoy, sin_compra=False):
+PREGUNTAS = [
+    ("¿Los sorteos de Sorteoteca son gratis?",
+     "Participar siempre es gratis en los que llevan la etiqueta «Sin compra». En los demás, las bases piden una compra "
+     "(por ejemplo, subir el ticket). Nunca hay que pagar para recibir un premio: si te lo piden, es una estafa."),
+    ("¿Quién organiza los sorteos?",
+     "Las marcas y tiendas de cada ficha. Sorteoteca solo los recoge de sus webs oficiales y del registro de sorteos ante "
+     "notario, y resume qué hay que hacer para participar. Se participa siempre en la web del organizador."),
+    ("¿Cada cuánto se actualiza?",
+     "Todos los días: se añaden los sorteos nuevos y los que terminan pasan a «Finalizados»."),
+    ("¿Cómo sé si un sorteo es fiable?",
+     "Mira si tiene bases legales publicadas y si sale de la web o la cuenta oficial de la marca. Los que tienen la "
+     "etiqueta «Bases ante notario» están depositados ante un notario. Más consejos en la guía de sorteos falsos."),
+]
+
+
+def portada(cfg, sorteos, hoy, sin_compra=False, categoria=None):
+    """Listado de sorteos: la portada, la página «sin compra» o la de una categoría."""
     base = cfg["url_base"]
-    activos = sorted([s for s in sorteos if s["estado"] == "activo" and not (sin_compra and s["ficha"]["requiere_compra"])],
+
+    def entra(s):
+        f = s["ficha"]
+        return not (sin_compra and f["requiere_compra"]) and (categoria is None or f["categoria"] == categoria)
+
+    activos = sorted([s for s in sorteos if s["estado"] == "activo" and entra(s)],
                      key=lambda s: (s["fecha_fin"], s["titulo"]))
-    finalizados = sorted([s for s in sorteos if s["estado"] == "finalizado" and not (sin_compra and s["ficha"]["requiere_compra"])],
+    finalizados = sorted([s for s in sorteos if s["estado"] == "finalizado" and entra(s)],
                          key=lambda s: s["fecha_fin"], reverse=True)
     mes = MESES[dt.date.fromisoformat(hoy).month - 1]
     anyo = hoy[:4]
-    if sin_compra:
+    sc = sum(not s["ficha"]["requiere_compra"] for s in activos)
+    indexar = True
+    if categoria:
+        corto, largo, frase = CATEGORIAS_WEB[categoria]
+        url = base + categoria + "/"
+        titulo = f"{largo} ({mes} {anyo})"
+        h1 = largo.split(":")[0]
+        intro = f"{frase} Ahora hay {len(activos)} activos ({sc} sin compra), con sus requisitos y la fecha en que terminan."
+        indexar = len(activos) >= MIN_INDEXAR
+    elif sin_compra:
         url = base + "sin-compra/"
         titulo = f"Sorteos sin compra en España ({mes} {anyo}) · {cfg['marca']}"
         h1 = "Sorteos sin compra"
-        intro = (f"{len(activos)} sorteos activos en los que no hace falta comprar nada para participar. "
+        intro = (f"{len(activos)} sorteos activos para ganar premios gratis: no hace falta comprar nada para participar. "
                  "Cada uno con sus requisitos, la fecha en que termina y el enlace a la web oficial.")
     else:
         url = base
         titulo = f"{cfg['marca']}: {cfg['lema']} en España ({mes} {anyo})"
         h1 = "Sorteos activos en España"
-        sc = sum(not s["ficha"]["requiere_compra"] for s in activos)
-        intro = (f"{len(activos)} sorteos y concursos activos ({sc} sin compra), sacados de las webs oficiales de las marcas. "
-                 "Ves de un vistazo qué hay que hacer para participar, cuánto esfuerzo pide y cuándo termina.")
+        intro = (f"{len(activos)} sorteos y concursos activos para ganar premios ({sc} sin compra), sacados de las webs "
+                 "oficiales de las marcas. Ves de un vistazo qué hay que hacer para participar, cuánto esfuerzo pide y cuándo termina.")
     descripcion = intro[:155].rsplit(" ", 1)[0] + "…" if len(intro) > 158 else intro
     jsonld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "url": url,
-               "description": descripcion, "inLanguage": "es-ES",
+               "description": descripcion, "inLanguage": "es-ES", "dateModified": hoy,
                "mainEntity": {"@type": "ItemList", "numberOfItems": len(activos), "itemListElement": [
                    {"@type": "ListItem", "position": i, "url": base + slug(s) + "/", "name": s["titulo"]}
                    for i, s in enumerate(activos, 1)]}}]
-    if not sin_compra:
+    inicio = not sin_compra and not categoria
+    if inicio:
         jsonld.append({"@context": "https://schema.org", "@type": "WebSite", "name": cfg["marca"],
-                       "description": f"{cfg['marca']}: {cfg['lema']}", "url": base, "inLanguage": "es-ES"})
-    partes = [cabecera(cfg, titulo, descripcion, url, jsonld=jsonld, buscador=True),
+                       "description": f"{cfg['marca']}: {cfg['lema']}", "url": base, "inLanguage": "es-ES",
+                       "publisher": {"@type": "Organization", "name": cfg["marca"], "url": base,
+                                     "logo": base + "icono-512.png"}})
+        jsonld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": p, "acceptedAnswer": {"@type": "Answer", "text": r}} for p, r in PREGUNTAS]})
+    else:
+        jsonld.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Sorteos", "item": base},
+            {"@type": "ListItem", "position": 2, "name": h1, "item": url}]})
+    miga = "" if inicio else f'<p class="miga"><a href="/sorteos/">Sorteos</a> › {e(h1)}</p>'
+    partes = [cabecera(cfg, titulo, descripcion, url, indexar=indexar, jsonld=jsonld, buscador=True),
               f'<nav class="pestanas" aria-label="Filtrar sorteos">'
-              f'<button type="button" data-vista="activos" class="activo">{"Activos" if not sin_compra else "Sin compra"}</button>'
+              f'<button type="button" data-vista="activos" class="activo">{"Sin compra" if sin_compra else "Activos"}</button>'
               '<button type="button" data-vista="pronto">Terminan pronto</button>'
               '<button type="button" data-vista="nuevos">Nuevos</button>'
               + ('' if sin_compra else '<a href="/sorteos/sin-compra/">Sin compra</a>') +
               '<button type="button" data-vista="finalizados">Finalizados</button></nav>',
-              f'<main class="lista-cont"><h1>{e(h1)}</h1><p class="intro">{e(intro)}</p>',
-              '<div id="lista" class="lista">' + ("".join(tarjeta(s) for s in activos)
-                                                  or '<p class="vacio">Ahora mismo no hay sorteos en esta lista.</p>') + "</div>"]
+              f'<main class="lista-cont">{miga}<h1>{e(h1)}</h1><p class="intro">{e(intro)}</p>',
+              f'<p class="actualizado">Actualizado el <time datetime="{hoy}">{fecha_larga(hoy)}</time></p>']
+    if inicio:
+        partes.append(chips_categorias(cfg))
+        if cfg.get("app_android", {}).get("publicada"):
+            partes.append(f'<a class="app-banner" href="{e(url_app(cfg, "portada"))}" rel="noopener">📱 <b>Sorteoteca para Android</b>'
+                          '<span>Guarda los sorteos en los que participas. Gratis en Google Play.</span></a>')
+    partes.append('<div id="lista" class="lista">' + ("".join(tarjeta(s) for s in activos)
+                                                      or '<p class="vacio">Ahora mismo no hay sorteos en esta lista.</p>') + "</div>")
     if finalizados:
         partes.append('<section class="acabados"><h2>Terminados hace poco</h2><div class="lista">'
                       + "".join(tarjeta(s) for s in finalizados[:10]) + "</div></section>")
+    if categoria:
+        partes.append(chips_categorias(cfg, actual=categoria))
+    partes.append(caja_guias(cfg))
+    if inicio:
+        partes.append('<section class="faq"><h2>Preguntas frecuentes</h2>' + "".join(
+            f"<details><summary>{e(p)}</summary><p>{e(r)}</p></details>" for p, r in PREGUNTAS) + "</section>")
     datos = json.dumps(datos_js(activos + finalizados), ensure_ascii=False).replace("</", "<\\/")
     partes.append(f'</main><script id="datos" type="application/json">{datos}</script>')
     partes.append(pie(cfg))
+    return "\n".join(partes)
+
+
+def chips_categorias(cfg, actual=None):
+    cats = [c for c in cfg.get("_categorias", []) if c != actual]
+    if not cats:
+        return ""
+    titulo = "Otras categorías" if actual else "Por categoría"
+    return (f'<nav class="categorias" aria-label="{titulo}"><span>{titulo}:</span>'
+            + "".join(f'<a href="/sorteos/{c}/">{ICONOS.get(c, "🎁")} {e(CATEGORIAS_WEB[c][0])}</a>' for c in cats) + "</nav>")
+
+
+def caja_guias(cfg):
+    guias = cfg.get("_guias", [])
+    if not guias:
+        return ""
+    return ('<section class="guias"><h2>Guías para ganar más sorteos</h2><ul>'
+            + "".join(f'<li><a href="/sorteos/guia/{g["slug"]}/">{e(g["h1"])}</a><span>{e(g["descripcion"])}</span></li>'
+                      for g in guias) + "</ul></section>")
+
+
+def leer_guias():
+    """Lee sorteos/_guias/*.html: un comentario inicial con los datos en JSON y luego el texto en HTML."""
+    guias = []
+    if not os.path.isdir(RUTA_GUIAS):
+        return guias
+    for nombre in sorted(os.listdir(RUTA_GUIAS)):
+        if not nombre.endswith(".html"):
+            continue
+        with open(os.path.join(RUTA_GUIAS, nombre), encoding="utf-8") as f:
+            texto = f.read()
+        m = re.match(r"\s*<!--(.*?)-->(.*)", texto, re.S)
+        if not m:
+            raise SystemExit(f"{nombre}: falta el comentario inicial con los datos de la guía")
+        datos = json.loads(m.group(1))
+        datos["slug"] = nombre[:-5]
+        datos["html"] = m.group(2).strip()
+        guias.append(datos)
+    return sorted(guias, key=lambda g: g.get("orden", 99))
+
+
+def pagina_guia(cfg, g, sorteos):
+    base = cfg["url_base"]
+    url = f"{base}guia/{g['slug']}/"
+    jsonld = [{"@context": "https://schema.org", "@type": "Article", "headline": g["h1"], "description": g["descripcion"],
+               "inLanguage": "es-ES", "datePublished": g["publicado"], "dateModified": g["actualizado"],
+               "mainEntityOfPage": url, "image": base + "og.png",
+               "author": {"@type": "Organization", "name": cfg["marca"], "url": base},
+               "publisher": {"@type": "Organization", "name": cfg["marca"], "logo": {"@type": "ImageObject", "url": base + "icono-512.png"}}},
+              {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                  {"@type": "ListItem", "position": 1, "name": "Sorteos", "item": base},
+                  {"@type": "ListItem", "position": 2, "name": "Guías", "item": base + "guia/"},
+                  {"@type": "ListItem", "position": 3, "name": g["corto"], "item": url}]}]
+    activos = sorted([s for s in sorteos if s["estado"] == "activo"], key=lambda s: s["fecha_fin"])[:4]
+    otras = [o for o in cfg.get("_guias", []) if o["slug"] != g["slug"]]
+    partes = [cabecera(cfg, g["titulo"], g["descripcion"], url, jsonld=jsonld),
+              '<main class="ficha"><p class="miga"><a href="/sorteos/">Sorteos</a> › <a href="/sorteos/guia/">Guías</a> › '
+              f'{e(g["corto"])}</p><article class="texto guia"><h1>{e(g["h1"])}</h1>'
+              f'<p class="actualizado">Actualizado el <time datetime="{g["actualizado"]}">{fecha_larga(g["actualizado"])}</time></p>'
+              f'{g["html"]}</article>']
+    if otras:
+        partes.append('<section class="guias"><h2>Otras guías</h2><ul>' + "".join(
+            f'<li><a href="/sorteos/guia/{o["slug"]}/">{e(o["h1"])}</a><span>{e(o["descripcion"])}</span></li>' for o in otras)
+            + "</ul></section>")
+    if activos:
+        partes.append('<section><h2>Sorteos que terminan pronto</h2><div class="lista">' + "".join(tarjeta(s) for s in activos)
+                      + '</div><p><a class="boton" href="/sorteos/">Ver todos los sorteos activos</a></p></section>')
+    partes += ["</main>", pie(cfg)]
+    return "\n".join(partes)
+
+
+def indice_guias(cfg):
+    base = cfg["url_base"]
+    url = base + "guia/"
+    titulo = f"Guías de sorteos: cómo ganar, evitar estafas y Hacienda · {cfg['marca']}"
+    descripcion = "Consejos para ganar más sorteos, reconocer los sorteos falsos y saber qué pasa con Hacienda si ganas un premio."
+    partes = [cabecera(cfg, titulo, descripcion, url),
+              '<main class="ficha"><p class="miga"><a href="/sorteos/">Sorteos</a> › Guías</p><h1>Guías de sorteos</h1>'
+              f'<p class="intro">{e(descripcion)}</p>', caja_guias(cfg).replace("<h2>Guías para ganar más sorteos</h2>", ""),
+              "</main>", pie(cfg)]
     return "\n".join(partes)
 
 
@@ -222,9 +416,11 @@ def pagina_sorteo(cfg, s, sorteos, hoy):
     descripcion = f"{f['premio']}. {compra}. Cómo participar: {pasos}."
     if len(descripcion) > 158:
         descripcion = descripcion[:155].rsplit(" ", 1)[0] + "…"
+    cat = f["categoria"] if f["categoria"] in cfg.get("_categorias", []) else None
+    migas = [("Sorteos", base)] + ([(CATEGORIAS_WEB[cat][0], base + cat + "/")] if cat else []) + [(s["titulo"], url)]
     jsonld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Sorteos", "item": base},
-        {"@type": "ListItem", "position": 2, "name": s["titulo"], "item": url}]}
+        {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(migas, 1)]}
+    miga_cat = f' › <a href="/sorteos/{cat}/">{e(CATEGORIAS_WEB[cat][0])}</a>' if cat else ""
 
     filas = [("Organiza", f["organizador"]), ("Premio", f["premio"])]
     if f.get("valor_estimado_eur"):
@@ -258,7 +454,7 @@ def pagina_sorteo(cfg, s, sorteos, hoy):
     otros = sorted([o for o in sorteos if o["estado"] == "activo" and o["id"] != s["id"]],
                    key=lambda o: (o["ficha"]["categoria"] != f["categoria"], o["fecha_fin"]))[:6]
     partes = [cabecera(cfg, titulo, descripcion, url, indexar=not fin, jsonld=jsonld),
-              f'<main class="ficha"><p class="miga"><a href="/sorteos/">Sorteos</a> › {e(f["organizador"])}</p>',
+              f'<main class="ficha"><p class="miga"><a href="/sorteos/">Sorteos</a>{miga_cat} › {e(f["organizador"])}</p>',
               f'<article class="tarjeta grande{" finalizado" if fin else ""}" data-id="{e(s["id"])}">'
               f'<div class="icono" aria-hidden="true">{ICONOS.get(f["categoria"], "🎁")}</div><div>',
               f'<div class="fila1">{widget_votos(s)}<span>{e(f["organizador"])} · {e(f["ambito"])}</span></div>',
@@ -268,7 +464,10 @@ def pagina_sorteo(cfg, s, sorteos, hoy):
               f'<section><h2>Datos del sorteo</h2><dl class="datos">{datos}</dl></section>', notario,
               '<p class="nota">Resumen hecho a partir de la web oficial del sorteo. Si algo no cuadra, mandan las bases legales del organizador.</p>']
     if otros:
-        partes.append('<section><h2>Otros sorteos activos</h2><div class="lista">' + "".join(tarjeta(o) for o in otros) + "</div></section>")
+        partes.append('<section><h2>Otros sorteos activos</h2><div class="lista">' + "".join(tarjeta(o) for o in otros) + "</div>"
+                      + (f'<p><a class="boton-lleu" href="/sorteos/{cat}/">Ver todos: {e(CATEGORIAS_WEB[cat][1].split(":")[0].lower())}</a></p>'
+                         if cat else "") + "</section>")
+    partes.append(caja_guias(cfg))
     partes.append("</main>")
     partes.append(pie(cfg))
     return "\n".join(partes)
@@ -279,21 +478,38 @@ def privacidad(cfg):
     m = e(cfg["marca"])
     return "\n".join([cabecera(cfg, f"Privacidad · {cfg['marca']}", f"Qué datos guarda {cfg['marca']} y cómo borrarlos.", url, indexar=False),
                       f"""<main class="ficha texto"><h1>Privacidad</h1>
-<p>{m} se puede usar sin cuenta. Para votar los sorteos hace falta entrar con una cuenta de Google o con un correo verificado.</p>
-<h2>Qué guardamos</h2>
-<ul><li>Para la cuenta usamos Firebase Authentication (Google): tu correo y un identificador interno. No vemos tu contraseña.</li>
-<li>Por cada voto guardamos ese identificador, si es a favor o en contra y la fecha. Los votos solo se muestran sumados.</li>
-<li>No hay publicidad ni cookies de seguimiento. Tu navegador guarda en su memoria local tus votos y tu sesión para no tener que entrar cada vez.</li></ul>
+<p>Esta política vale para la web {m} y para la app {m} para Android. Responsable: Shanti Lab (shantiappslab@gmail.com).
+Las dos se pueden usar sin cuenta.</p>
+<h2>En la web</h2>
+<ul><li><b>Estadísticas de visitas:</b> usamos Cloudflare Web Analytics, que cuenta las visitas sin cookies y sin guardar
+datos que te identifiquen (no guarda tu IP ni te sigue entre webs).</li>
+<li><b>Cuenta y votos:</b> para votar los sorteos hace falta entrar con una cuenta de Google o con un correo verificado.
+Usamos Firebase Authentication (Google): tu correo y un identificador interno. No vemos tu contraseña. Por cada voto
+guardamos ese identificador, si es a favor o en contra y la fecha. Los votos solo se muestran sumados.</li>
+<li>No hay publicidad en la web. Tu navegador guarda en su memoria local tus votos y tu sesión para no tener que entrar cada vez.</li></ul>
+<h2>En la app para Android</h2>
+<ul><li><b>Publicidad:</b> la app muestra anuncios de Google AdMob. Al abrirla por primera vez te preguntamos si aceptas
+anuncios personalizados; puedes cambiarlo cuando quieras en «Información › Opciones de privacidad». AdMob puede usar el
+identificador de publicidad del móvil y datos del dispositivo según lo que elijas.
+<a href="https://policies.google.com/technologies/ads?hl=es" rel="noopener">Cómo usa Google los datos de los anuncios</a>.</li>
+<li><b>Estadísticas de uso:</b> Google Analytics para Firebase cuenta qué pantallas se usan y qué sorteos se abren, para
+mejorar la app. Solo se activa si lo aceptas en el mismo mensaje.</li>
+<li><b>Tus listas:</b> los sorteos que guardas o marcas como «Ya participo» se quedan solo en tu móvil. No los enviamos a ningún sitio.</li>
+<li>La app descarga cada día la lista de sorteos de esta web.</li></ul>
 <h2>Borrar tus datos</h2>
-<p>Escríbenos a shantiappslab@gmail.com desde el correo de tu cuenta y borraremos la cuenta y sus votos.</p>
+<p>Escríbenos a shantiappslab@gmail.com desde el correo de tu cuenta y borraremos la cuenta y sus votos. Los datos de la
+app se borran al desinstalarla o al borrar sus datos en los ajustes de Android.</p>
 <h2>Los sorteos</h2>
 <p>No organizamos ningún sorteo ni recogemos datos para participar: cada sorteo se hace en la web de su organizador, con sus propias bases y su propia política de privacidad.</p>
+<p>Última actualización: 3 de diciembre de 2026.</p>
 </main>""", pie(cfg)])
 
 
-def sitemap(cfg, sorteos):
+def sitemap(cfg, sorteos, hoy, categorias_indexables):
     base = cfg["url_base"]
-    urls = [(base, None), (base + "sin-compra/", None)]
+    urls = [(base, hoy), (base + "sin-compra/", hoy)]
+    urls += [(base + c + "/", hoy) for c in categorias_indexables]
+    urls += [(base + "guia/", None)] + [(f"{base}guia/{g['slug']}/", g["actualizado"]) for g in cfg.get("_guias", [])]
     urls += [(base + slug(s) + "/", s["creado"]) for s in sorteos if s["estado"] == "activo"]
     filas = "".join(f"<url><loc>{e(u)}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>\n" for u, d in urls)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{filas}</urlset>\n'
@@ -308,7 +524,7 @@ def escribir(ruta_rel, contenido):
 
 def limpiar(slugs_vivos):
     """Borra las páginas de sorteos que ya no están (solo las que generó este script)."""
-    fijas = {"sin-compra", "privacidad", "bot", "firebase"}
+    fijas = {"sin-compra", "privacidad", "bot", "firebase", "guia", "_guias"}
     for nombre in os.listdir(comun.CARPETA):
         carpeta = os.path.join(comun.CARPETA, nombre)
         indice = os.path.join(carpeta, "index.html")
@@ -329,16 +545,29 @@ def main():
     pais = cfg.get("pais", "ES")
     sorteos = [s for s in comun.leer(comun.RUTA_SORTEOS, {"sorteos": []})["sorteos"] if s.get("pais", "ES") == pais]
     hoy = comun.hoy()
+    # Categorías con algún sorteo (activo o terminado hace poco): tienen página propia
+    con_sorteos = {s["ficha"]["categoria"] for s in sorteos}
+    activos_cat = {c: sum(1 for s in sorteos if s["estado"] == "activo" and s["ficha"]["categoria"] == c) for c in CATEGORIAS_WEB}
+    cfg["_categorias"] = sorted((c for c in CATEGORIAS_WEB if c in con_sorteos), key=lambda c: (-activos_cat[c], c))
+    indexables = [c for c in cfg["_categorias"] if activos_cat[c] >= MIN_INDEXAR]
+    cfg["_guias"] = leer_guias()
+
     escribir("index.html", portada(cfg, sorteos, hoy))
     escribir("sin-compra/index.html", portada(cfg, sorteos, hoy, sin_compra=True))
     escribir("privacidad/index.html", privacidad(cfg))
-    vivos = set()
+    vivos = set(cfg["_categorias"])
+    for c in cfg["_categorias"]:
+        escribir(f"{c}/index.html", portada(cfg, sorteos, hoy, categoria=c))
+    escribir("guia/index.html", indice_guias(cfg))
+    for g in cfg["_guias"]:
+        escribir(f"guia/{g['slug']}/index.html", pagina_guia(cfg, g, sorteos))
     for s in sorteos:
         vivos.add(slug(s))
         escribir(f"{slug(s)}/index.html", pagina_sorteo(cfg, s, sorteos, hoy))
-    escribir("sitemap.xml", sitemap(cfg, sorteos))
+    escribir("sitemap.xml", sitemap(cfg, sorteos, hoy, indexables))
     limpiar(vivos)
-    print(f"Web generada: portada, sin compra y {len(sorteos)} páginas de sorteo")
+    print(f"Web generada: portada, sin compra, {len(cfg['_categorias'])} categorías ({len(indexables)} indexables), "
+          f"{len(cfg['_guias'])} guías y {len(sorteos)} páginas de sorteo")
 
 
 if __name__ == "__main__":

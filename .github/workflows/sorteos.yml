@@ -18,6 +18,7 @@ on:
       - sorteos/app.js
       - sorteos/estilo.css
       - sorteos/bot/genera_web.py
+      - sorteos/_guias/**
   workflow_dispatch:
 
 permissions:
