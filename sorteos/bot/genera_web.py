@@ -515,6 +515,31 @@ def sitemap(cfg, sorteos, hoy, categorias_indexables):
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{filas}</urlset>\n'
 
 
+def datos_app(cfg, sorteos, hoy):
+    """sorteos/datos/v1.json: lo que lee la app de Android (formato estable, independiente de sorteos.json).
+    Si algún día hay que cambiarlo de forma incompatible, se crea v2.json y se deja v1 para las versiones viejas."""
+    base = cfg["url_base"]
+    lista = []
+    for s in sorted(sorteos, key=lambda s: (s["estado"] != "activo", s["fecha_fin"])):
+        f = s["ficha"]
+        n = s.get("notario")
+        lista.append({
+            "id": s["id"], "slug": slug(s), "url_web": base + slug(s) + "/", "titulo": s["titulo"],
+            "organizador": f["organizador"], "premio": f["premio"], "fecha_fin": s["fecha_fin"],
+            "fecha_inicio": f.get("fecha_inicio"), "estado": s["estado"], "creado": s["creado"],
+            "categoria": f["categoria"], "requiere_compra": f["requiere_compra"], "esfuerzo": f["esfuerzo"],
+            "ambito": f["ambito"], "edad_minima": f.get("edad_minima"), "ganadores": f.get("numero_ganadores"),
+            "valor_eur": f.get("valor_estimado_eur"), "url_participar": f.get("url_participacion") or s["url"],
+            "url_bases": f.get("url_bases_legales"), "url_oficial": s["url"],
+            "requisitos": [{"tipo": r["tipo"], "texto": r["descripcion"]} for r in f["requisitos"]],
+            "notario": (f'Bases de «{n["promocion"]}» depositadas ante el notario {n["notario"]} ({n["colegio"]}), '
+                        f'protocolo nº {n["protocolo"]}.') if n else None,
+        })
+    guias = [{"titulo": g["h1"], "descripcion": g["descripcion"], "url": f"{base}guia/{g['slug']}/"} for g in cfg.get("_guias", [])]
+    return json.dumps({"version": 1, "actualizado": hoy, "sorteos": lista, "guias": guias},
+                      ensure_ascii=False, separators=(",", ":"))
+
+
 def escribir(ruta_rel, contenido):
     ruta = os.path.join(comun.CARPETA, ruta_rel)
     os.makedirs(os.path.dirname(ruta), exist_ok=True)
@@ -524,7 +549,7 @@ def escribir(ruta_rel, contenido):
 
 def limpiar(slugs_vivos):
     """Borra las páginas de sorteos que ya no están (solo las que generó este script)."""
-    fijas = {"sin-compra", "privacidad", "bot", "firebase", "guia", "_guias"}
+    fijas = {"sin-compra", "privacidad", "bot", "firebase", "guia", "_guias", "datos"}
     for nombre in os.listdir(comun.CARPETA):
         carpeta = os.path.join(comun.CARPETA, nombre)
         indice = os.path.join(carpeta, "index.html")
@@ -565,6 +590,7 @@ def main():
         vivos.add(slug(s))
         escribir(f"{slug(s)}/index.html", pagina_sorteo(cfg, s, sorteos, hoy))
     escribir("sitemap.xml", sitemap(cfg, sorteos, hoy, indexables))
+    escribir("datos/v1.json", datos_app(cfg, sorteos, hoy))
     limpiar(vivos)
     print(f"Web generada: portada, sin compra, {len(cfg['_categorias'])} categorías ({len(indexables)} indexables), "
           f"{len(cfg['_guias'])} guías y {len(sorteos)} páginas de sorteo")
