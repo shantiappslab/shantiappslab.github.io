@@ -16,7 +16,7 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 
 URL_REGISTRO = "https://www.notariado.org/portal/sorteos-en-vigor"
-USER_AGENT = "SorteosBot/0.2 (+https://shantiappslab.github.io/sorteos/; agregador de sorteos)"
+USER_AGENT = "SorteotecaBot/0.3 (+https://shantiappslab.github.io/sorteos/; agregador de sorteos)"
 
 
 class RegistroNoLegible(Exception):

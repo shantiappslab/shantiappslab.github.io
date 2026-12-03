@@ -1,8 +1,8 @@
 {
- "_ayuda": "Configuración de la web de sorteos (la usa sorteos/bot/genera_web.py). La marca es provisional hasta elegir nombre. La clave web de Firebase es pública (va dentro de la página, como en cualquier web con Firebase): lo que protege los datos son las reglas de sorteos/firebase/firestore.rules. Mientras no haya proyecto, la web funciona igual pero sin cuentas ni votos (ver sorteos/firebase/README.md).",
+ "_ayuda": "Configuración de la web de sorteos (la usa sorteos/bot/genera_web.py). La marca sale en la cabecera, en los títulos de portada y en el pie. La clave web de Firebase es pública (va dentro de la página, como en cualquier web con Firebase): lo que protege los datos son las reglas de sorteos/firebase/firestore.rules. Mientras no haya proyecto, la web funciona igual pero sin cuentas ni votos (ver sorteos/firebase/README.md).",
  "pais": "ES",
- "marca": "Sorteos de hoy",
- "lema": "Sorteos gratis en España, con sus requisitos",
+ "marca": "Sorteoteca",
+ "lema": "sorteos de hoy",
  "url_base": "https://shantiappslab.github.io/sorteos/",
  "firebase": {
   "proyecto": "",

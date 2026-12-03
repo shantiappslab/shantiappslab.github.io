@@ -1,4 +1,4 @@
-/* Web de sorteos (sorteos/bot/genera_web.py). Color de marca: violeta (provisional hasta elegir nombre). */
+/* Web de sorteos (sorteos/bot/genera_web.py). Sorteoteca. Color de marca: violeta. */
 :root { --marca:#6d28d9; --marca-osc:#5b21b6; --marca-clara:#f3edff; --fondo:#f4f3f8; --texto:#1c1a27; --suave:#646173;
   --borde:#e2dfeb; --rojo:#c62828; --verde:#18794e; --verde-claro:#e6f4ea; --cab:#1c1631; }
 * { box-sizing:border-box; }

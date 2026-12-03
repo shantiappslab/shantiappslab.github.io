@@ -169,13 +169,13 @@ def portada(cfg, sorteos, hoy, sin_compra=False):
     anyo = hoy[:4]
     if sin_compra:
         url = base + "sin-compra/"
-        titulo = f"Sorteos sin compra en España ({mes} {anyo}): participa gratis"
+        titulo = f"Sorteos sin compra en España ({mes} {anyo}) · {cfg['marca']}"
         h1 = "Sorteos sin compra"
         intro = (f"{len(activos)} sorteos activos en los que no hace falta comprar nada para participar. "
                  "Cada uno con sus requisitos, la fecha en que termina y el enlace a la web oficial.")
     else:
         url = base
-        titulo = f"Sorteos en España hoy ({mes} {anyo}): activos, con y sin compra"
+        titulo = f"{cfg['marca']}: {cfg['lema']} en España ({mes} {anyo})"
         h1 = "Sorteos activos en España"
         sc = sum(not s["ficha"]["requiere_compra"] for s in activos)
         intro = (f"{len(activos)} sorteos y concursos activos ({sc} sin compra), sacados de las webs oficiales de las marcas. "
@@ -186,6 +186,9 @@ def portada(cfg, sorteos, hoy, sin_compra=False):
                "mainEntity": {"@type": "ItemList", "numberOfItems": len(activos), "itemListElement": [
                    {"@type": "ListItem", "position": i, "url": base + slug(s) + "/", "name": s["titulo"]}
                    for i, s in enumerate(activos, 1)]}}]
+    if not sin_compra:
+        jsonld.append({"@context": "https://schema.org", "@type": "WebSite", "name": cfg["marca"],
+                       "description": f"{cfg['marca']}: {cfg['lema']}", "url": base, "inLanguage": "es-ES"})
     partes = [cabecera(cfg, titulo, descripcion, url, jsonld=jsonld, buscador=True),
               f'<nav class="pestanas" aria-label="Filtrar sorteos">'
               f'<button type="button" data-vista="activos" class="activo">{"Activos" if not sin_compra else "Sin compra"}</button>'
