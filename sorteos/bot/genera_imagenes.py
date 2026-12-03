@@ -102,10 +102,12 @@ def cartel(ancho, alto, titulo, lineas):
     f1 = ImageFont.truetype(FUENTE, round(alto * 0.17) * SS)
     d.text((xt, round(alto * 0.25) * SS), titulo, font=f1, fill=BLANCO)
     y = round(alto * 0.25 + alto * 0.24) * SS
+    # Línea 0: qué es (negrita); línea 1: detalle; la última: el eslogan, más grande y en dorado para que llame la atención
+    estilos = ((FUENTE, 0.068, CLARO), (FUENTE_NORMAL, 0.056, (190, 214, 199)), (FUENTE, 0.082, (253, 224, 71)))
     for i, texto in enumerate(lineas):
-        f = ImageFont.truetype(FUENTE if i == 0 else FUENTE_NORMAL, round(alto * (0.068 if i == 0 else 0.056)) * SS)
-        d.text((xt, y), texto, font=f, fill=CLARO if i == 0 else (190, 214, 199))
-        y += round(alto * 0.095) * SS
+        fuente, tam, color = estilos[min(i, len(estilos) - 1)]
+        d.text((xt, y), texto, font=ImageFont.truetype(fuente, round(alto * tam) * SS), fill=color)
+        y += round(alto * (0.095 if i == 0 else 0.11)) * SS
     return g.resize((ancho, alto), Image.LANCZOS)
 
 
@@ -120,7 +122,7 @@ def main():
     guarda(icono(512), os.path.join(CARPETA_WEB, "icono-512.png"))
     guarda(icono(180, esquinas=False).convert("RGB"), os.path.join(CARPETA_WEB, "apple-touch-icon.png"))
     guarda(cartel(1200, 630, "Sorteoteca", ["Sorteos de hoy en España", "Gana premios: sorteos y concursos",
-                                             "con sus requisitos, al día"]), os.path.join(CARPETA_WEB, "og.png"))
+                                             "¡Hoy te puede tocar a ti!"]), os.path.join(CARPETA_WEB, "og.png"))
     if len(sys.argv) > 1:
         app = os.path.abspath(sys.argv[1])
         res = os.path.join(app, "app", "src", "main", "res")
@@ -130,7 +132,7 @@ def main():
         play = os.path.join(os.path.dirname(app), "docs", "play")
         guarda(icono(512, esquinas=False).convert("RGB"), os.path.join(play, "icono-play-512.png"))
         guarda(cartel(1024, 500, "Sorteoteca", ["Gana premios gratis", "Sorteos y concursos de España",
-                                                 "cada día, con sus requisitos"]), os.path.join(play, "grafico-destacado-1024x500.png"))
+                                                 "¡Hoy te puede tocar a ti!"]), os.path.join(play, "grafico-destacado-1024x500.png"))
 
 
 if __name__ == "__main__":
