@@ -72,18 +72,19 @@ def version(*rutas):
 def cabecera(cfg, titulo, descripcion, url, indexar=True, jsonld=None, buscador=False):
     marca = cfg["marca"]
     v = version("estilo.css", "app.js")
+    vi = version("icono.svg")
     partes = [
         "<!doctype html>", '<html lang="es">', "<head>", '<meta charset="utf-8">',
         '<meta name="viewport" content="width=device-width, initial-scale=1">', GENERADOR,
         f"<title>{e(titulo)}</title>", f'<meta name="description" content="{e(descripcion)}">',
         f'<link rel="canonical" href="{e(url)}">',
         '<meta name="robots" content="index,follow,max-snippet:-1">' if indexar else '<meta name="robots" content="noindex,follow">',
-        '<meta name="theme-color" content="#5b21b6">',
+        '<meta name="theme-color" content="#0f2a1c">',
         '<meta property="og:type" content="website">', '<meta property="og:locale" content="es_ES">',
         f'<meta property="og:site_name" content="{e(marca)}">', f'<meta property="og:title" content="{e(titulo)}">',
         f'<meta property="og:description" content="{e(descripcion)}">', f'<meta property="og:url" content="{e(url)}">',
         '<meta name="twitter:card" content="summary">',
-        '<link rel="icon" href="/sorteos/icono.svg" type="image/svg+xml">',
+        f'<link rel="icon" href="/sorteos/icono.svg?v={vi}" type="image/svg+xml">',
         f'<link rel="stylesheet" href="/sorteos/estilo.css?v={v}">',
     ]
     if jsonld:
@@ -92,7 +93,7 @@ def cabecera(cfg, titulo, descripcion, url, indexar=True, jsonld=None, buscador=
     partes += [f'<script src="/sorteos/app.js?v={v}" defer></script>', "</head>", "<body>"]
     caja = ('<input id="buscar" type="search" placeholder="Buscar premio, marca…" aria-label="Buscar sorteos">'
             if buscador else "")
-    partes.append(f'<header class="cab"><a class="marca" href="/sorteos/"><img src="/sorteos/icono.svg" width="30" '
+    partes.append(f'<header class="cab"><a class="marca" href="/sorteos/"><img src="/sorteos/icono.svg?v={vi}" width="30" '
                   f'height="30" alt="">{e(marca)}</a>{caja}<button type="button" class="cab-cuenta" data-accion="cuenta">'
                   f'<span>Entrar</span></button></header>')
     return "\n".join(partes)

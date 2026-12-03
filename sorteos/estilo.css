@@ -1,6 +1,6 @@
-/* Web de sorteos (sorteos/bot/genera_web.py). Sorteoteca. Color de marca: violeta. */
-:root { --marca:#6d28d9; --marca-osc:#5b21b6; --marca-clara:#f3edff; --fondo:#f4f3f8; --texto:#1c1a27; --suave:#646173;
-  --borde:#e2dfeb; --rojo:#c62828; --verde:#18794e; --verde-claro:#e6f4ea; --cab:#1c1631; }
+/* Web de sorteos (sorteos/bot/genera_web.py). Sorteoteca. Color de marca: verde trébol. */
+:root { --marca:#15803d; --marca-osc:#166534; --marca-clara:#e7f5ec; --fondo:#f2f6f3; --texto:#17231c; --suave:#5b6a61;
+  --borde:#dae4dd; --rojo:#c62828; --verde:#18794e; --verde-claro:#e6f4ea; --cab:#0f2a1c; }
 * { box-sizing:border-box; }
 body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--fondo); color:var(--texto); line-height:1.45; }
 a { color:var(--marca); }
@@ -30,7 +30,7 @@ h1 { font-size:24px; margin:8px 0 6px; line-height:1.25; }
 .tarjeta.grande h1 { font-size:22px; }
 .premio { font-weight:600; color:var(--verde); margin-bottom:6px; }
 .chips { display:flex; flex-wrap:wrap; gap:6px; margin:8px 0; }
-.chip { font-size:12px; background:#f0eef6; border-radius:12px; padding:3px 9px; }
+.chip { font-size:12px; background:#ecf2ee; border-radius:12px; padding:3px 9px; }
 .verificado, .sin-compra { font-size:12px; background:var(--verde-claro); color:var(--verde); border-radius:12px; padding:3px 9px; font-weight:600; }
 .aviso { font-size:12px; background:#fdecea; color:var(--rojo); border-radius:12px; padding:3px 9px; font-weight:600; }
 .pie { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; font-size:13px; color:var(--suave); }
@@ -47,7 +47,7 @@ a.fuente { color:var(--suave); }
 .pasos { background:#fff; border:1px solid var(--borde); border-radius:12px; padding:12px 16px 12px 36px; margin:0; }
 .pasos li { margin:6px 0; } .pasos .chip { margin-right:6px; }
 .datos { background:#fff; border:1px solid var(--borde); border-radius:12px; padding:6px 16px; margin:0; display:grid; grid-template-columns:minmax(120px,190px) 1fr; }
-.datos dt, .datos dd { margin:0; padding:8px 0; border-bottom:1px solid #f0eef6; } .datos dt { color:var(--suave); font-size:14px; }
+.datos dt, .datos dd { margin:0; padding:8px 0; border-bottom:1px solid #ecf2ee; } .datos dt { color:var(--suave); font-size:14px; }
 .datos dt:last-of-type, .datos dd:last-of-type { border-bottom:0; }
 .notario { background:var(--verde-claro); border-radius:12px; padding:4px 16px 8px; margin-top:16px; } .notario h2 { color:var(--verde); }
 .nota { color:var(--suave); font-size:13px; }
@@ -56,13 +56,13 @@ a.fuente { color:var(--suave); }
 .pie-web a { color:var(--suave); }
 /* Cuenta */
 .dlg { border:0; border-radius:14px; padding:22px; width:min(400px,92vw); box-shadow:0 10px 40px rgba(0,0,0,.25); }
-.dlg::backdrop { background:rgba(20,16,35,.55); }
+.dlg::backdrop { background:rgba(8,28,18,.55); }
 .dlg h2 { margin:0 0 6px; font-size:20px; } .dlg-sub { color:var(--suave); margin:0 0 14px; font-size:14px; }
 .formulario { display:flex; flex-direction:column; gap:10px; } .formulario label { font-size:13px; font-weight:600; display:flex; flex-direction:column; gap:4px; }
 .formulario input { padding:9px 11px; border:1px solid var(--borde); border-radius:8px; font-size:15px; }
 .boto-pri { background:var(--marca); color:#fff; border:0; border-radius:20px; padding:10px 16px; font-weight:700; cursor:pointer; font-size:14px; font-family:inherit; }
 .boto-lleu { background:#fff; color:var(--marca); border:1px solid var(--borde); border-radius:20px; padding:9px 14px; font-weight:600; cursor:pointer; font-size:14px; font-family:inherit; }
-.boto-google { width:100%; display:flex; align-items:center; justify-content:center; gap:10px; background:#fff; border:1px solid #cfcadb; border-radius:20px; padding:10px; font-weight:600; cursor:pointer; font-size:14px; font-family:inherit; }
+.boto-google { width:100%; display:flex; align-items:center; justify-content:center; gap:10px; background:#fff; border:1px solid #c9d7ce; border-radius:20px; padding:10px; font-weight:600; cursor:pointer; font-size:14px; font-family:inherit; }
 .separador { text-align:center; color:var(--suave); font-size:12px; margin:14px 0; }
 .dlg-botons { display:flex; gap:8px; flex-wrap:wrap; margin-top:14px; }
 .dlg-error { color:var(--rojo); font-size:13px; min-height:1em; margin:0; }
