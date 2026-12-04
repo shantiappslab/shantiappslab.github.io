@@ -123,5 +123,80 @@
   "fecha": "2026-12-03",
   "resultado": "descartado",
   "motivo": "PDF ilegible y bases de abril 2026"
+ },
+ "https://www.elespanol.com/zona_n/sorteos/wah-show-descubre-diciembre-espectaculo-mundo-habla/1_2282.html": {
+  "fecha": "2026-12-04",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/descubre-tambalea-nuevo-libro-juan-abarca/1_2305.html": {
+  "fecha": "2026-12-04",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/asiste-preestreno-madrid-jupiter-nuevo-thriller-menochet/1_2304.html": {
+  "fecha": "2026-12-04",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/descubre-tantra-carabanchel-comedia-amistad-masculina/1_2302.html": {
+  "fecha": "2026-12-04",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/partidazo-atletico-madrid-valencia-siente-pasion-metropolitano/1_2300.html": {
+  "fecha": "2026-12-04",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/vive-bernabeu-mejor-forma-real-madrid-osasuna/1_2299.html": {
+  "fecha": "2026-12-04",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/vive-autentica-navidad-jerezana-zambomba-teatro-flamenco/1_2293.html": {
+  "fecha": "2026-12-04",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/miradas-infinitas-cineclub-pelicula-solo-principio/1_2286.html": {
+  "fecha": "2026-12-04",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/vive-diciembre-experiencia-unica-the-island-neverland/1_2289.html": {
+  "fecha": "2026-12-04",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/teatro-real-espera-simon-boccanegra-palco-espanol/1_2307.html": {
+  "fecha": "2026-12-04",
+  "resultado": "descartado",
+  "motivo": "bases con fechas incoherentes (fin anterior al inicio)"
+ },
+ "https://www.laliga.com/es-ES/noticias/el-calendario-de-adviento-de-laliga-24-dias-102-ganadores-y-premios-de-autentico-campeon": {
+  "fecha": "2026-12-04",
+  "resultado": "descartado",
+  "motivo": "nota de 2025, no se confirma edición 2026"
+ },
+ "https://www.unicajabanco.es/content/dam/unicaja/bases-de-promociones-y-campanas/bases-sorteo-entradas-tour-bernabeu-2026-2027.pdf": {
+  "fecha": "2026-12-04",
+  "resultado": "descartado",
+  "motivo": "solo para titulares de tarjeta Real Madrid contratada en Unicaja"
+ },
+ "https://www.ikea.com/es/es/files/pdf/9d/11/9d118e6e/bases-legales-promocia-n-ruleta-ikea-family.pdf": {
+  "fecha": "2026-12-04",
+  "resultado": "descartado",
+  "motivo": "promoción de enero 2026 con compra, terminada"
+ },
+ "https://cocinakiries.ppr.groupe-bel.com/legal/BasesLegales.pdf": {
+  "fecha": "2026-12-04",
+  "resultado": "descartado",
+  "motivo": "PDF ilegible, bases de 2025"
+ },
+ "https://www.skoda.es/_doc/51b72819-e7d2-4bcd-8d5a-25a24c5f4c00": {
+  "fecha": "2026-12-04",
+  "resultado": "descartado",
+  "motivo": "PDF ilegible, bases de 2025"
  }
 }

@@ -615,7 +615,430 @@
     "detalle": "200",
     "fallos": 0
    }
+  },
+  {
+   "id": "7d30aeec61d2ac25",
+   "url": "https://www.elespanol.com/zona_n/sorteos/wah-show-descubre-diciembre-espectaculo-mundo-habla/1_2282.html",
+   "titulo": "Sortean entradas para el espectáculo WAH Show de IFEMA entre suscriptores",
+   "organizador": "El León de El Español Publicaciones, S.A.",
+   "premio": "3 entradas dobles y 1 triple para WAH Show el 13/12/2026 en Espacio WAH (IFEMA, Madrid), con propuesta gastronómica y dos bebidas",
+   "fecha_fin": "2026-12-10",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-04",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/wah-show-descubre-diciembre-espectaculo-mundo-habla/1_2282.html",
+    "titulo": "Sortean entradas para el espectáculo WAH Show de IFEMA entre suscriptores",
+    "organizador": "El León de El Español Publicaciones, S.A.",
+    "premio": "3 entradas dobles y 1 triple para WAH Show el 13/12/2026 en Espacio WAH (IFEMA, Madrid), con propuesta gastronómica y dos bebidas",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 4,
+    "fecha_inicio": "2026-11-13",
+    "fecha_fin": "2026-12-10",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/wah-show-descubre-diciembre-espectaculo-mundo-habla/1_2282.html",
+    "url_bases_legales": null,
+    "categoria": "experiencias",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  },
+  {
+   "id": "6a93d30fc37a908c",
+   "url": "https://www.elespanol.com/zona_n/sorteos/descubre-tambalea-nuevo-libro-juan-abarca/1_2305.html",
+   "titulo": "Sortean 5 ejemplares del libro de Juan Abarca «Cuando todo se tambalea»",
+   "organizador": "El León de El Español Publicaciones, S.A.",
+   "premio": "5 ejemplares del libro «Cuando todo se tambalea», de Juan Abarca",
+   "fecha_fin": "2027-01-07",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-04",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/descubre-tambalea-nuevo-libro-juan-abarca/1_2305.html",
+    "titulo": "Sortean 5 ejemplares del libro de Juan Abarca «Cuando todo se tambalea»",
+    "organizador": "El León de El Español Publicaciones, S.A.",
+    "premio": "5 ejemplares del libro «Cuando todo se tambalea», de Juan Abarca",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 5,
+    "fecha_inicio": "2026-11-27",
+    "fecha_fin": "2027-01-07",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/descubre-tambalea-nuevo-libro-juan-abarca/1_2305.html",
+    "url_bases_legales": null,
+    "categoria": "otros",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  },
+  {
+   "id": "ccb7620dadbc28f9",
+   "url": "https://www.elespanol.com/zona_n/sorteos/asiste-preestreno-madrid-jupiter-nuevo-thriller-menochet/1_2304.html",
+   "titulo": "Sortean entradas para el preestreno del thriller Jupiter en Madrid",
+   "organizador": "El León de El Español Publicaciones, S.A.",
+   "premio": "10 entradas dobles para el preestreno de Jupiter (V.O.S.E.) el 19/01/2027 a las 20:00 en el Instituto Francés de Madrid",
+   "fecha_fin": "2027-01-18",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-04",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/asiste-preestreno-madrid-jupiter-nuevo-thriller-menochet/1_2304.html",
+    "titulo": "Sortean entradas para el preestreno del thriller Jupiter en Madrid",
+    "organizador": "El León de El Español Publicaciones, S.A.",
+    "premio": "10 entradas dobles para el preestreno de Jupiter (V.O.S.E.) el 19/01/2027 a las 20:00 en el Instituto Francés de Madrid",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 10,
+    "fecha_inicio": null,
+    "fecha_fin": "2027-01-18",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/asiste-preestreno-madrid-jupiter-nuevo-thriller-menochet/1_2304.html",
+    "url_bases_legales": null,
+    "categoria": "experiencias",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  },
+  {
+   "id": "8ad903d3237afa8c",
+   "url": "https://www.elespanol.com/zona_n/sorteos/descubre-tantra-carabanchel-comedia-amistad-masculina/1_2302.html",
+   "titulo": "Sortean entradas para la comedia «Tantra en Carabanchel» en Madrid",
+   "organizador": "El León de El Español Publicaciones, S.A.",
+   "premio": "6 entradas dobles para «Tantra en Carabanchel», el 28/12 a las 18:00 en el Teatro Arlequín Gran Vía",
+   "fecha_fin": "2026-12-24",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-04",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/descubre-tantra-carabanchel-comedia-amistad-masculina/1_2302.html",
+    "titulo": "Sortean entradas para la comedia «Tantra en Carabanchel» en Madrid",
+    "organizador": "El León de El Español Publicaciones, S.A.",
+    "premio": "6 entradas dobles para «Tantra en Carabanchel», el 28/12 a las 18:00 en el Teatro Arlequín Gran Vía",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 6,
+    "fecha_inicio": "2026-11-26",
+    "fecha_fin": "2026-12-24",
+    "ambito": "España peninsular",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/descubre-tantra-carabanchel-comedia-amistad-masculina/1_2302.html",
+    "url_bases_legales": null,
+    "categoria": "experiencias",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  },
+  {
+   "id": "a99247fe754e313d",
+   "url": "https://www.elespanol.com/zona_n/sorteos/partidazo-atletico-madrid-valencia-siente-pasion-metropolitano/1_2300.html",
+   "titulo": "Sortean una entrada doble VIP para el Atlético de Madrid - Valencia",
+   "organizador": "El León de El Español Publicaciones, S.A.",
+   "premio": "1 entrada doble VIP para el Atlético de Madrid - Valencia (13/12/2026) en el Riyadh Air Metropolitano",
+   "fecha_fin": "2026-12-10",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-04",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/partidazo-atletico-madrid-valencia-siente-pasion-metropolitano/1_2300.html",
+    "titulo": "Sortean una entrada doble VIP para el Atlético de Madrid - Valencia",
+    "organizador": "El León de El Español Publicaciones, S.A.",
+    "premio": "1 entrada doble VIP para el Atlético de Madrid - Valencia (13/12/2026) en el Riyadh Air Metropolitano",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-11-25",
+    "fecha_fin": "2026-12-10",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/partidazo-atletico-madrid-valencia-siente-pasion-metropolitano/1_2300.html",
+    "url_bases_legales": null,
+    "categoria": "deporte",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  },
+  {
+   "id": "6b30ef3facd4df0d",
+   "url": "https://www.elespanol.com/zona_n/sorteos/vive-bernabeu-mejor-forma-real-madrid-osasuna/1_2299.html",
+   "titulo": "Sortean una entrada doble VIP para el Real Madrid - Osasuna en el Bernabéu",
+   "organizador": "El León de El Español Publicaciones, S.A.",
+   "premio": "1 entrada doble VIP para el Real Madrid - Osasuna (13/12/2026, 21:00) en el Santiago Bernabéu",
+   "fecha_fin": "2026-12-10",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-04",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/vive-bernabeu-mejor-forma-real-madrid-osasuna/1_2299.html",
+    "titulo": "Sortean una entrada doble VIP para el Real Madrid - Osasuna en el Bernabéu",
+    "organizador": "El León de El Español Publicaciones, S.A.",
+    "premio": "1 entrada doble VIP para el Real Madrid - Osasuna (13/12/2026, 21:00) en el Santiago Bernabéu",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-11-25",
+    "fecha_fin": "2026-12-10",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/vive-bernabeu-mejor-forma-real-madrid-osasuna/1_2299.html",
+    "url_bases_legales": null,
+    "categoria": "deporte",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  },
+  {
+   "id": "471e465350e7607d",
+   "url": "https://www.elespanol.com/zona_n/sorteos/vive-autentica-navidad-jerezana-zambomba-teatro-flamenco/1_2293.html",
+   "titulo": "Sortean entradas para la Zambomba Flamenca del Teatro Flamenco",
+   "organizador": "El León de El Español Publicaciones, S.A.",
+   "premio": "2 entradas dobles para la Zambomba Flamenca en el Teatro Flamenco, el 10/12/2026 a las 22:30",
+   "fecha_fin": "2026-12-09",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-04",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/vive-autentica-navidad-jerezana-zambomba-teatro-flamenco/1_2293.html",
+    "titulo": "Sortean entradas para la Zambomba Flamenca del Teatro Flamenco",
+    "organizador": "El León de El Español Publicaciones, S.A.",
+    "premio": "2 entradas dobles para la Zambomba Flamenca en el Teatro Flamenco, el 10/12/2026 a las 22:30",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 2,
+    "fecha_inicio": "2026-11-23",
+    "fecha_fin": "2026-12-09",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/vive-autentica-navidad-jerezana-zambomba-teatro-flamenco/1_2293.html",
+    "url_bases_legales": null,
+    "categoria": "experiencias",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  },
+  {
+   "id": "d62bb2bd9f7e3f97",
+   "url": "https://www.elespanol.com/zona_n/sorteos/miradas-infinitas-cineclub-pelicula-solo-principio/1_2286.html",
+   "titulo": "Sortean invitaciones dobles para el cineclub Miradas Infinitas",
+   "organizador": "El León de El Español Publicaciones, S.A.",
+   "premio": "10 invitaciones dobles para el evento del 28/01/2027 a las 19:00 en el Auditorio Daniel y Nina",
+   "fecha_fin": "2027-01-26",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-04",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/miradas-infinitas-cineclub-pelicula-solo-principio/1_2286.html",
+    "titulo": "Sortean invitaciones dobles para el cineclub Miradas Infinitas",
+    "organizador": "El León de El Español Publicaciones, S.A.",
+    "premio": "10 invitaciones dobles para el evento del 28/01/2027 a las 19:00 en el Auditorio Daniel y Nina",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 10,
+    "fecha_inicio": "2026-11-17",
+    "fecha_fin": "2027-01-26",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/miradas-infinitas-cineclub-pelicula-solo-principio/1_2286.html",
+    "url_bases_legales": null,
+    "categoria": "experiencias",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  },
+  {
+   "id": "5e5e605627f9d119",
+   "url": "https://www.elespanol.com/zona_n/sorteos/vive-diciembre-experiencia-unica-the-island-neverland/1_2289.html",
+   "titulo": "Sortean entradas familiares para The Island of NEVERLAND en Madrid",
+   "organizador": "El León de El Español Publicaciones, S.A.",
+   "premio": "12 entradas cuádruples para The Island of NEVERLAND, 13/12/2026 a las 12:30 en Espacio Ibercaja Delicias (Madrid)",
+   "fecha_fin": "2026-12-10",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-04",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/vive-diciembre-experiencia-unica-the-island-neverland/1_2289.html",
+    "titulo": "Sortean entradas familiares para The Island of NEVERLAND en Madrid",
+    "organizador": "El León de El Español Publicaciones, S.A.",
+    "premio": "12 entradas cuádruples para The Island of NEVERLAND, 13/12/2026 a las 12:30 en Espacio Ibercaja Delicias (Madrid)",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 12,
+    "fecha_inicio": "2026-11-18",
+    "fecha_fin": "2026-12-10",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/vive-diciembre-experiencia-unica-the-island-neverland/1_2289.html",
+    "url_bases_legales": null,
+    "categoria": "infantil",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-04T05:36:53Z"
+ "actualizado": "2026-12-04T07:11:26Z"
 }
