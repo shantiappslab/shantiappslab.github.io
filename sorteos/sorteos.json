@@ -48,8 +48,8 @@
    "pais": "ES",
    "enlace": {
     "comprobado": "2026-12-04",
-    "estado": "ok",
-    "detalle": "200",
+    "estado": "dudoso",
+    "detalle": "HTTP 403",
     "fallos": 0
    }
   },
@@ -617,5 +617,5 @@
    }
   }
  ],
- "actualizado": "2026-12-04T01:46:47Z"
+ "actualizado": "2026-12-04T05:36:53Z"
 }
