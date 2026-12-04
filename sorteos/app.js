@@ -69,12 +69,13 @@
     });
     let vacio = $(':scope > .vacio', lista);
     if (!vacio) { vacio = document.createElement('p'); vacio.className = 'vacio'; lista.append(vacio); }
-    vacio.textContent = 'No hay sorteos en esta vista.';
-    vacio.hidden = visibles > 0 || estado.vista === 'finalizados';
+    let acabadosVisibles = 0;
     if (acabados) {
       acabados.hidden = estado.vista !== 'activos' && estado.vista !== 'finalizados';
-      $$('.tarjeta', acabados).forEach((t) => { const d = porId[t.dataset.id]; t.hidden = !d || !coincide(d); });
+      $$('.tarjeta', acabados).forEach((t) => { const d = porId[t.dataset.id]; t.hidden = !d || !coincide(d); acabadosVisibles += !t.hidden; });
     }
+    vacio.textContent = estado.vista === 'finalizados' ? 'No hay sorteos terminados hace poco.' : 'No hay sorteos en esta vista.';
+    vacio.hidden = estado.vista === 'finalizados' ? acabadosVisibles > 0 : visibles > 0;
   }
   $$('.pestanas button').forEach((b) => b.addEventListener('click', () => {
     $$('.pestanas button').forEach((x) => x.classList.toggle('activo', x === b));

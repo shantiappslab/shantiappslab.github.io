@@ -1,11 +1,17 @@
 rules_version = '2';
 
-// Votos de la web de sorteos (plan gratuito Spark). Lo usa sorteos/app.js.
-// - Lectura pública de los contadores (sorteos/{id}.grados).
-// - Votar: solo con cuenta de Google o correo verificado. Un voto por cuenta y sorteo (+1 o -1), guardado en
-//   sorteos/{id}/votos/{uid} en la MISMA operación que suma el contador: si no cuadran, no se guarda nada.
-// - El voto se puede girar (de − a + o al revés): el contador se mueve 2.
-// - El contador del sorteo lo crea el primer voto. Los id son los de sorteos.json (16 caracteres hexadecimales).
+// Comunidad de Sorteoteca (web y app Android), plan gratuito Spark: sin servidor ni Cloud Functions.
+// Lo usan sorteos/app.js y la app (Sorteoteca/app-android, datos/Comunidad.kt). El bot sin credenciales
+// (sorteos/bot/comunidad.py, GitHub Actions) solo LEE lo público y publica su resultado en el repositorio.
+//
+// - Votos: lectura pública de los contadores (sorteos/{id}.grados). Votar pide cuenta de Google o correo verificado.
+//   Un voto por cuenta y sorteo (+1 o -1), guardado en sorteos/{id}/votos/{uid} en la MISMA operación que suma el
+//   contador: si no cuadran, no se guarda nada. El voto se puede girar (el contador se mueve 2).
+// - Comentarios (comentarios/{id}): lectura pública. Escribir pide cuenta; sin enlaces; como mucho uno cada 30 s
+//   (limites/{uid}.comentario se pone a la hora del servidor en la misma operación). Su autor lo puede borrar.
+// - Denuncias (denuncias/{comentario}_{uid}): una por cuenta y comentario. El bot oculta los denunciados.
+// - Propuestas de sorteos (propuestas/{id}): un enlace y una nota; como mucho una por minuto. El bot comprueba el
+//   enlace y la tarea de IA las revisa antes de publicarlas.
 service cloud.firestore {
   match /databases/{database}/documents {
 
@@ -20,6 +26,25 @@ service cloud.firestore {
 
     function contador(id) {
       return /databases/$(database)/documents/sorteos/$(id);
+    }
+
+    function limite() {
+      return /databases/$(database)/documents/limites/$(request.auth.uid);
+    }
+
+    // La marca de tiempo `campo` de limites/{uid} se ha puesto ahora y la anterior es de hace más de `segundos`.
+    function respetaLimite(campo, segundos) {
+      return getAfter(limite()).data.get(campo, null) == request.time
+        && (!exists(limite()) || get(limite()).data.get(campo, null) == null
+            || get(limite()).data.get(campo, null) < request.time - duration.value(segundos, 's'));
+    }
+
+    function texto(valor, minimo, maximo) {
+      return valor is string && valor.size() >= minimo && valor.size() <= maximo;
+    }
+
+    function sinEnlaces(valor) {
+      return !valor.lower().matches('(?s).*(https?://|www[.]|[a-z0-9-]+[.](com|es|net|org|io|ly|me|co|info|xyz|top)(/|\\s|$)).*');
     }
 
     match /sorteos/{id} {
@@ -63,6 +88,56 @@ service cloud.firestore {
           && request.resource.data.valor == -resource.data.valor
           && getAfter(contador(id)).data.grados == get(contador(id)).data.grados + 2 * request.resource.data.valor;
       }
+    }
+
+    // Marcas de tiempo para limitar comentarios y propuestas. Solo se pueden poner a la hora actual del servidor.
+    match /limites/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if registrado() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['comentario', 'propuesta'])
+        && (request.resource.data.get('comentario', null) == request.time
+            || request.resource.data.get('comentario', null) == (resource == null ? null : resource.data.get('comentario', null)))
+        && (request.resource.data.get('propuesta', null) == request.time
+            || request.resource.data.get('propuesta', null) == (resource == null ? null : resource.data.get('propuesta', null)));
+    }
+
+    match /comentarios/{cid} {
+      allow read: if true;
+      allow create: if registrado()
+        && request.resource.data.keys().hasOnly(['sorteo', 'uid', 'nombre', 'texto', 'creado'])
+        && request.resource.data.keys().hasAll(['sorteo', 'uid', 'nombre', 'texto', 'creado'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.sorteo is string && request.resource.data.sorteo.matches('[0-9a-f]{16}')
+        && texto(request.resource.data.nombre, 1, 40) && sinEnlaces(request.resource.data.nombre)
+        && texto(request.resource.data.texto, 2, 1000) && sinEnlaces(request.resource.data.texto)
+        && request.resource.data.creado == request.time
+        && respetaLimite('comentario', 30);
+      allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
+    }
+
+    match /denuncias/{did} {
+      allow read: if true;
+      allow create: if registrado()
+        && request.resource.data.keys().hasOnly(['comentario', 'uid', 'creado'])
+        && request.resource.data.keys().hasAll(['comentario', 'uid', 'creado'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.comentario is string
+        && did == request.resource.data.comentario + '_' + request.auth.uid
+        && exists(/databases/$(database)/documents/comentarios/$(request.resource.data.comentario))
+        && request.resource.data.creado == request.time;
+    }
+
+    match /propuestas/{pid} {
+      allow read: if true;
+      allow create: if registrado()
+        && request.resource.data.keys().hasOnly(['url', 'nota', 'uid', 'creado'])
+        && request.resource.data.keys().hasAll(['url', 'uid', 'creado'])
+        && request.resource.data.uid == request.auth.uid
+        && texto(request.resource.data.url, 12, 500) && request.resource.data.url.matches('https?://[^\\s]+')
+        && (!('nota' in request.resource.data) || texto(request.resource.data.nota, 0, 500))
+        && request.resource.data.creado == request.time
+        && respetaLimite('propuesta', 60);
+      allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
     }
   }
 }
