@@ -11,7 +11,7 @@
  },
  "analitica_web": {
   "_ayuda": "Cloudflare Web Analytics: cuenta gratuita, sin cookies (no hace falta aviso de cookies). Pegar aquí el token del fragmento JS que da Cloudflare; vacío = no se mide.",
-  "cloudflare_token": ""
+  "cloudflare_token": "f801743ce9d3494dafb2bdde583525cd"
  },
  "firebase": {
   "proyecto": "",
