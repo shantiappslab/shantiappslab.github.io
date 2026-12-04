@@ -24,21 +24,27 @@
 <link rel="icon" href="/sorteos/icono-192.png?v=757b03ff" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/sorteos/apple-touch-icon.png?v=757b03ff">
 <link rel="manifest" href="/sorteos/manifest.webmanifest">
-<link rel="stylesheet" href="/sorteos/estilo.css?v=d42ba984">
-<script src="/sorteos/app.js?v=d42ba984" defer></script>
+<link rel="stylesheet" href="/sorteos/estilo.css?v=b4650791">
+<script src="/sorteos/app.js?v=b4650791" defer></script>
 </head>
 <body>
-<header class="cab"><a class="marca" href="/sorteos/"><img src="/sorteos/icono.svg?v=757b03ff" width="30" height="30" alt="">Sorteoteca</a><button type="button" class="cab-cuenta" data-accion="cuenta"><span>Entrar</span></button></header>
+<header class="cab"><a class="marca" href="/sorteos/"><img src="/sorteos/icono.svg?v=757b03ff" width="30" height="30" alt="">Sorteoteca</a><a class="cab-proponer" href="/sorteos/proponer/" title="Proponer un sorteo que no esté en la lista">＋ Proponer</a><button type="button" class="cab-cuenta" data-accion="cuenta"><span>Entrar</span></button></header>
 <main class="ficha texto"><h1>Privacidad</h1>
 <p>Esta política vale para la web Sorteoteca y para la app Sorteoteca para Android. Responsable: Shanti Lab (shantiappslab@gmail.com).
-Las dos se pueden usar sin cuenta.</p>
+Las dos se pueden usar sin cuenta; la cuenta solo hace falta para votar, comentar y proponer sorteos.</p>
+<h2>Cuenta, votos, comentarios y propuestas (web y app)</h2>
+<ul><li><b>Cuenta:</b> puedes entrar con tu cuenta de Google o con un correo verificado. Usamos Firebase Authentication
+(Google): guarda tu correo, tu nombre de Google si entras con Google y un identificador interno. No vemos tu contraseña.</li>
+<li><b>Votos:</b> por cada voto guardamos ese identificador, si es a favor o en contra y la fecha. Los votos solo se muestran sumados.</li>
+<li><b>Comentarios:</b> guardamos el texto, el nombre público que elijas, la fecha, el sorteo y tu identificador. Los
+comentarios son públicos (se ven el nombre público y el texto, nunca el correo). Un programa revisa los comentarios para
+ocultar el spam y los que se denuncian.</li>
+<li><b>Propuestas de sorteos:</b> guardamos el enlace, la nota, la fecha y tu identificador, para revisarlas.</li>
+<li>Los datos se guardan en Google Cloud Firestore (servidores de la Unión Europea).</li></ul>
 <h2>En la web</h2>
 <ul><li><b>Estadísticas de visitas:</b> usamos Cloudflare Web Analytics, que cuenta las visitas sin cookies y sin guardar
 datos que te identifiquen (no guarda tu IP ni te sigue entre webs).</li>
-<li><b>Cuenta y votos:</b> para votar los sorteos hace falta entrar con una cuenta de Google o con un correo verificado.
-Usamos Firebase Authentication (Google): tu correo y un identificador interno. No vemos tu contraseña. Por cada voto
-guardamos ese identificador, si es a favor o en contra y la fecha. Los votos solo se muestran sumados.</li>
-<li>No hay publicidad en la web. Tu navegador guarda en su memoria local tus votos y tu sesión para no tener que entrar cada vez.</li></ul>
+<li>No hay publicidad en la web. Tu navegador guarda en su memoria local tus votos, tu nombre público y tu sesión para no tener que entrar cada vez.</li></ul>
 <h2>En la app para Android</h2>
 <ul><li><b>Publicidad:</b> la app muestra anuncios de Google AdMob. Al abrirla por primera vez te preguntamos si aceptas
 anuncios personalizados; puedes cambiarlo cuando quieras en «Información › Opciones de privacidad». AdMob puede usar el
@@ -49,21 +55,24 @@ mejorar la app. Solo se activa si lo aceptas en el mismo mensaje.</li>
 <li><b>Tus listas:</b> los sorteos que guardas o marcas como «Ya participo» se quedan solo en tu móvil. No los enviamos a ningún sitio.</li>
 <li>La app descarga cada día la lista de sorteos de esta web.</li></ul>
 <h2>Borrar tus datos</h2>
-<p>Escríbenos a shantiappslab@gmail.com desde el correo de tu cuenta y borraremos la cuenta y sus votos. Los datos de la
-app se borran al desinstalarla o al borrar sus datos en los ajustes de Android.</p>
+<p>Puedes borrar tu cuenta tú mismo: en la web, pulsa tu nombre arriba a la derecha › «Borrar mi cuenta»; en la app,
+«Información › Tu cuenta › Borrar mi cuenta». Se borran la cuenta, tus comentarios y tus propuestas; los votos se quedan
+solo como parte de la suma, sin ningún dato tuyo. También puedes escribirnos a shantiappslab@gmail.com desde el correo
+de tu cuenta y lo borramos nosotros en menos de 30 días. Los datos de la app se borran al desinstalarla o al borrar sus
+datos en los ajustes de Android.</p>
 <h2>Los sorteos</h2>
 <p>No organizamos ningún sorteo ni recogemos datos para participar: cada sorteo se hace en la web de su organizador, con sus propias bases y su propia política de privacidad.</p>
-<p>Última actualización: 3 de diciembre de 2026.</p>
+<p>Última actualización: 4 de diciembre de 2026.</p>
 </main>
 <footer class="pie-web">
 <p>Sorteoteca recoge cada día sorteos de las webs oficiales de las marcas y del registro de sorteos ante notario, y los resume con sus requisitos. No organizamos ningún sorteo: lee siempre las bases legales antes de participar.</p>
 <p><a href="/sorteos/">Sorteos activos</a> · <a href="/sorteos/sin-compra/">Sorteos sin compra</a></p>
 <p>Por categoría: <a href="/sorteos/alimentacion/">Comida</a> · <a href="/sorteos/experiencias/">Entradas</a> · <a href="/sorteos/tecnologia/">Tecnología</a> · <a href="/sorteos/dinero/">Dinero</a> · <a href="/sorteos/hogar/">Hogar</a></p>
-<p><a href="/sorteos/guia/">Guías</a> · <a href="/sorteos/guia/como-ganar-sorteos/">Cómo ganar sorteos</a> · <a href="/sorteos/guia/sorteos-falsos/">Sorteos falsos</a> · <a href="/sorteos/guia/premios-hacienda/">Premios y Hacienda</a> · <a href="/sorteos/privacidad/">Privacidad</a></p>
+<p><a href="/sorteos/guia/">Guías</a> · <a href="/sorteos/guia/como-ganar-sorteos/">Cómo ganar sorteos</a> · <a href="/sorteos/guia/sorteos-falsos/">Sorteos falsos</a> · <a href="/sorteos/guia/premios-hacienda/">Premios y Hacienda</a> · <a href="/sorteos/proponer/">Proponer un sorteo</a> · <a href="/sorteos/privacidad/">Privacidad</a></p>
 </footer>
 <dialog class="dlg" id="dlg-cuenta"><div id="cuenta-cos"></div></dialog>
 <div class="aviso-flotante" id="toast" role="status" hidden></div>
-<script id="cfg" type="application/json">{"proyecto": "", "clave": "", "version": "10.14.1"}</script>
+<script id="cfg" type="application/json">{"proyecto": "sorteoteca", "clave": "AIzaSyANzn88kR1k-7Eu6sh69Pjr1n931T5ruWY", "version": "10.14.1"}</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f801743ce9d3494dafb2bdde583525cd"}'></script>
 </body>
 </html>

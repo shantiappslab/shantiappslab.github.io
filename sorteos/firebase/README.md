@@ -1,4 +1,9 @@
-# Firebase de la web de sorteos (votos y cuentas)
+# Firebase de Sorteoteca (cuentas, votos, comentarios y propuestas)
+
+**Estado (4-12-2026): configurado.** Proyecto `sorteoteca` (el mismo de la app Android), Firestore `(default)` en
+`eur3`, Authentication con Google y correo/contraseña, dominio `shantiappslab.github.io` autorizado, app web
+«Web de sorteos» registrada y su clave limitada a `https://shantiappslab.github.io/*` y `https://sorteoteca.firebaseapp.com/*`.
+Las reglas publicadas son las de `firestore.rules`: si se cambian, hay que volver a publicarlas en la consola.
 
 Igual que en PiriSnow: cuentas con **Firebase Authentication** (Google o correo verificado) y votos en
 **Firestore**, en el **plan Spark** (gratis, sin tarjeta: si se pasan los límites diarios deja de funcionar
@@ -31,6 +36,13 @@ y al entrar con Google sale el nombre de esta web y no el de PiriSnow.
 
 - `sorteos/{id}`: `grados` (la suma de votos). Lectura pública.
 - `sorteos/{id}/votos/{uid}`: `valor` (+1 o −1) y `creado`. Solo lo lee su dueño.
+- `comentarios/{id}`: `sorteo`, `uid`, `nombre`, `texto` (sin enlaces), `creado`. Lectura pública; lo borra su autor.
+- `denuncias/{comentario}_{uid}`: una por cuenta y comentario. Lectura pública (la lee el bot).
+- `propuestas/{id}`: `url`, `nota`, `uid`, `creado`. Lectura pública (la lee el bot).
+- `limites/{uid}`: hora del último comentario y de la última propuesta (uno cada 30 s, una por minuto).
+
+El bot `sorteos/bot/comunidad.py` (GitHub Actions, cada 2 horas, sin credenciales) lee lo público y publica
+`sorteos/datos/comunidad.json` (comentarios ocultos y contadores) y `sorteos/propuestas.json` (para la tarea de IA).
 
 Las reglas exigen que el voto y el contador cambien en la misma operación y cuadren: no se puede votar dos veces
 ni inflar el contador a mano.

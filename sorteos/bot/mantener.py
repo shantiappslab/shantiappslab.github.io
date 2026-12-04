@@ -4,13 +4,19 @@
 2. Pasa a "finalizado" los sorteos cuya fecha de fin ya ha pasado, y borra los finalizados hace
    más de DIAS_FINALIZADOS días.
 3. Marca como caducadas las pistas vencidas y olvida las URLs de vistos.json muy antiguas.
+4. Comprueba los enlaces de los sorteos activos (enlaces.py). Si el de participar da «roto» (404, el dominio no
+   existe...) DIAS_ROTO días seguidos, el sorteo se marca con "enlace_roto": true: la web lo avisa y la tarea de IA
+   lo revisa (si el sorteo ya no existe, lo da por terminado).
 
-Uso: python3 sorteos/bot/mantener.py [--sin-registro]
+Uso: python3 sorteos/bot/mantener.py [--sin-registro] [--sin-enlaces]
      (la fecha de hoy se puede fijar con la variable SORTEOS_HOY=AAAA-MM-DD para pruebas)
 """
 import sys
 
 import comun
+import enlaces
+
+DIAS_ROTO = 2
 
 
 def actualizar_pistas(pistas, hoy):
@@ -59,6 +65,26 @@ def caducar(datos, pistas, vistos, hoy):
     print(f"Sorteos finalizados hoy: {finalizados}; borrados por antiguos: {borrados}")
 
 
+def comprobar_enlaces(datos, hoy):
+    activos = [s for s in datos["sorteos"] if s["estado"] == "activo"]
+    destino = {s["id"]: s["ficha"].get("url_participacion") or s["url"] for s in activos}
+    resultados = enlaces.comprobar_varios(destino.values())
+    rotos = 0
+    for s in activos:
+        r = resultados.get(destino[s["id"]], {"estado": "dudoso", "detalle": ""})
+        antes = s.get("enlace") or {}
+        fallos = (antes.get("fallos", 0) + 1) if r["estado"] == "roto" else 0
+        s["enlace"] = {"comprobado": hoy, "estado": r["estado"], "detalle": r["detalle"], "fallos": fallos}
+        if fallos >= DIAS_ROTO:
+            s["enlace_roto"] = True
+            rotos += 1
+        elif r["estado"] == "ok":
+            s.pop("enlace_roto", None)
+        rotos_txt = f" ({r['detalle']})" if r["estado"] != "ok" else ""
+        print(f"  enlace {r['estado']}{rotos_txt}: {s['titulo'][:60]}")
+    print(f"Enlaces comprobados: {len(activos)}; marcados como rotos: {rotos}")
+
+
 def main():
     hoy = comun.hoy()
     datos = comun.leer(comun.RUTA_SORTEOS, {"sorteos": []})
@@ -68,6 +94,8 @@ def main():
     if "--sin-registro" not in sys.argv and comun.fuentes().get("registro_notarial", True):
         actualizar_pistas(pistas, hoy)
     caducar(datos, pistas, vistos, hoy)
+    if "--sin-enlaces" not in sys.argv:
+        comprobar_enlaces(datos, hoy)
 
     datos["actualizado"] = comun.ahora()
     comun.escribir(comun.RUTA_SORTEOS, datos)

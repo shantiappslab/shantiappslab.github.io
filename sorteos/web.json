@@ -14,8 +14,8 @@
   "cloudflare_token": "f801743ce9d3494dafb2bdde583525cd"
  },
  "firebase": {
-  "proyecto": "",
-  "clave": "",
+  "proyecto": "sorteoteca",
+  "clave": "AIzaSyANzn88kR1k-7Eu6sh69Pjr1n931T5ruWY",
   "version_js": "10.14.1"
  }
 }

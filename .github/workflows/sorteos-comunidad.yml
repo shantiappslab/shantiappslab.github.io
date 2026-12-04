@@ -1,0 +1,41 @@
+# Comunidad de Sorteoteca (web y app), SIN IA y SIN credenciales: no gasta nada.
+# Cada 2 horas lee de Firestore lo público (comentarios, denuncias y propuestas de sorteos) con sorteos/bot/comunidad.py:
+# - publica en sorteos/datos/comunidad.json los comentarios ocultos (spam, denunciados) y cuántos tiene cada sorteo;
+# - apunta las propuestas nuevas en sorteos/propuestas.json con el enlace comprobado, para la tarea de IA.
+name: Sorteos - comunidad
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sorteos
+  cancel-in-progress: false
+
+jobs:
+  comunidad:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Revisar comentarios y propuestas
+        run: python3 sorteos/bot/comunidad.py
+      - name: Publicar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sorteos/datos/comunidad.json sorteos/propuestas.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "Sorteos: comunidad $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase
+            git push
+          fi

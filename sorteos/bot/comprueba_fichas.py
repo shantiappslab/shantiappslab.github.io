@@ -18,6 +18,7 @@ Formato del borrador:
   {"fichas": [{
       "url": "https://marca.es/sorteo-navidad",     página oficial del sorteo (no redes sociales)
       "notario_id": "75185",                       solo si viene de una pista del registro notarial
+      "propuesta_id": "aB3...",                    solo si viene de una propuesta de un usuario (propuestas.json)
       "titulo": "Sortean ...", "organizador": "...", "premio": "...",
       "valor_estimado_eur": 300 | null, "numero_ganadores": 1 | null,
       "fecha_inicio": "AAAA-MM-DD" | null, "fecha_fin": "AAAA-MM-DD",
@@ -26,13 +27,15 @@ Formato del borrador:
       "url_participacion": "https://..." | null, "url_bases_legales": "https://..." | null,
       "categoria": "tecnologia", "esfuerzo": "bajo", "senales_estafa": [], "confianza": "alta"}],
    "descartadas": [{"url": "https://...", "motivo": "es un listado, no un sorteo"}],
-   "pistas_sin_web": ["75185"]}
+   "pistas_sin_web": ["75185"],
+   "propuestas_descartadas": [{"id": "aB3...", "motivo": "ya terminó"}]}
 """
 import datetime as dt
 import json
 import sys
 
 import comun
+import comunidad
 
 LIMITES = {"titulo": 120, "organizador": 80, "premio": 200, "ambito": 80}
 LIMITE_DESCRIPCION = 160
@@ -183,8 +186,19 @@ def datos_notario(pista):
                                   "fecha_protocolo", "colegio", "url_bases")}
 
 
-def procesar(borrador, datos, pistas, vistos, hoy, excluidos):
+def marca_propuesta(propuestas, f, estado, motivo="", sorteo_id=None):
+    """Apunta en propuestas.json qué ha pasado con la propuesta de la que sale una ficha (si sale de una)."""
+    pid = f.get("propuesta_id") if isinstance(f, dict) else None
+    p = next((p for p in propuestas if pid and p["id"] == str(pid)), None)
+    if p:
+        p.update(estado=estado, motivo=str(motivo)[:200])
+        if sorteo_id:
+            p["sorteo"] = sorteo_id
+
+
+def procesar(borrador, datos, pistas, vistos, hoy, excluidos, propuestas=None):
     """Aplica el borrador al estado. Devuelve (publicadas, a_corregir, rechazadas, repetidas) como listas de textos."""
+    propuestas = [] if propuestas is None else propuestas
     publicadas, corregir, rechazadas, repetidas = [], [], [], []
     por_url = {s["url"]: s for s in datos["sorteos"]}
     pais = comun.fuentes().get("pais", "ES")  # de momento, solo España
@@ -202,6 +216,7 @@ def procesar(borrador, datos, pistas, vistos, hoy, excluidos):
             continue
         except Rechazar as e:
             rechazadas.append(f"{nombre}: {e}")
+            marca_propuesta(propuestas, f, "descartada", e)
             if isinstance(f, dict) and isinstance(f.get("url"), str) and f["url"].startswith("http"):
                 url = comun.normalizar_url(f["url"])
                 if url not in por_url:
@@ -219,20 +234,24 @@ def procesar(borrador, datos, pistas, vistos, hoy, excluidos):
                 repetidas.append(f"{nombre}: ya estaba publicado; ahora consta con bases ante notario")
             else:
                 repetidas.append(f"{nombre}: ya estaba publicado")
+            marca_propuesta(propuestas, f, "ya_publicado", "ese sorteo ya está en la web", existente["id"])
             continue
         h = comun.huella(ficha["organizador"], ficha["premio"], ficha["fecha_fin"])
         if h in huellas:
             repetidas.append(f"{nombre}: es el mismo sorteo que uno ya publicado desde otra URL")
             vistos[url] = {"fecha": hoy, "resultado": "duplicado", "motivo": "mismo organizador, premio y fecha"}
+            marca_propuesta(propuestas, f, "ya_publicado", "ese sorteo ya está en la web", h)
             continue
 
         sorteo = {"id": h, "url": url, "titulo": ficha["titulo"], "organizador": ficha["organizador"],
                   "premio": ficha["premio"], "fecha_fin": ficha["fecha_fin"], "estado": "activo",
-                  "votos": 0, "origen": "bot", "pais": pais, "creado": hoy, "ficha": ficha, "notario": datos_notario(pista)}
+                  "votos": 0, "origen": "propuesta" if f.get("propuesta_id") else "bot", "pais": pais, "creado": hoy,
+                  "ficha": ficha, "notario": datos_notario(pista)}
         datos["sorteos"].append(sorteo)
         por_url[url] = sorteo
         huellas.add(h)
         vistos[url] = {"fecha": hoy, "resultado": "publicado", "motivo": ""}
+        marca_propuesta(propuestas, f, "publicada", "", h)
         publicadas.append(f"{ficha['titulo']} (fin {ficha['fecha_fin']})"
                           + (" ✓ notario" if pista else ""))
 
@@ -246,6 +265,10 @@ def procesar(borrador, datos, pistas, vistos, hoy, excluidos):
         p = next((p for p in pistas if p["id"] == str(pista_id)), None)
         if p and p["estado"] == "nueva":
             p["estado"] = "sin_web"
+
+    for d in borrador.get("propuestas_descartadas", []) or []:
+        if isinstance(d, dict) and d.get("id"):
+            marca_propuesta(propuestas, {"propuesta_id": d["id"]}, "descartada", d.get("motivo") or "")
 
     return publicadas, corregir, rechazadas, repetidas
 
@@ -267,13 +290,16 @@ def main():
     pistas = comun.leer(comun.RUTA_PISTAS, [])
     vistos = comun.leer(comun.RUTA_VISTOS, {})
     excluidos = comun.fuentes().get("dominios_excluidos", [])
+    propuestas = comun.leer(comunidad.RUTA_PROPUESTAS, [])
 
-    publicadas, corregir, rechazadas, repetidas = procesar(borrador, datos, pistas, vistos, hoy, excluidos)
+    publicadas, corregir, rechazadas, repetidas = procesar(borrador, datos, pistas, vistos, hoy, excluidos, propuestas)
 
     datos["actualizado"] = comun.ahora()
     comun.escribir(comun.RUTA_SORTEOS, datos)
     comun.escribir(comun.RUTA_PISTAS, pistas)
     comun.escribir(comun.RUTA_VISTOS, vistos)
+    if propuestas:
+        comun.escribir(comunidad.RUTA_PROPUESTAS, propuestas)
 
     for titulo, lista in (("PUBLICADAS", publicadas), ("YA ESTABAN", repetidas),
                           ("RECHAZADAS (no se publican; no hay que hacer nada más con ellas)", rechazadas),

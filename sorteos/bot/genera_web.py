@@ -127,8 +127,9 @@ def cabecera(cfg, titulo, descripcion, url, indexar=True, jsonld=None, buscador=
     caja = ('<input id="buscar" type="search" placeholder="Buscar premio, marca…" aria-label="Buscar sorteos">'
             if buscador else "")
     partes.append(f'<header class="cab"><a class="marca" href="/sorteos/"><img src="/sorteos/icono.svg?v={vi}" width="30" '
-                  f'height="30" alt="">{e(marca)}</a>{caja}<button type="button" class="cab-cuenta" data-accion="cuenta">'
-                  f'<span>Entrar</span></button></header>')
+                  f'height="30" alt="">{e(marca)}</a>{caja}<a class="cab-proponer" href="/sorteos/proponer/" '
+                  f'title="Proponer un sorteo que no esté en la lista">＋ Proponer</a><button type="button" class="cab-cuenta" '
+                  f'data-accion="cuenta"><span>Entrar</span></button></header>')
     return "\n".join(partes)
 
 
@@ -138,7 +139,7 @@ def pie(cfg):
     return f"""<footer class="pie-web">
 <p>{e(cfg['marca'])} recoge cada día sorteos de las webs oficiales de las marcas y del registro de sorteos ante notario, y los resume con sus requisitos. No organizamos ningún sorteo: lee siempre las bases legales antes de participar.</p>
 <p><a href="/sorteos/">Sorteos activos</a> · <a href="/sorteos/sin-compra/">Sorteos sin compra</a>{enlaces_categorias(cfg)}</p>
-<p><a href="/sorteos/guia/">Guías</a>{"".join(f' · <a href="/sorteos/guia/{g["slug"]}/">{e(g["corto"])}</a>' for g in cfg.get("_guias", []))}{enlace_app(cfg, " · ", "pie")} · <a href="/sorteos/privacidad/">Privacidad</a></p>
+<p><a href="/sorteos/guia/">Guías</a>{"".join(f' · <a href="/sorteos/guia/{g["slug"]}/">{e(g["corto"])}</a>' for g in cfg.get("_guias", []))}{enlace_app(cfg, " · ", "pie")} · <a href="/sorteos/proponer/">Proponer un sorteo</a> · <a href="/sorteos/privacidad/">Privacidad</a></p>
 </footer>
 <dialog class="dlg" id="dlg-cuenta"><div id="cuenta-cos"></div></dialog>
 <div class="aviso-flotante" id="toast" role="status" hidden></div>
@@ -195,6 +196,9 @@ def chips(s, completo=False):
             if r["tipo"] not in vistos:
                 vistos.add(r["tipo"])
                 out.append(f'<span class="chip" title="{e(r["descripcion"])}">{e(REQUISITOS.get(r["tipo"], r["tipo"]))}</span>')
+    if s.get("enlace_roto") and s["estado"] == "activo":
+        out.append('<span class="aviso" title="Nuestro comprobador diario no ha podido abrir el enlace para participar. '
+                   'Lo estamos revisando.">⚠️ Enlace caído</span>')
     out.append(f'<span class="chip">{e(ESFUERZO[f["esfuerzo"]])}</span>')
     out.append('<span class="aviso">Requiere compra</span>' if f["requiere_compra"] else '<span class="sin-compra">Sin compra</span>')
     return '<div class="chips">' + "".join(out) + "</div>"
@@ -213,7 +217,8 @@ def tarjeta(s):
             f'<h2><a href="{url}">{e(s["titulo"])}</a></h2>'
             f'<div class="premio">🎁 {e(f["premio"])}</div>{chips(s)}'
             f'<div class="pie"><span><span class="cuando" data-fin="{s["fecha_fin"]}" data-estado="{s["estado"]}">{cuando}</span>'
-            f' · <a class="fuente" href="{url}">Ver requisitos</a></span>{boton}</div></div></article>')
+            f' · <a class="fuente" href="{url}">Ver requisitos</a> <a class="n-com" data-id="{e(s["id"])}" '
+            f'href="{url}#comentarios" hidden></a></span>{boton}</div></div></article>')
 
 
 def datos_js(sorteos):
@@ -462,7 +467,8 @@ def pagina_sorteo(cfg, s, sorteos, hoy):
               f'<div class="botones">{"".join(botones)}</div></div></article>',
               f'<section><h2>Cómo participar</h2><ol class="pasos">{pasos_html}</ol></section>',
               f'<section><h2>Datos del sorteo</h2><dl class="datos">{datos}</dl></section>', notario,
-              '<p class="nota">Resumen hecho a partir de la web oficial del sorteo. Si algo no cuadra, mandan las bases legales del organizador.</p>']
+              '<p class="nota">Resumen hecho a partir de la web oficial del sorteo. Si algo no cuadra, mandan las bases legales del organizador.</p>',
+              bloque_comentarios(s)]
     if otros:
         partes.append('<section><h2>Otros sorteos activos</h2><div class="lista">' + "".join(tarjeta(o) for o in otros) + "</div>"
                       + (f'<p><a class="boton-lleu" href="/sorteos/{cat}/">Ver todos: {e(CATEGORIAS_WEB[cat][1].split(":")[0].lower())}</a></p>'
@@ -473,20 +479,64 @@ def pagina_sorteo(cfg, s, sorteos, hoy):
     return "\n".join(partes)
 
 
+def bloque_comentarios(s):
+    """Hueco de los comentarios de un sorteo: los lee y los publica sorteos/app.js (Firestore, colección comentarios)."""
+    return (f'<section class="comentarios" id="comentarios" data-id="{e(s["id"])}"><h2>Comentarios</h2>'
+            '<div id="lista-comentarios"><p class="nota">Cargando comentarios…</p></div>'
+            '<form id="form-comentario" class="formulario com-form" novalidate>'
+            '<label>Tu comentario<textarea name="texto" rows="3" maxlength="1000" required '
+            'placeholder="¿Has participado? ¿Es fácil? ¿Ha ganado alguien?"></textarea></label>'
+            '<label>Nombre público<input name="nombre" maxlength="40" autocomplete="nickname" placeholder="Tu nombre o un apodo"></label>'
+            '<p class="dlg-error" id="com-error" role="alert"></p>'
+            '<div class="dlg-botons"><button class="boto-pri" type="submit">Publicar</button></div>'
+            '<p class="nota">Hace falta una cuenta. Sin enlaces ni datos personales: los comentarios con spam o denunciados se ocultan.</p>'
+            '</form></section>')
+
+
+def pagina_proponer(cfg):
+    """/sorteos/proponer/: formulario para que la gente mande sorteos que faltan (los revisa el bot y la tarea de IA)."""
+    url = cfg["url_base"] + "proponer/"
+    titulo = f"Proponer un sorteo · {cfg['marca']}"
+    descripcion = "¿Conoces un sorteo o concurso de España que no está en Sorteoteca? Mándanos el enlace y lo revisamos para publicarlo."
+    return "\n".join([cabecera(cfg, titulo, descripcion, url), f"""<main class="ficha texto"><p class="miga"><a href="/sorteos/">Sorteos</a> › Proponer</p>
+<h1>Proponer un sorteo</h1>
+<p>¿Has visto un sorteo o concurso abierto en España que no está en {e(cfg['marca'])}? Mándanos el enlace a la web oficial
+del sorteo o a sus bases legales. Si eres la marca que lo organiza, también puedes mandarlo.</p>
+<form id="form-propuesta" class="formulario" novalidate>
+<label>Enlace al sorteo o a sus bases<input type="url" name="url" inputmode="url" maxlength="500" required placeholder="https://…"></label>
+<label>Nota (opcional)<textarea name="nota" rows="3" maxlength="500" placeholder="Por ejemplo: es en Instagram, termina el 20 de diciembre…"></textarea></label>
+<p class="dlg-error" id="propuesta-error" role="alert"></p>
+<p class="ok" id="propuesta-ok" hidden>¡Gracias! Lo revisaremos y, si es un sorteo válido, lo publicaremos en uno o dos días.</p>
+<div class="dlg-botons"><button class="boto-pri" type="submit">Enviar propuesta</button></div>
+</form>
+<h2>Qué revisamos</h2>
+<ul><li>Que el sorteo es real y está abierto, y que se puede participar desde España.</li>
+<li>Que tiene bases legales y no pide pagar ni datos bancarios para recibir el premio.</li>
+<li>Resumimos los requisitos, las fechas y si hace falta comprar, como en el resto de fichas.</li></ul>
+<p class="nota">Hace falta entrar con una cuenta (Google o correo) para evitar el spam. Como mucho, una propuesta por minuto.</p>
+</main>""", pie(cfg)])
+
+
 def privacidad(cfg):
     url = cfg["url_base"] + "privacidad/"
     m = e(cfg["marca"])
     return "\n".join([cabecera(cfg, f"Privacidad · {cfg['marca']}", f"Qué datos guarda {cfg['marca']} y cómo borrarlos.", url, indexar=False),
                       f"""<main class="ficha texto"><h1>Privacidad</h1>
 <p>Esta política vale para la web {m} y para la app {m} para Android. Responsable: Shanti Lab (shantiappslab@gmail.com).
-Las dos se pueden usar sin cuenta.</p>
+Las dos se pueden usar sin cuenta; la cuenta solo hace falta para votar, comentar y proponer sorteos.</p>
+<h2>Cuenta, votos, comentarios y propuestas (web y app)</h2>
+<ul><li><b>Cuenta:</b> puedes entrar con tu cuenta de Google o con un correo verificado. Usamos Firebase Authentication
+(Google): guarda tu correo, tu nombre de Google si entras con Google y un identificador interno. No vemos tu contraseña.</li>
+<li><b>Votos:</b> por cada voto guardamos ese identificador, si es a favor o en contra y la fecha. Los votos solo se muestran sumados.</li>
+<li><b>Comentarios:</b> guardamos el texto, el nombre público que elijas, la fecha, el sorteo y tu identificador. Los
+comentarios son públicos (se ven el nombre público y el texto, nunca el correo). Un programa revisa los comentarios para
+ocultar el spam y los que se denuncian.</li>
+<li><b>Propuestas de sorteos:</b> guardamos el enlace, la nota, la fecha y tu identificador, para revisarlas.</li>
+<li>Los datos se guardan en Google Cloud Firestore (servidores de la Unión Europea).</li></ul>
 <h2>En la web</h2>
 <ul><li><b>Estadísticas de visitas:</b> usamos Cloudflare Web Analytics, que cuenta las visitas sin cookies y sin guardar
 datos que te identifiquen (no guarda tu IP ni te sigue entre webs).</li>
-<li><b>Cuenta y votos:</b> para votar los sorteos hace falta entrar con una cuenta de Google o con un correo verificado.
-Usamos Firebase Authentication (Google): tu correo y un identificador interno. No vemos tu contraseña. Por cada voto
-guardamos ese identificador, si es a favor o en contra y la fecha. Los votos solo se muestran sumados.</li>
-<li>No hay publicidad en la web. Tu navegador guarda en su memoria local tus votos y tu sesión para no tener que entrar cada vez.</li></ul>
+<li>No hay publicidad en la web. Tu navegador guarda en su memoria local tus votos, tu nombre público y tu sesión para no tener que entrar cada vez.</li></ul>
 <h2>En la app para Android</h2>
 <ul><li><b>Publicidad:</b> la app muestra anuncios de Google AdMob. Al abrirla por primera vez te preguntamos si aceptas
 anuncios personalizados; puedes cambiarlo cuando quieras en «Información › Opciones de privacidad». AdMob puede usar el
@@ -497,17 +547,20 @@ mejorar la app. Solo se activa si lo aceptas en el mismo mensaje.</li>
 <li><b>Tus listas:</b> los sorteos que guardas o marcas como «Ya participo» se quedan solo en tu móvil. No los enviamos a ningún sitio.</li>
 <li>La app descarga cada día la lista de sorteos de esta web.</li></ul>
 <h2>Borrar tus datos</h2>
-<p>Escríbenos a shantiappslab@gmail.com desde el correo de tu cuenta y borraremos la cuenta y sus votos. Los datos de la
-app se borran al desinstalarla o al borrar sus datos en los ajustes de Android.</p>
+<p>Puedes borrar tu cuenta tú mismo: en la web, pulsa tu nombre arriba a la derecha › «Borrar mi cuenta»; en la app,
+«Información › Tu cuenta › Borrar mi cuenta». Se borran la cuenta, tus comentarios y tus propuestas; los votos se quedan
+solo como parte de la suma, sin ningún dato tuyo. También puedes escribirnos a shantiappslab@gmail.com desde el correo
+de tu cuenta y lo borramos nosotros en menos de 30 días. Los datos de la app se borran al desinstalarla o al borrar sus
+datos en los ajustes de Android.</p>
 <h2>Los sorteos</h2>
 <p>No organizamos ningún sorteo ni recogemos datos para participar: cada sorteo se hace en la web de su organizador, con sus propias bases y su propia política de privacidad.</p>
-<p>Última actualización: 3 de diciembre de 2026.</p>
+<p>Última actualización: 4 de diciembre de 2026.</p>
 </main>""", pie(cfg)])
 
 
 def sitemap(cfg, sorteos, hoy, categorias_indexables):
     base = cfg["url_base"]
-    urls = [(base, hoy), (base + "sin-compra/", hoy)]
+    urls = [(base, hoy), (base + "sin-compra/", hoy), (base + "proponer/", None)]
     urls += [(base + c + "/", hoy) for c in categorias_indexables]
     urls += [(base + "guia/", None)] + [(f"{base}guia/{g['slug']}/", g["actualizado"]) for g in cfg.get("_guias", [])]
     urls += [(base + slug(s) + "/", s["creado"]) for s in sorteos if s["estado"] == "activo"]
@@ -534,6 +587,7 @@ def datos_app(cfg, sorteos, hoy):
             "requisitos": [{"tipo": r["tipo"], "texto": r["descripcion"]} for r in f["requisitos"]],
             "notario": (f'Bases de «{n["promocion"]}» depositadas ante el notario {n["notario"]} ({n["colegio"]}), '
                         f'protocolo nº {n["protocolo"]}.') if n else None,
+            "enlace_roto": bool(s.get("enlace_roto")),
         })
     guias = [{"titulo": g["h1"], "descripcion": g["descripcion"], "url": f"{base}guia/{g['slug']}/"} for g in cfg.get("_guias", [])]
     return json.dumps({"version": 1, "actualizado": hoy, "sorteos": lista, "guias": guias},
@@ -549,7 +603,7 @@ def escribir(ruta_rel, contenido):
 
 def limpiar(slugs_vivos):
     """Borra las páginas de sorteos que ya no están (solo las que generó este script)."""
-    fijas = {"sin-compra", "privacidad", "bot", "firebase", "guia", "_guias", "datos"}
+    fijas = {"sin-compra", "privacidad", "proponer", "bot", "firebase", "guia", "_guias", "datos"}
     for nombre in os.listdir(comun.CARPETA):
         carpeta = os.path.join(comun.CARPETA, nombre)
         indice = os.path.join(carpeta, "index.html")
@@ -580,6 +634,7 @@ def main():
     escribir("index.html", portada(cfg, sorteos, hoy))
     escribir("sin-compra/index.html", portada(cfg, sorteos, hoy, sin_compra=True))
     escribir("privacidad/index.html", privacidad(cfg))
+    escribir("proponer/index.html", pagina_proponer(cfg))
     vivos = set(cfg["_categorias"])
     for c in cfg["_categorias"]:
         escribir(f"{c}/index.html", portada(cfg, sorteos, hoy, categoria=c))

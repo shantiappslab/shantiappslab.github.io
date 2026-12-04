@@ -141,9 +141,181 @@
   document.addEventListener('click', (ev) => {
     const b = ev.target.closest('.temp button[data-voto]');
     if (b) { const id = b.closest('.temp').dataset.id, v = Number(b.dataset.voto); requiere(() => vota(id, v)); return; }
+    const m = ev.target.closest('[data-com]');
+    if (m) {
+      const cid = m.closest('.comentario').dataset.cid;
+      if (m.dataset.com === 'borra') borraComentario(cid);
+      else requiere(() => denuncia(cid), 'Entra para denunciar un comentario.');
+      return;
+    }
     const c = ev.target.closest('[data-accion]');
     if (c) { ev.preventDefault(); accionCuenta(c.dataset.accion); }
   });
+
+  // ── Comunidad: comentarios, denuncias y propuestas ─────────────────────
+  // El bot (sorteos/bot/comunidad.py) publica cada hora en datos/comunidad.json los comentarios ocultos y cuántos
+  // tiene cada sorteo; así la lista no tiene que leer Firestore para mostrar los contadores.
+  const comunidad = { ocultos: new Set(), num: {} };
+  const ENLACE = /(https?:\/\/|www\.|[a-z0-9-]+\.(com|es|net|org|io|ly|me|co|info|xyz|top)(\/|\s|$))/i;
+  const secCom = $('#comentarios');
+  let comentarios = [];
+
+  async function leeComunidad() {
+    try {
+      const r = await fetch('/sorteos/datos/comunidad.json?h=' + Math.floor(Date.now() / 600000));
+      if (!r.ok) return;
+      const j = await r.json();
+      comunidad.ocultos = new Set(j.ocultos || []); comunidad.num = j.comentarios || {};
+      $$('.n-com[data-id]').forEach((a) => {
+        const n = comunidad.num[a.dataset.id] || 0;
+        a.hidden = !n; a.textContent = `· 💬 ${n}`; a.title = n === 1 ? '1 comentario' : `${n} comentarios`;
+      });
+    } catch (e) { /* sin datos de la comunidad */ }
+  }
+
+  function idAleatorio() {
+    const letras = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
+    return Array.from(crypto.getRandomValues(new Uint8Array(20)), (n) => letras[n % letras.length]).join('');
+  }
+  // limites/{uid}.campo = hora del servidor, en la misma operación que el comentario o la propuesta (anti-spam).
+  const marcaLimite = (uid, campo) => ({ update: { name: `${DOCS}/limites/${uid}`, fields: {} }, updateMask: { fieldPaths: [] },
+    updateTransforms: [{ fieldPath: campo, setToServerValue: 'REQUEST_TIME' }] });
+  const nuevo = (camino, campos) => ({ update: { name: `${DOCS}/${camino}`, fields: Object.fromEntries(Object.entries(campos).map(([k, v]) => [k, { stringValue: v }])) },
+    currentDocument: { exists: false }, updateTransforms: [{ fieldPath: 'creado', setToServerValue: 'REQUEST_TIME' }] });
+  const valorCampo = (f) => (f ? (f.stringValue ?? f.integerValue ?? f.timestampValue ?? null) : null);
+  async function consulta(campo, valor) {
+    const r = await peticion(`${DOCS}:runQuery`, { metodo: 'POST', cuerpo: { structuredQuery: { from: [{ collectionId: 'comentarios' }],
+      where: { fieldFilter: { field: { fieldPath: campo }, op: 'EQUAL', value: { stringValue: valor } } }, limit: 500 } } });
+    return r.filter((x) => x.document).map((x) => ({ id: x.document.name.split('/').pop(), camino: x.document.name,
+      ...Object.fromEntries(Object.entries(x.document.fields || {}).map(([k, v]) => [k, valorCampo(v)])) }));
+  }
+
+  function cuandoFue(iso) {
+    if (!iso) return '';
+    const s = (Date.now() - new Date(iso)) / 1000;
+    if (s < 90) return 'ahora mismo';
+    if (s < 3600) return `hace ${Math.floor(s / 60)} min`;
+    if (s < 86400) return `hace ${Math.floor(s / 3600)} h`;
+    const d = Math.floor(s / 86400);
+    return d === 1 ? 'ayer' : d < 30 ? `hace ${d} días` : new Date(iso).toLocaleDateString('es-ES');
+  }
+
+  async function leeComentarios() {
+    if (!secCom) return;
+    if (!C.proyecto) { secCom.hidden = true; return; }
+    try {
+      const denunciados = new Set(memoria.get('sv-denunciados', []));
+      comentarios = (await consulta('sorteo', secCom.dataset.id))
+        .filter((c) => !comunidad.ocultos.has(c.id) && !denunciados.has(c.id))
+        .sort((a, b) => (a.creado || '').localeCompare(b.creado || ''));
+      pintaComentarios();
+    } catch (e) { $('#lista-comentarios').innerHTML = '<p class="nota">No se han podido cargar los comentarios.</p>'; }
+  }
+
+  function pintaComentarios() {
+    if (!secCom) return;
+    const uid = registrado(estado.usuario) ? estado.usuario.uid : null;
+    $('h2', secCom).textContent = comentarios.length ? `Comentarios (${comentarios.length})` : 'Comentarios';
+    $('#lista-comentarios').innerHTML = comentarios.length ? comentarios.map((c) => `<div class="comentario" data-cid="${esc(c.id)}">`
+      + `<p class="com-cab"><b>${esc(c.nombre)}</b> · <span>${esc(cuandoFue(c.creado))}</span> · `
+      + (uid && c.uid === uid ? '<button type="button" class="enllac" data-com="borra">Borrar</button>'
+        : '<button type="button" class="enllac" data-com="denuncia">Denunciar</button>')
+      + `</p><p class="com-texto">${esc(c.texto)}</p></div>`).join('')
+      : '<p class="nota">Todavía no hay comentarios. ¿Has participado? Cuenta qué tal: si es fácil, si funciona el formulario o si alguien ha ganado.</p>';
+    const nombre = $('#form-comentario [name=nombre]');
+    if (nombre && !nombre.value) {
+      const u = estado.usuario;
+      nombre.value = memoria.get('sv-nombre', '') || (registrado(u) ? (u.displayName || (u.email || '').split('@')[0]) : '');
+    }
+  }
+
+  async function publicaComentario(form) {
+    const err = (t) => { $('#com-error').textContent = t; };
+    const texto = form.texto.value.trim(), nombre = form.nombre.value.trim().slice(0, 40);
+    if (texto.length < 2) { err('Escribe tu comentario.'); return; }
+    if (!nombre) { err('Pon un nombre público (puede ser un apodo).'); return; }
+    if (ENLACE.test(texto) || ENLACE.test(nombre)) { err('Los comentarios no pueden llevar enlaces ni direcciones web.'); return; }
+    const uid = estado.usuario.uid, boton = form.querySelector('[type=submit]');
+    boton.disabled = true;
+    try {
+      memoria.set('sv-nombre', nombre);
+      const doc = nuevo(`comentarios/${idAleatorio()}`, { sorteo: secCom.dataset.id, uid, nombre, texto });
+      await peticion(`${DOCS}:commit`, { metodo: 'POST', cuerpo: { writes: [doc, marcaLimite(uid, 'comentario')] }, cuenta: true });
+      form.texto.value = ''; err('');
+      avisa('Comentario publicado. ¡Gracias!');
+      await leeComentarios();
+    } catch (e) {
+      err(e.codigo === 403 ? 'Espera medio minuto entre un comentario y otro (y recuerda: sin enlaces).'
+        : 'No se ha podido publicar. Prueba otra vez en un momento.');
+    } finally { boton.disabled = false; }
+  }
+
+  async function borraComentario(cid) {
+    try {
+      await peticion(`${DOCS}/comentarios/${cid}`, { metodo: 'DELETE', cuenta: true });
+      avisa('Comentario borrado.'); await leeComentarios();
+    } catch (e) { avisa('No se ha podido borrar el comentario.'); }
+  }
+
+  async function denuncia(cid) {
+    const uid = estado.usuario.uid;
+    const ocultar = () => {
+      memoria.set('sv-denunciados', [...new Set([...memoria.get('sv-denunciados', []), cid])].slice(-300));
+      comentarios = comentarios.filter((c) => c.id !== cid); pintaComentarios();
+    };
+    try {
+      await peticion(`${DOCS}:commit`, { metodo: 'POST', cuerpo: { writes: [nuevo(`denuncias/${cid}_${uid}`, { comentario: cid, uid })] }, cuenta: true });
+      ocultar(); avisa('Gracias: lo revisaremos. Ya no te lo mostramos.');
+    } catch (e) {
+      if (e.codigo === 409 || /ALREADY_EXISTS/.test(e.message)) { ocultar(); avisa('Ya lo habías denunciado.'); }
+      else avisa('No se ha podido enviar la denuncia.');
+    }
+  }
+
+  const formCom = $('#form-comentario');
+  formCom?.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    requiere(() => publicaComentario(formCom), 'Entra para comentar: así cada comentario tiene detrás una persona y no hay spam.');
+  });
+
+  const formProp = $('#form-propuesta');
+  async function enviaPropuesta(form) {
+    const err = (t) => { $('#propuesta-error').textContent = t; };
+    let url = form.url.value.trim();
+    const nota = form.nota.value.trim().slice(0, 500);
+    if (url && !/^https?:\/\//i.test(url)) url = 'https://' + url;
+    let valida = false;
+    try { valida = ['http:', 'https:'].includes(new URL(url).protocol) && !/\s/.test(url) && url.length >= 12 && url.length <= 500; } catch (e) { valida = false; }
+    if (!valida) { err('Revisa el enlace: tiene que ser la dirección de la web del sorteo o de sus bases.'); return; }
+    const uid = estado.usuario.uid, boton = form.querySelector('[type=submit]');
+    boton.disabled = true;
+    try {
+      const doc = nuevo(`propuestas/${idAleatorio()}`, { url, nota, uid });
+      await peticion(`${DOCS}:commit`, { metodo: 'POST', cuerpo: { writes: [doc, marcaLimite(uid, 'propuesta')] }, cuenta: true });
+      form.reset(); err(''); $('#propuesta-ok').hidden = false;
+    } catch (e) {
+      err(e.codigo === 403 ? 'Espera un minuto entre una propuesta y otra.' : 'No se ha podido enviar. Prueba otra vez en un momento.');
+    } finally { boton.disabled = false; }
+  }
+  formProp?.addEventListener('submit', (ev) => {
+    ev.preventDefault(); $('#propuesta-ok').hidden = true;
+    requiere(() => enviaPropuesta(formProp), 'Entra para proponer un sorteo: así evitamos el spam.');
+  });
+
+  // Borrar la cuenta: sus comentarios y propuestas, y después la cuenta. Los votos quedan solo como parte de la suma.
+  async function borraCuenta() {
+    const u = estado.usuario;
+    const mias = async (coleccion) => {
+      const r = await peticion(`${DOCS}:runQuery`, { metodo: 'POST', cuerpo: { structuredQuery: { from: [{ collectionId: coleccion }],
+        where: { fieldFilter: { field: { fieldPath: 'uid' }, op: 'EQUAL', value: { stringValue: u.uid } } }, limit: 500 } } });
+      return r.filter((x) => x.document).map((x) => x.document.name);
+    };
+    for (const camino of [...await mias('comentarios'), ...await mias('propuestas')]) {
+      await peticion(camino, { metodo: 'DELETE', cuenta: true });
+    }
+    await A.deleteUser(u);
+    ['sv-votos-' + u.uid, 'sv-nombre', 'sv-sesion'].forEach((k) => { try { localStorage.removeItem(k); } catch (e) { /* nada */ } });
+  }
 
   // ── Cuenta (Firebase Authentication) ───────────────────────────────────
   let A = null;
@@ -159,7 +331,7 @@
       let primero = true;
       au.onAuthStateChanged(a, (u) => {
         estado.usuario = registrado(u) ? u : (u || null);
-        pintaCabecera(); pintaVotos();
+        pintaCabecera(); pintaVotos(); pintaComentarios();
         if ($('#dlg-cuenta').open) pintaCuenta();
         if (primero) { primero = false; listo(); }
       });
@@ -175,10 +347,10 @@
   function abre(d) { if (!d.open) d.showModal(); }
   $('#dlg-cuenta').addEventListener('click', (e) => { if (e.target.id === 'dlg-cuenta') e.target.close(); });
 
-  async function requiere(accion) {
+  async function requiere(accion, texto = 'Entra para votar: así cada persona cuenta una sola vez.') {
     if (!C.clave) { mensaje = ''; pintaCuenta(); abre($('#dlg-cuenta')); return; }
     await auth();
-    if (!registrado(estado.usuario)) { estado.pendiente = accion; abreCuenta('Entra para votar: así cada persona cuenta una sola vez.'); return; }
+    if (!registrado(estado.usuario)) { estado.pendiente = accion; abreCuenta(texto); return; }
     accion();
   }
   function sigue() {
@@ -187,7 +359,7 @@
     if (p && registrado(estado.usuario)) p();
   }
 
-  let modo = 'entra', mensaje = '';
+  let modo = 'entra', mensaje = '', confirmaBorrar = false;
   function errorCuenta(e) {
     const c = (e && e.code) || '';
     if (c === 'auth/email-already-in-use') return 'Ya hay una cuenta con este correo. Entra con tu contraseña.';
@@ -205,7 +377,7 @@
   }
 
   const GOOGLE = '<svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>';
-  const PRIVACIDAD = '<p class="nota">Solo guardamos tu correo y tus votos. <a href="/sorteos/privacidad/">Privacidad</a></p>';
+  const PRIVACIDAD = '<p class="nota">Guardamos tu correo, tus votos y lo que publicas. <a href="/sorteos/privacidad/">Privacidad</a></p>';
 
   function pintaCuenta() {
     const cos = $('#cuenta-cos'), u = estado.usuario;
@@ -222,14 +394,25 @@
         + '<button type="button" class="boto-lleu" data-accion="sal">Salir</button></div>';
       return;
     }
+    if (u && confirmaBorrar) {
+      cos.innerHTML = '<h2>¿Borrar tu cuenta?</h2><p class="dlg-sub">Se borran tu cuenta, tus comentarios y tus propuestas. '
+        + 'Tus votos se quedan solo como parte de la suma, sin ningún dato tuyo. No se puede deshacer.</p>'
+        + `<p class="dlg-error" id="cuenta-error" role="alert">${esc(mensaje)}</p>`
+        + '<div class="dlg-botons"><button type="button" class="boto-pri boto-peligro" data-accion="borra-si">Sí, borrar mi cuenta</button>'
+        + '<button type="button" class="boto-lleu" data-accion="borra-no">Cancelar</button></div>';
+      return;
+    }
     if (u) {
-      cos.innerHTML = `<h2>Tu cuenta</h2><p class="dlg-sub">Has entrado como <strong>${esc(u.email || u.displayName || '')}</strong>.</p>${PRIVACIDAD}`
+      cos.innerHTML = `<h2>Tu cuenta</h2><p class="dlg-sub">Has entrado como <strong>${esc(u.email || u.displayName || '')}</strong>. `
+        + 'Puedes votar, comentar y <a href="/sorteos/proponer/">proponer sorteos</a>.</p>'
+        + `<p class="dlg-error" id="cuenta-error" role="alert">${esc(mensaje)}</p>${PRIVACIDAD}`
         + '<div class="dlg-botons"><button type="button" class="boto-pri" data-accion="cierra">Cerrar</button>'
-        + '<button type="button" class="boto-lleu" data-accion="sal">Salir</button></div>';
+        + '<button type="button" class="boto-lleu" data-accion="sal">Salir</button></div>'
+        + '<p class="dlg-enllacos"><button type="button" class="enllac" data-accion="borra-cuenta">Borrar mi cuenta</button></p>';
       return;
     }
     const crea = modo === 'crea';
-    cos.innerHTML = `<h2>${crea ? 'Crea tu cuenta' : 'Entra'}</h2><p class="dlg-sub">${esc(mensaje || 'Con una cuenta puedes votar los sorteos para que los mejores suban.')}</p>`
+    cos.innerHTML = `<h2>${crea ? 'Crea tu cuenta' : 'Entra'}</h2><p class="dlg-sub">${esc(mensaje || 'Con una cuenta puedes votar los sorteos, comentar y proponer sorteos nuevos.')}</p>`
       + `<button type="button" class="boto-google" data-accion="google">${GOOGLE}Continuar con Google</button><p class="separador">o con tu correo</p>`
       + '<form id="form-cuenta" class="formulario" novalidate><label>Correo<input type="email" name="correo" autocomplete="email" required></label>'
       + `<label>Contraseña<input type="password" name="contrasena" autocomplete="${crea ? 'new-password' : 'current-password'}" minlength="${MIN_CONTRASENA}" required></label>`
@@ -264,7 +447,23 @@
         await estado.usuario.getIdToken(true);
         estado.usuario = A.a.currentUser; pintaCabecera(); pintaVotos();
         $('#dlg-cuenta').close(); sigue();
-      } else if (accion === 'sal') { await A.signOut(A.a); mensaje = ''; pintaCabecera(); pintaVotos(); pintaCuenta(); }
+      } else if (accion === 'sal') { await A.signOut(A.a); mensaje = ''; pintaCabecera(); pintaVotos(); pintaComentarios(); pintaCuenta(); }
+      else if (accion === 'borra-cuenta') { confirmaBorrar = true; mensaje = ''; pintaCuenta(); }
+      else if (accion === 'borra-no') { confirmaBorrar = false; mensaje = ''; pintaCuenta(); }
+      else if (accion === 'borra-si') {
+        try {
+          await borraCuenta();
+          confirmaBorrar = false; estado.usuario = null; mensaje = '';
+          pintaCabecera(); pintaVotos(); await leeComentarios(); $('#dlg-cuenta').close();
+          avisa('Tu cuenta se ha borrado.');
+        } catch (e) {
+          confirmaBorrar = false;
+          mensaje = e && e.code === 'auth/requires-recent-login'
+            ? 'Por seguridad, sal, vuelve a entrar y repite «Borrar mi cuenta» (tus comentarios ya se han borrado).'
+            : 'No se ha podido borrar la cuenta. Prueba otra vez o escríbenos a shantiappslab@gmail.com.';
+          pintaCuenta();
+        }
+      }
     } catch (e) {
       if (e && (e.code === 'auth/popup-closed-by-user' || e.code === 'auth/cancelled-popup-request')) return;
       err(errorCuenta(e));
@@ -296,6 +495,7 @@
   // ── Arranque ───────────────────────────────────────────────────────────
   fechas(); pinta();
   leeVotos();
+  leeComunidad().then(leeComentarios);
   // Si ya había entrado antes, recupera la sesión sin esperar a que pulse nada.
   if (C.clave && memoria.get('sv-sesion', false)) auth();
 })();

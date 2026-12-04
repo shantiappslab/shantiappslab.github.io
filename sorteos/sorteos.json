@@ -45,7 +45,13 @@
     "confianza": "alta"
    },
    "notario": null,
-   "pais": "ES"
+   "pais": "ES",
+   "enlace": {
+    "comprobado": "2026-12-04",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "a11910bdbec00cbf",
@@ -100,7 +106,13 @@
     "confianza": "alta"
    },
    "notario": null,
-   "pais": "ES"
+   "pais": "ES",
+   "enlace": {
+    "comprobado": "2026-12-04",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "acd0db72d30f9cef",
@@ -143,7 +155,13 @@
     "confianza": "alta"
    },
    "notario": null,
-   "pais": "ES"
+   "pais": "ES",
+   "enlace": {
+    "comprobado": "2026-12-04",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "557c720d2d9695be",
@@ -186,7 +204,13 @@
     "confianza": "alta"
    },
    "notario": null,
-   "pais": "ES"
+   "pais": "ES",
+   "enlace": {
+    "comprobado": "2026-12-04",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "8740cfcc64cb347a",
@@ -225,7 +249,13 @@
     "confianza": "media"
    },
    "notario": null,
-   "pais": "ES"
+   "pais": "ES",
+   "enlace": {
+    "comprobado": "2026-12-04",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "3dcb4c8644f4cc63",
@@ -272,7 +302,13 @@
     "confianza": "media"
    },
    "notario": null,
-   "pais": "ES"
+   "pais": "ES",
+   "enlace": {
+    "comprobado": "2026-12-04",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "ad5f67935ee411cc",
@@ -315,7 +351,13 @@
     "confianza": "media"
    },
    "notario": null,
-   "pais": "ES"
+   "pais": "ES",
+   "enlace": {
+    "comprobado": "2026-12-04",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "9d75e811044de62d",
@@ -358,7 +400,13 @@
     "confianza": "media"
    },
    "notario": null,
-   "pais": "ES"
+   "pais": "ES",
+   "enlace": {
+    "comprobado": "2026-12-04",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "39dc8ed4612871d5",
@@ -401,7 +449,13 @@
     "confianza": "alta"
    },
    "notario": null,
-   "pais": "ES"
+   "pais": "ES",
+   "enlace": {
+    "comprobado": "2026-12-04",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "30ba7c9a9c3ed49f",
@@ -448,7 +502,13 @@
     "senales_estafa": [],
     "confianza": "alta"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-04",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "2547ca7951c8d9d3",
@@ -495,7 +555,13 @@
     "senales_estafa": [],
     "confianza": "media"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-04",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "dfb009513c6c6ea3",
@@ -542,8 +608,14 @@
     "senales_estafa": [],
     "confianza": "media"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-04",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   }
  ],
- "actualizado": "2026-12-03T07:11:36Z"
+ "actualizado": "2026-12-04T01:46:47Z"
 }
