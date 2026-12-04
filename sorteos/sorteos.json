@@ -299,8 +299,8 @@
     "requiere_compra": false,
     "requisitos": [
      {
-      "tipo": "codigo_o_ticket_compra",
-      "descripcion": "Conseguir un cupón con código en un taller GnG (basta presupuesto, albarán o factura previa)"
+      "tipo": "otro",
+      "descripcion": "Conseguir el cupón con código en un taller GnG: vale con pedir un presupuesto, no hace falta comprar nada"
      },
      {
       "tipo": "rellenar_formulario",
