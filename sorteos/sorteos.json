@@ -1038,7 +1038,89 @@
     "confianza": "media"
    },
    "notario": null
+  },
+  {
+   "id": "38182a1045a9bdaf",
+   "url": "https://www.race.es/wp-content/uploads/2026/09/Bases-sorteo-carburante-BP-01-10-2026.pdf",
+   "titulo": "El RACE sortea cuatro tarjetas con 500 € en combustible BP entre quienes rellenen su formulario",
+   "organizador": "Real Automóvil Club de España (RACE)",
+   "premio": "Cuatro tarjetas con el equivalente a 500 € de combustible en puntos MiBP, una por ganador",
+   "fecha_fin": "2026-12-30",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-05",
+   "ficha": {
+    "url": "https://www.race.es/wp-content/uploads/2026/09/Bases-sorteo-carburante-BP-01-10-2026.pdf",
+    "titulo": "El RACE sortea cuatro tarjetas con 500 € en combustible BP entre quienes rellenen su formulario",
+    "organizador": "Real Automóvil Club de España (RACE)",
+    "premio": "Cuatro tarjetas con el equivalente a 500 € de combustible en puntos MiBP, una por ganador",
+    "valor_estimado_eur": 2000.0,
+    "numero_ganadores": 4,
+    "fecha_inicio": "2026-10-01",
+    "fecha_fin": "2026-12-30",
+    "ambito": "España (ámbito nacional)",
+    "edad_minima": null,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Rellenar el formulario con nombre, apellidos y teléfonos, y aceptar participar"
+     },
+     {
+      "tipo": "registro_web",
+      "descripcion": "El ganador debe registrarse en MI BP para recibir los puntos"
+     }
+    ],
+    "url_participacion": null,
+    "url_bases_legales": "https://www.race.es/wp-content/uploads/2026/09/Bases-sorteo-carburante-BP-01-10-2026.pdf",
+    "categoria": "motor",
+    "esfuerzo": "muy_bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  },
+  {
+   "id": "4bb707a38d6d0628",
+   "url": "https://navegantes.aimc.es/",
+   "titulo": "AIMC regala un iPhone y otros dispositivos entre quienes respondan su encuesta sobre Internet",
+   "organizador": "AIMC (Asociación para la Investigación de Medios de Comunicación)",
+   "premio": "iPhone Duo, Apple Watch Series 12, dos Google Pixel 9a y tres Google Pixel Watch 3",
+   "fecha_fin": "2026-12-13",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-05",
+   "ficha": {
+    "url": "https://navegantes.aimc.es/",
+    "titulo": "AIMC regala un iPhone y otros dispositivos entre quienes respondan su encuesta sobre Internet",
+    "organizador": "AIMC (Asociación para la Investigación de Medios de Comunicación)",
+    "premio": "iPhone Duo, Apple Watch Series 12, dos Google Pixel 9a y tres Google Pixel Watch 3",
+    "valor_estimado_eur": null,
+    "numero_ganadores": null,
+    "fecha_inicio": null,
+    "fecha_fin": "2026-12-13",
+    "ambito": "España",
+    "edad_minima": null,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder el cuestionario completo (unos 20-25 minutos) y dejar nombre y contacto"
+     }
+    ],
+    "url_participacion": "https://navegantes.aimc.es/",
+    "url_bases_legales": null,
+    "categoria": "tecnologia",
+    "esfuerzo": "alto",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-04T07:11:26Z"
+ "actualizado": "2026-12-05T07:11:36Z"
 }

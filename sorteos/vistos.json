@@ -198,5 +198,50 @@
   "fecha": "2026-12-04",
   "resultado": "descartado",
   "motivo": "PDF ilegible, bases de 2025"
+ },
+ "https://www.race.es/wp-content/uploads/2026/09/Bases-sorteo-carburante-BP-01-10-2026.pdf": {
+  "fecha": "2026-12-05",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://navegantes.aimc.es/": {
+  "fecha": "2026-12-05",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.digimobil.es/bases/sorteo-de-entradas-y-experiencia-para-el-rayo-vallecano-vs-valencia-cf": {
+  "fecha": "2026-12-05",
+  "resultado": "descartado",
+  "motivo": "terminó en noviembre y solo para clientes"
+ },
+ "https://www.aceitesdeolivadeespana.com/wp-content/plugins/aceite_espana//public/assets/images/BASES LEGALES SORTEO AOVE.pdf": {
+  "fecha": "2026-12-05",
+  "resultado": "descartado",
+  "motivo": "terminó en abril de 2026"
+ },
+ "https://www.race.es/wp-content/uploads/2026/01/Bases-Sorteo-RACEene-2026.pdf": {
+  "fecha": "2026-12-05",
+  "resultado": "descartado",
+  "motivo": "terminó en abril de 2026"
+ },
+ "https://www.ouigo.com/es/bases-legales-sorteo-encuesta-viajeros": {
+  "fecha": "2026-12-05",
+  "resultado": "descartado",
+  "motivo": "sin fechas; solo por email de OUIGO"
+ },
+ "https://www.ouigo.com/es/bbll-sorteo-entradas-marenostrum": {
+  "fecha": "2026-12-05",
+  "resultado": "descartado",
+  "motivo": "terminó en julio de 2026"
+ },
+ "https://www.unicajabanco.es/content/dam/unicaja/bases-de-promociones-y-campanas/bases-sorteo-entradas-partidos-bernabeu-2026-2027.pdf": {
+  "fecha": "2026-12-05",
+  "resultado": "descartado",
+  "motivo": "no se pudo abrir (403)"
+ },
+ "https://www.nerja-centro.com/2026/11/30/calendario-de-adviento-2026/": {
+  "fecha": "2026-12-05",
+  "resultado": "descartado",
+  "motivo": "requiere compra en comercios locales"
  }
 }
