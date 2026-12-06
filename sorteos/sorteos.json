@@ -1186,7 +1186,50 @@
     "detalle": "200",
     "fallos": 0
    }
+  },
+  {
+   "id": "a6772ea6bb2cf500",
+   "url": "https://www.santalucia.es/documentos_slw4/1574984730714/bases-sorteo-5-tarjetas-2000-_en-acciones-comerciales_2026.pdf",
+   "titulo": "Sortean 5 tarjetas de 2.000 € entre quienes rellenen un formulario en agencias o stands de Santa Lucía",
+   "organizador": "Santa Lucía, S.A., Compañía de Seguros y Reaseguros",
+   "premio": "5 tarjetas de pago Visa/Mastercard de 2.000 € cada una",
+   "fecha_fin": "2026-12-31",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-06",
+   "ficha": {
+    "url": "https://www.santalucia.es/documentos_slw4/1574984730714/bases-sorteo-5-tarjetas-2000-_en-acciones-comerciales_2026.pdf",
+    "titulo": "Sortean 5 tarjetas de 2.000 € entre quienes rellenen un formulario en agencias o stands de Santa Lucía",
+    "organizador": "Santa Lucía, S.A., Compañía de Seguros y Reaseguros",
+    "premio": "5 tarjetas de pago Visa/Mastercard de 2.000 € cada una",
+    "valor_estimado_eur": 10000.0,
+    "numero_ganadores": 5,
+    "fecha_inicio": "2026-03-02",
+    "fecha_fin": "2026-12-31",
+    "ambito": "España (residentes permanentes)",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "otro",
+      "descripcion": "Visitar una agencia de Santa Lucía o uno de sus stands en ferias y centros comerciales"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Rellenar el formulario de participación en tablet o en papel"
+     }
+    ],
+    "url_participacion": null,
+    "url_bases_legales": "https://www.santalucia.es/documentos_slw4/1574984730714/bases-sorteo-5-tarjetas-2000-_en-acciones-comerciales_2026.pdf",
+    "categoria": "dinero",
+    "esfuerzo": "alto",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-05T13:50:10Z"
+ "actualizado": "2026-12-06T07:11:03Z"
 }

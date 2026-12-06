@@ -243,5 +243,35 @@
   "fecha": "2026-12-05",
   "resultado": "descartado",
   "motivo": "requiere compra en comercios locales"
+ },
+ "https://www.santalucia.es/documentos_slw4/1574984730714/bases-sorteo-5-tarjetas-2000-_en-acciones-comerciales_2026.pdf": {
+  "fecha": "2026-12-06",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.coca-cola.com/es/es/legal/bases-legales-promocion-ccme-x-spotify-wrapped": {
+  "fecha": "2026-12-06",
+  "resultado": "descartado",
+  "motivo": "promoción terminada (2024-2025) y requiere compra"
+ },
+ "https://www.coca-cola.com/es/es/legal/bases-promocionales-coke-studio-tomorrowland": {
+  "fecha": "2026-12-06",
+  "resultado": "descartado",
+  "motivo": "promoción terminada en julio de 2024"
+ },
+ "https://www.puromarketing.com/56/217886/burger-king-reparte-suerte-esta-navidad-roscon-king-20000-premios": {
+  "fecha": "2026-12-06",
+  "resultado": "descartado",
+  "motivo": "noticia, requiere comprar menú y no se encuentra web oficial con bases"
+ },
+ "https://imaginaenergia.com/wp-content/uploads/2026/07/BBLL-Codigo-Dorado.pdf": {
+  "fecha": "2026-12-06",
+  "resultado": "descartado",
+  "motivo": "PDF ilegible, no se pueden verificar datos; promoción de contratación de energía"
+ },
+ "https://www.delonghi.com/es-es/coffee-club-t-c": {
+  "fecha": "2026-12-06",
+  "resultado": "descartado",
+  "motivo": "requiere comprar cafetera; no es un sorteo (regalo a los 8.000 primeros)"
  }
 }
