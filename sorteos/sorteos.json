@@ -47,7 +47,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "dudoso",
     "detalle": "HTTP 403",
     "fallos": 0
@@ -108,7 +108,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -157,7 +157,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -206,7 +206,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -251,7 +251,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -304,7 +304,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -353,7 +353,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -402,7 +402,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -451,7 +451,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -504,7 +504,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -557,7 +557,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -610,7 +610,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -663,7 +663,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -716,7 +716,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -769,7 +769,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -822,7 +822,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -875,7 +875,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -928,7 +928,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -981,7 +981,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1034,7 +1034,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1087,7 +1087,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1136,7 +1136,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1181,7 +1181,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-05",
+    "comprobado": "2026-12-06",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1228,8 +1228,14 @@
     "senales_estafa": [],
     "confianza": "media"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-06",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   }
  ],
- "actualizado": "2026-12-06T07:11:03Z"
+ "actualizado": "2026-12-06T13:58:58Z"
 }
