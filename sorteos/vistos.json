@@ -273,5 +273,40 @@
   "fecha": "2026-12-06",
   "resultado": "descartado",
   "motivo": "requiere comprar cafetera; no es un sorteo (regalo a los 8.000 primeros)"
+ },
+ "https://tecnonauta.com/sorteo": {
+  "fecha": "2026-12-07",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.vodafone.es/c/particulares/es/sorteo-contratacion-online/legales/": {
+  "fecha": "2026-12-07",
+  "resultado": "descartado",
+  "motivo": "404, no se puede abrir"
+ },
+ "https://www.elcorteingles.es/sorteos-y-concursos/bases-legales/": {
+  "fecha": "2026-12-07",
+  "resultado": "descartado",
+  "motivo": "403 al abrir; solo listado de bases"
+ },
+ "https://www.bancosantander.es/en/sorteos-promociones/": {
+  "fecha": "2026-12-07",
+  "resultado": "descartado",
+  "motivo": "listado de campañas bancarias que exigen contratar productos, no un sorteo concreto"
+ },
+ "https://acb.com/docs/descarga/pdf/BBLL_Movistar_Experience.pdf": {
+  "fecha": "2026-12-07",
+  "resultado": "descartado",
+  "motivo": "PDF de 2024, sorteo antiguo"
+ },
+ "https://www.decathlon.es/es/lp/i/sorteo-dazn": {
+  "fecha": "2026-12-07",
+  "resultado": "descartado",
+  "motivo": "terminó en junio de 2026"
+ },
+ "https://adamo.es/api/media/file/bbll-clientes-mundial": {
+  "fecha": "2026-12-07",
+  "resultado": "descartado",
+  "motivo": "PDF ilegible, sorteo del Mundial ya pasado"
  }
 }

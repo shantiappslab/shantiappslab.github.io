@@ -1235,7 +1235,54 @@
     "detalle": "200",
     "fallos": 0
    }
+  },
+  {
+   "id": "056757208c35e4be",
+   "url": "https://tecnonauta.com/sorteo",
+   "titulo": "Sortean una PS5 Pro con GTA VI o un iPhone a elegir entre quienes se suscriban a Tecnonauta",
+   "organizador": "NEOX Producciones Digitales, S.L. (Tecnonauta)",
+   "premio": "PlayStation 5 Pro con GTA VI o iPhone Duo, a elección del ganador",
+   "fecha_fin": "2026-12-14",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-07",
+   "ficha": {
+    "url": "https://tecnonauta.com/sorteo",
+    "titulo": "Sortean una PS5 Pro con GTA VI o un iPhone a elegir entre quienes se suscriban a Tecnonauta",
+    "organizador": "NEOX Producciones Digitales, S.L. (Tecnonauta)",
+    "premio": "PlayStation 5 Pro con GTA VI o iPhone Duo, a elección del ganador",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": null,
+    "fecha_fin": "2026-12-14",
+    "ambito": "Abierto a cualquier país (incluida España)",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "seguir_cuenta",
+      "descripcion": "Suscribirse al canal de YouTube de Tecnonauta (única acción obligatoria)"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Rellenar el formulario gratuito con nombre, email y teléfono"
+     },
+     {
+      "tipo": "otro",
+      "descripcion": "Acciones opcionales (redes, web, códigos de vídeos) que suman participaciones extra"
+     }
+    ],
+    "url_participacion": "https://tecnonauta.com/regalo",
+    "url_bases_legales": "https://tecnonauta.com/bases-sorteo",
+    "categoria": "tecnologia",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-06T13:58:58Z"
+ "actualizado": "2026-12-07T07:11:32Z"
 }
