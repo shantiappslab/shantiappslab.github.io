@@ -1288,7 +1288,54 @@
     "detalle": "HTTP 403",
     "fallos": 0
    }
+  },
+  {
+   "id": "d710e8f73d6e51c2",
+   "url": "https://www.mcarthurglen.com/globalassets-v12/malaga/03--whats-on-listing/events/2026/18---xmas-program/tcs/bases-legales-campana-calendario-de-adviento-2026.pdf",
+   "titulo": "Un sorteo al día en diciembre: premios del outlet McArthurGlen de Málaga",
+   "organizador": "DOC MALAGA SITECO SLU (McArthurGlen Designer Outlet Málaga)",
+   "premio": "24 premios, uno por sorteo diario (por ejemplo, un bolso de Maje el 2 de diciembre), a recoger en el outlet",
+   "fecha_fin": "2026-12-25",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-08",
+   "ficha": {
+    "url": "https://www.mcarthurglen.com/globalassets-v12/malaga/03--whats-on-listing/events/2026/18---xmas-program/tcs/bases-legales-campana-calendario-de-adviento-2026.pdf",
+    "titulo": "Un sorteo al día en diciembre: premios del outlet McArthurGlen de Málaga",
+    "organizador": "DOC MALAGA SITECO SLU (McArthurGlen Designer Outlet Málaga)",
+    "premio": "24 premios, uno por sorteo diario (por ejemplo, un bolso de Maje el 2 de diciembre), a recoger en el outlet",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 24,
+    "fecha_inicio": "2026-12-01",
+    "fecha_fin": "2026-12-25",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "seguir_cuenta",
+      "descripcion": "Seguir el perfil de Instagram @mcarthurglenmalaga (y @majeparis en el sorteo del 2 de diciembre)"
+     },
+     {
+      "tipo": "dar_like",
+      "descripcion": "Dar «me gusta» a la publicación del sorteo del día"
+     },
+     {
+      "tipo": "mencionar_amigos",
+      "descripcion": "Mencionar al menos a un amigo en los comentarios; cada amigo distinto suma una participación"
+     }
+    ],
+    "url_participacion": null,
+    "url_bases_legales": "https://www.mcarthurglen.com/globalassets-v12/malaga/03--whats-on-listing/events/2026/18---xmas-program/tcs/bases-legales-campana-calendario-de-adviento-2026.pdf",
+    "categoria": "moda",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-07T16:23:49Z"
+ "actualizado": "2026-12-08T07:11:04Z"
 }

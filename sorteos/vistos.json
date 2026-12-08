@@ -308,5 +308,30 @@
   "fecha": "2026-12-07",
   "resultado": "descartado",
   "motivo": "PDF ilegible, sorteo del Mundial ya pasado"
+ },
+ "https://www.mcarthurglen.com/globalassets-v12/malaga/03--whats-on-listing/events/2026/18---xmas-program/tcs/bases-legales-campana-calendario-de-adviento-2026.pdf": {
+  "fecha": "2026-12-08",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.digimobil.es/bases/sorteo-de-2-entradas-dobles-experiencia-real-valladolid-vs-albacete-bp": {
+  "fecha": "2026-12-08",
+  "resultado": "descartado",
+  "motivo": "terminó en octubre de 2026 y era solo para clientes"
+ },
+ "https://www.volkswagen.es/idhub/content/dam/onehub_pkw/importers/es/pdf/Bases-Legales-VW-Drive-Experience_Andorra-2026.pdf": {
+  "fecha": "2026-12-08",
+  "resultado": "descartado",
+  "motivo": "terminó en enero de 2026"
+ },
+ "https://www.gaes.es/content/dam/amplifon-emea/es/documents/2026/bases-legales-2026/20260901%20Bases%20Legales%20Sorte%20Crucero%20v1%201.pdf": {
+  "fecha": "2026-12-08",
+  "resultado": "descartado",
+  "motivo": "terminó el 30 de septiembre de 2026"
+ },
+ "https://www.pobladomedieval.es/bases-legales-concurso-despedida-gratis/": {
+  "fecha": "2026-12-08",
+  "resultado": "descartado",
+  "motivo": "participación cerrada el 1 de noviembre de 2026"
  }
 }
