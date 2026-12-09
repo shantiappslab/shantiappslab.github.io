@@ -333,5 +333,35 @@
   "fecha": "2026-12-08",
   "resultado": "descartado",
   "motivo": "participación cerrada el 1 de noviembre de 2026"
+ },
+ "https://www.buscounchollo.com/blog/calendario-adviento-buscounchollo-2026/": {
+  "fecha": "2026-12-09",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://acb.com/es/calendario-adviento": {
+  "fecha": "2026-12-09",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.cadena100.es/buenas-noticias/bases-legales-concurso-buenos-dias-javi-mar-cadena-100-energia-navidad.html": {
+  "fecha": "2026-12-09",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.ocu.org/landings/calendario-adviento-2026-banner": {
+  "fecha": "2026-12-09",
+  "resultado": "descartado",
+  "motivo": "no se encuentran las bases legales ni organizador/edad"
+ },
+ "https://dundle.com/es/eventos/christmas-giveaway/": {
+  "fecha": "2026-12-09",
+  "resultado": "descartado",
+  "motivo": "no se pudo abrir (429); según buscadores exige compra de 50 €"
+ },
+ "https://www.gazteaukera.euskadi.eus/evento/gazte-txartela-sortea-entradas-para-el-aquarium-de-donostiasan-sebastian-tambien-en-diciembre/webgaz00-gtxarte4/es/": {
+  "fecha": "2026-12-09",
+  "resultado": "descartado",
+  "motivo": "solo para titulares del carnet joven Gazte Txartela, sin fecha de fin verificada"
  }
 }

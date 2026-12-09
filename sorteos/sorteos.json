@@ -1341,7 +1341,136 @@
     "detalle": "200",
     "fallos": 0
    }
+  },
+  {
+   "id": "c1cb4db1526ac06d",
+   "url": "https://www.buscounchollo.com/blog/calendario-adviento-buscounchollo-2026/",
+   "titulo": "Sortean un viaje para dos al día en diciembre con el adviento de Buscounchollo",
+   "organizador": "Viajes Para Ti, S.L.U. (Buscounchollo.com)",
+   "premio": "24 viajes para dos personas, uno por cada sorteo diario del 1 al 24 de diciembre",
+   "fecha_fin": "2026-12-24",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-09",
+   "ficha": {
+    "url": "https://www.buscounchollo.com/blog/calendario-adviento-buscounchollo-2026/",
+    "titulo": "Sortean un viaje para dos al día en diciembre con el adviento de Buscounchollo",
+    "organizador": "Viajes Para Ti, S.L.U. (Buscounchollo.com)",
+    "premio": "24 viajes para dos personas, uno por cada sorteo diario del 1 al 24 de diciembre",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 24,
+    "fecha_inicio": "2026-11-19",
+    "fecha_fin": "2026-12-24",
+    "ambito": "España",
+    "edad_minima": null,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Rellenar el formulario con nombre (el del titular de la reserva) y un email válido"
+     },
+     {
+      "tipo": "otro",
+      "descripcion": "Aceptar las bases legales; solo una inscripción por persona"
+     }
+    ],
+    "url_participacion": "https://adviento.buscounchollo.com/",
+    "url_bases_legales": "https://adviento.buscounchollo.com/bases-legales.html",
+    "categoria": "viajes",
+    "esfuerzo": "muy_bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "5cdeac6cef6909a2",
+   "url": "https://acb.com/es/calendario-adviento",
+   "titulo": "Abren el calendario de adviento de la ACB con más de 30 regalos",
+   "organizador": "ACB (acb.com)",
+   "premio": "Más de 30 regalos tras 24 puertas: experiencias VIP, tecnología, material deportivo, escapadas, entradas y suscripciones",
+   "fecha_fin": "2026-12-24",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-09",
+   "ficha": {
+    "url": "https://acb.com/es/calendario-adviento",
+    "titulo": "Abren el calendario de adviento de la ACB con más de 30 regalos",
+    "organizador": "ACB (acb.com)",
+    "premio": "Más de 30 regalos tras 24 puertas: experiencias VIP, tecnología, material deportivo, escapadas, entradas y suscripciones",
+    "valor_estimado_eur": null,
+    "numero_ganadores": null,
+    "fecha_inicio": "2026-12-01",
+    "fecha_fin": "2026-12-24",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Tener una cuenta acb ID (gratuita, se puede crear al participar)"
+     },
+     {
+      "tipo": "otro",
+      "descripcion": "Abrir cada día la puerta del calendario y pulsar «Participar» antes de las 23:59"
+     }
+    ],
+    "url_participacion": "https://acb.com/es/calendario-adviento",
+    "url_bases_legales": null,
+    "categoria": "deporte",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  },
+  {
+   "id": "6972a0269b0d87d7",
+   "url": "https://www.cadena100.es/buenas-noticias/bases-legales-concurso-buenos-dias-javi-mar-cadena-100-energia-navidad.html",
+   "titulo": "Cadena 100 regala entradas cuádruples para Parque Warner con un mensaje",
+   "organizador": "Cadena 100 (programa ¡Buenos días, Javi y Mar!)",
+   "premio": "Cada día, entradas para el Parque Warner de Madrid a las respuestas más originales",
+   "fecha_fin": "2026-12-22",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-09",
+   "ficha": {
+    "url": "https://www.cadena100.es/buenas-noticias/bases-legales-concurso-buenos-dias-javi-mar-cadena-100-energia-navidad.html",
+    "titulo": "Cadena 100 regala entradas cuádruples para Parque Warner con un mensaje",
+    "organizador": "Cadena 100 (programa ¡Buenos días, Javi y Mar!)",
+    "premio": "Cada día, entradas para el Parque Warner de Madrid a las respuestas más originales",
+    "valor_estimado_eur": null,
+    "numero_ganadores": null,
+    "fecha_inicio": "2026-12-03",
+    "fecha_fin": "2026-12-22",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Enviar un mensaje de texto o audio por WhatsApp al 900 444 100 contando qué energía necesitas para iluminar tu Navidad"
+     },
+     {
+      "tipo": "otro",
+      "descripcion": "Tener NIF o NIE y residir en España"
+     }
+    ],
+    "url_participacion": null,
+    "url_bases_legales": "https://www.cadena100.es/buenas-noticias/bases-legales-concurso-buenos-dias-javi-mar-cadena-100-energia-navidad.html",
+    "categoria": "experiencias",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-08T15:59:22Z"
+ "actualizado": "2026-12-09T07:11:24Z"
 }
