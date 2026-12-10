@@ -363,5 +363,40 @@
   "fecha": "2026-12-09",
   "resultado": "descartado",
   "motivo": "solo para titulares del carnet joven Gazte Txartela, sin fecha de fin verificada"
+ },
+ "https://www.elespanol.com/zona_n/sorteos/acude-nuevo-hipnotista-jorge-astyaro-realidad-ilusion/1_2269.html": {
+  "fecha": "2026-12-10",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/real-madrid-getafe-disfruta-bernabeu-mejor-manera/1_2317.html": {
+  "fecha": "2026-12-10",
+  "resultado": "descartado",
+  "motivo": "las bases tienen fechas incoherentes (fin 3 enero 2026 con temporada 26-27); no se puede fijar la fecha de fin"
+ },
+ "https://www.civitatis.com/blog/?p=157960": {
+  "fecha": "2026-12-10",
+  "resultado": "descartado",
+  "motivo": "sorteo terminado el 7 de junio de 2026"
+ },
+ "https://seguros.yoigo.com/hogar/bases-legales-sorteo-escape-room.pdf": {
+  "fecha": "2026-12-10",
+  "resultado": "descartado",
+  "motivo": "la página no existe (404)"
+ },
+ "https://sagradafamilia.org/es/bases-legales-puertas-abiertas": {
+  "fecha": "2026-12-10",
+  "resultado": "descartado",
+  "motivo": "bases no disponibles, sin datos del sorteo"
+ },
+ "https://proassets.planetadelibros.com/pdf/8724da0c-5b27-444e-b511-edee13f5aa59-BASES%20LEGALES%20DE%20PARTICIPACI%C3%93N%20EN%20EL%20SORTEO%20KIT%20AUDIOLIBROS%20PLANETA%20AUDIO-def.pdf": {
+  "fecha": "2026-12-10",
+  "resultado": "descartado",
+  "motivo": "PDF ilegible, no se pueden leer los datos"
+ },
+ "https://www.repsol.es/particulares/vehiculos/estaciones-de-servicio/promociones/": {
+  "fecha": "2026-12-10",
+  "resultado": "descartado",
+  "motivo": "listado de promociones; no aparece el concurso de Waylet de 11 millones"
  }
 }

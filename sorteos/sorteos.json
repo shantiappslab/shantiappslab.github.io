@@ -1488,7 +1488,54 @@
     "detalle": "200",
     "fallos": 0
    }
+  },
+  {
+   "id": "c3f26b47fe7d0a93",
+   "url": "https://www.elespanol.com/zona_n/sorteos/acude-nuevo-hipnotista-jorge-astyaro-realidad-ilusion/1_2269.html",
+   "titulo": "Sortean 20 entradas dobles para el espectáculo del hipnotista Jorge Astyaro en Madrid",
+   "organizador": "El León de El Español Publicaciones, S.A.",
+   "premio": "20 entradas dobles para la función del 19 de diciembre a las 12:00 h en el Teatro Maravillas (Madrid)",
+   "fecha_fin": "2026-12-15",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-10",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/acude-nuevo-hipnotista-jorge-astyaro-realidad-ilusion/1_2269.html",
+    "titulo": "Sortean 20 entradas dobles para el espectáculo del hipnotista Jorge Astyaro en Madrid",
+    "organizador": "El León de El Español Publicaciones, S.A.",
+    "premio": "20 entradas dobles para la función del 19 de diciembre a las 12:00 h en el Teatro Maravillas (Madrid)",
+    "valor_estimado_eur": null,
+    "numero_ganadores": null,
+    "fecha_inicio": null,
+    "fecha_fin": "2026-12-15",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor o accionista de El Español, o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página y elegir fecha"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas del formulario"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/acude-nuevo-hipnotista-jorge-astyaro-realidad-ilusion/1_2269.html",
+    "url_bases_legales": null,
+    "categoria": "experiencias",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-09T18:30:18Z"
+ "actualizado": "2026-12-10T07:11:42Z"
 }
