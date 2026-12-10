@@ -47,7 +47,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "dudoso",
     "detalle": "HTTP 403",
     "fallos": 0
@@ -60,7 +60,7 @@
    "organizador": "Carmencita (Jesús Navarro, S.A.U.)",
    "premio": "1 pack del Amigo Invisible para cada una de las 10 personas ganadoras",
    "fecha_fin": "2026-12-09",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "creado": "2026-12-02",
@@ -157,7 +157,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -206,7 +206,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -251,7 +251,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -304,7 +304,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -353,7 +353,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -402,7 +402,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -451,7 +451,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -504,7 +504,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -557,7 +557,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -610,7 +610,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -663,7 +663,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -716,7 +716,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -769,7 +769,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -822,7 +822,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -875,7 +875,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -928,7 +928,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -941,7 +941,7 @@
    "organizador": "El León de El Español Publicaciones, S.A.",
    "premio": "2 entradas dobles para la Zambomba Flamenca en el Teatro Flamenco, el 10/12/2026 a las 22:30",
    "fecha_fin": "2026-12-09",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -1034,7 +1034,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1087,7 +1087,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1136,7 +1136,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1181,7 +1181,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1230,7 +1230,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1283,7 +1283,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "dudoso",
     "detalle": "HTTP 403",
     "fallos": 0
@@ -1336,7 +1336,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1385,7 +1385,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1434,7 +1434,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1483,7 +1483,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-09",
+    "comprobado": "2026-12-10",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1534,8 +1534,14 @@
     "senales_estafa": [],
     "confianza": "media"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-10",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   }
  ],
- "actualizado": "2026-12-10T07:11:42Z"
+ "actualizado": "2026-12-10T20:18:45Z"
 }
