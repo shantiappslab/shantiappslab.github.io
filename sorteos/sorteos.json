@@ -1541,7 +1541,50 @@
     "detalle": "200",
     "fallos": 0
    }
+  },
+  {
+   "id": "20ac879e3ccf8f0e",
+   "url": "https://www.lineadirecta.com/bases-promocionales.html",
+   "titulo": "Sortean un año de cuotas de hipoteca (hasta 12.000 €) entre quienes coticen un seguro de hogar",
+   "organizador": "Línea Directa Aseguradora, S.A.",
+   "premio": "Reembolso de un año de hipoteca (12 cuotas), hasta 12.000 € netos; la aseguradora asume el IRPF",
+   "fecha_fin": "2026-12-31",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-11",
+   "ficha": {
+    "url": "https://www.lineadirecta.com/bases-promocionales.html",
+    "titulo": "Sortean un año de cuotas de hipoteca (hasta 12.000 €) entre quienes coticen un seguro de hogar",
+    "organizador": "Línea Directa Aseguradora, S.A.",
+    "premio": "Reembolso de un año de hipoteca (12 cuotas), hasta 12.000 € netos; la aseguradora asume el IRPF",
+    "valor_estimado_eur": 12000.0,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-06-18",
+    "fecha_fin": "2026-12-31",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Pedir un presupuesto de seguro de hogar (una cotización por vivienda) con la web, app o teléfono de Línea Directa"
+     },
+     {
+      "tipo": "otro",
+      "descripcion": "Tener un seguro de hogar en otra aseguradora, mediado por banca seguros y vinculado a la hipoteca"
+     }
+    ],
+    "url_participacion": "https://www.lineadirecta.com/seguros-hogar/seguro-vinculado-hipoteca.html",
+    "url_bases_legales": "https://www.lineadirecta.com/bases-promocionales.html",
+    "categoria": "dinero",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-10T20:18:45Z"
+ "actualizado": "2026-12-11T07:11:51Z"
 }

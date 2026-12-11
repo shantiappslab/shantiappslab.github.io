@@ -398,5 +398,35 @@
   "fecha": "2026-12-10",
   "resultado": "descartado",
   "motivo": "listado de promociones; no aparece el concurso de Waylet de 11 millones"
+ },
+ "https://www.lineadirecta.com/bases-promocionales.html": {
+  "fecha": "2026-12-11",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://legal.qonto.com/es/ultra-card-contest-es": {
+  "fecha": "2026-12-11",
+  "resultado": "descartado",
+  "motivo": "bases no accesibles (403); el sorteo está ligado a pedir una tarjeta de pago"
+ },
+ "https://www.coca-cola.com/es/es/legal/fanta-vidrio-parques": {
+  "fecha": "2026-12-11",
+  "resultado": "descartado",
+  "motivo": "terminó en julio 2026 y requería compra"
+ },
+ "https://www.coca-cola.com/es/es/legal/bases-promocionales-fanta-wanta-popeyes": {
+  "fecha": "2026-12-11",
+  "resultado": "descartado",
+  "motivo": "terminó en junio 2026 y requería compra"
+ },
+ "https://www.bartalentlab.com/app/uploads/BBLL_-Bartalent-Lab_concurso-fanta-frambuesa_-2-2-1.pdf": {
+  "fecha": "2026-12-11",
+  "resultado": "descartado",
+  "motivo": "PDF ilegible, sin fechas verificables"
+ },
+ "https://temporing.es/wp-content/uploads/2025/12/BASES-LEGALES-DEL-SORTEO-2026RETOS-TEMPORING.pdf": {
+  "fecha": "2026-12-11",
+  "resultado": "descartado",
+  "motivo": "web no disponible (503), no se pudo leer"
  }
 }

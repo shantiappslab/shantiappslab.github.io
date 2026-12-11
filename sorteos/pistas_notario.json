@@ -700,7 +700,7 @@
   "fecha_protocolo": "2026-12-09",
   "colegio": "Colegio Notarial de Cataluña",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04820.pdf/bd4f6154-1db0-92a9-07f5-792459c93e88?version=1.0&t=1796911200104&download=true",
-  "estado": "nueva",
+  "estado": "sin_web",
   "url_oficial": null,
   "detectada": "2026-12-10"
  },
@@ -715,7 +715,7 @@
   "fecha_protocolo": "2026-12-09",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04819.pdf/9c60e4a1-2bc3-b961-a5c2-83a1cc838bad?version=1.0&t=1796911045307&download=true",
-  "estado": "nueva",
+  "estado": "sin_web",
   "url_oficial": null,
   "detectada": "2026-12-10"
  },
@@ -730,7 +730,7 @@
   "fecha_protocolo": "2026-12-09",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04818.pdf/effaf46f-639a-e7d9-5415-07cbb5fc2c2d?version=1.0&t=1796910883051&download=true",
-  "estado": "nueva",
+  "estado": "sin_web",
   "url_oficial": null,
   "detectada": "2026-12-10"
  },
@@ -745,7 +745,7 @@
   "fecha_protocolo": "2026-12-04",
   "colegio": "Colegio Notarial de Cataluña",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04817.pdf/dc4cb19f-9536-dd91-1386-e20250e17822?version=1.0&t=1796910316741&download=true",
-  "estado": "nueva",
+  "estado": "sin_web",
   "url_oficial": null,
   "detectada": "2026-12-10"
  },
@@ -760,7 +760,7 @@
   "fecha_protocolo": "2026-12-02",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04816.pdf/a46f9200-bc33-e046-628e-cf81bb0c2dca?version=1.0&t=1796844287604&download=true",
-  "estado": "nueva",
+  "estado": "sin_web",
   "url_oficial": null,
   "detectada": "2026-12-10"
  }
