@@ -428,5 +428,55 @@
   "fecha": "2026-12-11",
   "resultado": "descartado",
   "motivo": "web no disponible (503), no se pudo leer"
+ },
+ "https://www.cocinafacil.es/sorteo-de-navidad-2026": {
+  "fecha": "2026-12-12",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.lowi.es/bases-de-la-promocion-lowi-sorteos-pack-navideno-dic26/": {
+  "fecha": "2026-12-12",
+  "resultado": "descartado",
+  "motivo": "participación terminada el 11-12-2026 y solo para clientes"
+ },
+ "https://www.civitatis.com/blog/?p=170252": {
+  "fecha": "2026-12-12",
+  "resultado": "descartado",
+  "motivo": "sorteo terminado en octubre de 2026"
+ },
+ "https://www.martonela.com/rasca-y-gana-navidad-2026/": {
+  "fecha": "2026-12-12",
+  "resultado": "descartado",
+  "motivo": "requiere compra y la página no detalla premios ni bases"
+ },
+ "https://www.paypaypaper.com/sorteo-navidad-pay-pay-2026/": {
+  "fecha": "2026-12-12",
+  "resultado": "descartado",
+  "motivo": "requiere compra y bases no accesibles"
+ },
+ "https://www.dhl.com/es-es/ecommerce/home/private-shipments/send-now/promociones.html": {
+  "fecha": "2026-12-12",
+  "resultado": "descartado",
+  "motivo": "web no accesible (HTTP 503)"
+ },
+ "https://www.nestlefamilyclub.es/promociones": {
+  "fecha": "2026-12-12",
+  "resultado": "descartado",
+  "motivo": "web no accesible (HTTP 403)"
+ },
+ "https://www.timeout.es/madrid/es/que-hacer/sorteamos-7-planazos-para-vivir-la-navidad-en-madrid-a-lo-grande": {
+  "fecha": "2026-12-12",
+  "resultado": "descartado",
+  "motivo": "web no accesible (HTTP 403)"
+ },
+ "https://files-landings.laliga.com/laligatedamas/bbll-es.pdf": {
+  "fecha": "2026-12-12",
+  "resultado": "descartado",
+  "motivo": "PDF ilegible, sin datos verificables"
+ },
+ "https://www.digimobil.es/bases/sorteo-camisetas-temporada-alaves-2526": {
+  "fecha": "2026-12-12",
+  "resultado": "descartado",
+  "motivo": "PDF ilegible y de la temporada 25/26"
  }
 }

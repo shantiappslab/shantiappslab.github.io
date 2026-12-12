@@ -1590,7 +1590,58 @@
     "detalle": "200",
     "fallos": 0
    }
+  },
+  {
+   "id": "bdb71b095faf514c",
+   "url": "https://www.cocinafacil.es/sorteo-de-navidad-2026",
+   "titulo": "Sortean un décimo de la Lotería de Navidad entre quienes participen en redes de CocinaFácil",
+   "organizador": "HIPERKIT COCINAS, S.L. (CocinaFácil)",
+   "premio": "Un décimo de la Lotería de Navidad (nº 57645, sorteo del 22 de diciembre de 2026)",
+   "fecha_fin": "2026-12-18",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-12",
+   "ficha": {
+    "url": "https://www.cocinafacil.es/sorteo-de-navidad-2026",
+    "titulo": "Sortean un décimo de la Lotería de Navidad entre quienes participen en redes de CocinaFácil",
+    "organizador": "HIPERKIT COCINAS, S.L. (CocinaFácil)",
+    "premio": "Un décimo de la Lotería de Navidad (nº 57645, sorteo del 22 de diciembre de 2026)",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-12-04",
+    "fecha_fin": "2026-12-18",
+    "ambito": "No especificado; el premio se recoge en tiendas CocinaFácil (Valencia)",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "seguir_cuenta",
+      "descripcion": "Seguir la página de Facebook o la cuenta de Instagram @cocinafacil_es"
+     },
+     {
+      "tipo": "dar_like",
+      "descripcion": "Dar me gusta a la publicación del sorteo"
+     },
+     {
+      "tipo": "comentar",
+      "descripcion": "Comentar qué reforma harías con el premio y mencionar a una persona"
+     },
+     {
+      "tipo": "compartir",
+      "descripcion": "Compartir la publicación (en tu muro o en Stories)"
+     }
+    ],
+    "url_participacion": "https://www.cocinafacil.es/sorteo-de-navidad-2026",
+    "url_bases_legales": "https://www.cocinafacil.es/wp-content/uploads/2026/12/Bases-Sorteo-CocinaFacil-2026-actualizadas.pdf",
+    "categoria": "dinero",
+    "esfuerzo": "medio",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-11T21:29:54Z"
+ "actualizado": "2026-12-12T07:11:30Z"
 }
