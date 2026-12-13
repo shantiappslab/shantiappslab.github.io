@@ -478,5 +478,20 @@
   "fecha": "2026-12-12",
   "resultado": "descartado",
   "motivo": "PDF ilegible y de la temporada 25/26"
+ },
+ "https://www.elespanol.com/zona_n/sorteos/vive-directo-numeros-billboard-madrid/1_2324.html": {
+  "fecha": "2026-12-13",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.burgerking.es/es/bases-promocionales-roscondelking": {
+  "fecha": "2026-12-13",
+  "resultado": "descartado",
+  "motivo": "la web no muestra el texto de las bases al abrirla; además exige comprar un menú (no se inventa)"
+ },
+ "https://sagradafamilia.org/es/faqs-prmc-ndl": {
+  "fecha": "2026-12-13",
+  "resultado": "descartado",
+  "motivo": "es un descuento para quienes participaron en sorteos anteriores, no un sorteo"
  }
 }

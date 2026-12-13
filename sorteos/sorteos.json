@@ -1647,7 +1647,54 @@
     "detalle": "200",
     "fallos": 0
    }
+  },
+  {
+   "id": "db741eacc432c601",
+   "url": "https://www.elespanol.com/zona_n/sorteos/vive-directo-numeros-billboard-madrid/1_2324.html",
+   "titulo": "Regalan 5 entradas dobles para el concierto Billboard No. 1s en Starlite Occident Madrid",
+   "organizador": "El León de El Español Publicaciones, S.A.",
+   "premio": "5 entradas dobles para el concierto Billboard No. 1s del 15 de diciembre de 2026 a las 21:30 en Starlite Occident Madrid",
+   "fecha_fin": "2026-12-14",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-13",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/vive-directo-numeros-billboard-madrid/1_2324.html",
+    "titulo": "Regalan 5 entradas dobles para el concierto Billboard No. 1s en Starlite Occident Madrid",
+    "organizador": "El León de El Español Publicaciones, S.A.",
+    "premio": "5 entradas dobles para el concierto Billboard No. 1s del 15 de diciembre de 2026 a las 21:30 en Starlite Occident Madrid",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 5,
+    "fecha_inicio": "2026-12-11",
+    "fecha_fin": "2026-12-14",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la promoción con todos los datos"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Contestar correctamente a las preguntas del sorteo"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/vive-directo-numeros-billboard-madrid/1_2324.html",
+    "url_bases_legales": null,
+    "categoria": "experiencias",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-12T20:11:32Z"
+ "actualizado": "2026-12-13T07:11:02Z"
 }
