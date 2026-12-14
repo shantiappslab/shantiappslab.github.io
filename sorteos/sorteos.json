@@ -47,7 +47,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "dudoso",
     "detalle": "HTTP 403",
     "fallos": 0
@@ -121,7 +121,7 @@
    "organizador": "GAME Stores Iberia",
    "premio": "Entrada doble para Japan Sound Quest (18 dic, Roig Arena, Valencia) y un Meet & Greet para socios Premium",
    "fecha_fin": "2026-12-13",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "creado": "2026-12-02",
@@ -206,7 +206,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -251,7 +251,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -304,7 +304,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -353,7 +353,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -402,7 +402,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -451,7 +451,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -504,7 +504,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -557,7 +557,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -610,7 +610,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -716,7 +716,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -769,7 +769,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -822,7 +822,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1034,7 +1034,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1136,7 +1136,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1149,7 +1149,7 @@
    "organizador": "AIMC (Asociación para la Investigación de Medios de Comunicación)",
    "premio": "iPhone Duo, Apple Watch Series 12, dos Google Pixel 9a y tres Google Pixel Watch 3",
    "fecha_fin": "2026-12-13",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -1230,7 +1230,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1283,7 +1283,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "dudoso",
     "detalle": "HTTP 403",
     "fallos": 0
@@ -1336,7 +1336,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1385,7 +1385,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1434,7 +1434,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1483,7 +1483,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1536,7 +1536,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1585,7 +1585,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1642,7 +1642,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1695,7 +1695,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-13",
+    "comprobado": "2026-12-14",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1738,7 +1738,13 @@
     "senales_estafa": [],
     "confianza": "alta"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-14",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "859086f17d66ec4f",
@@ -1777,7 +1783,13 @@
     "senales_estafa": [],
     "confianza": "alta"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-14",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "a6c52e98602960d6",
@@ -1816,7 +1828,13 @@
     "senales_estafa": [],
     "confianza": "media"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-14",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "6070b74606b55a48",
@@ -1867,8 +1885,14 @@
     "senales_estafa": [],
     "confianza": "media"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-14",
+    "estado": "dudoso",
+    "detalle": "HTTP 403",
+    "fallos": 0
+   }
   }
  ],
- "actualizado": "2026-12-14T07:11:48Z"
+ "actualizado": "2026-12-14T21:42:51Z"
 }
