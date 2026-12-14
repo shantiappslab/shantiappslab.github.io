@@ -1700,7 +1700,175 @@
     "detalle": "200",
     "fallos": 0
    }
+  },
+  {
+   "id": "3f71ce876b92fb7d",
+   "url": "https://www.sportlife.es/noticias/sorteamos-10-inscripciones-doble-carrera-papa-noel-octopus-energy-barcelona_337634_102.html",
+   "titulo": "Sortean 10 inscripciones dobles para la Cursa Papá Noel de Barcelona (5 km)",
+   "organizador": "Sport Life Ibérica, S.A.U.",
+   "premio": "10 inscripciones dobles para la carrera de 5 km del 20 de diciembre de 2026 en el Parc del Fòrum, Barcelona",
+   "fecha_fin": "2026-12-16",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-14",
+   "ficha": {
+    "url": "https://www.sportlife.es/noticias/sorteamos-10-inscripciones-doble-carrera-papa-noel-octopus-energy-barcelona_337634_102.html",
+    "titulo": "Sortean 10 inscripciones dobles para la Cursa Papá Noel de Barcelona (5 km)",
+    "organizador": "Sport Life Ibérica, S.A.U.",
+    "premio": "10 inscripciones dobles para la carrera de 5 km del 20 de diciembre de 2026 en el Parc del Fòrum, Barcelona",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 10,
+    "fecha_inicio": null,
+    "fecha_fin": "2026-12-16",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Rellenar completa y correctamente el formulario online antes del 16/12/2026 a las 13:00"
+     }
+    ],
+    "url_participacion": "https://es.surveymonkey.com/r/sorteo-Cursa-PareNoel-OctopusEnergy-2026",
+    "url_bases_legales": null,
+    "categoria": "deporte",
+    "esfuerzo": "muy_bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "859086f17d66ec4f",
+   "url": "https://realturf.com/es/bases-legales-sorteo-navidad/",
+   "titulo": "Sortean 20 m² de césped artificial entre quienes pidan presupuesto",
+   "organizador": "Realturf Systems S.L.",
+   "premio": "20 m² de césped artificial (instalación, preparación del terreno y envío no incluidos)",
+   "fecha_fin": "2027-01-06",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-14",
+   "ficha": {
+    "url": "https://realturf.com/es/bases-legales-sorteo-navidad/",
+    "titulo": "Sortean 20 m² de césped artificial entre quienes pidan presupuesto",
+    "organizador": "Realturf Systems S.L.",
+    "premio": "20 m² de césped artificial (instalación, preparación del terreno y envío no incluidos)",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-11-30",
+    "fecha_fin": "2027-01-06",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Solicitar un presupuesto mediante los formularios de realturf.com/es"
+     }
+    ],
+    "url_participacion": "https://realturf.com/es/",
+    "url_bases_legales": "https://realturf.com/es/bases-legales-sorteo-navidad/",
+    "categoria": "hogar",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "a6c52e98602960d6",
+   "url": "https://queloflipas.com/bases-un-scooter-el-ctrico-s3",
+   "titulo": "Sortean una tarjeta regalo de 250 € entre quienes se registren en Queloflipas",
+   "organizador": "Aby Marketing Dreams, S.L.",
+   "premio": "Tarjeta regalo de 250 € enviada por email (las bases titulan el sorteo como patinete eléctrico, pero describen una tarjeta regalo)",
+   "fecha_fin": "2026-12-31",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-14",
+   "ficha": {
+    "url": "https://queloflipas.com/bases-un-scooter-el-ctrico-s3",
+    "titulo": "Sortean una tarjeta regalo de 250 € entre quienes se registren en Queloflipas",
+    "organizador": "Aby Marketing Dreams, S.L.",
+    "premio": "Tarjeta regalo de 250 € enviada por email (las bases titulan el sorteo como patinete eléctrico, pero describen una tarjeta regalo)",
+    "valor_estimado_eur": 250.0,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-01-01",
+    "fecha_fin": "2026-12-31",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Registrarse en queloflipas.com con datos veraces; una participación por persona"
+     }
+    ],
+    "url_participacion": "https://queloflipas.com/register",
+    "url_bases_legales": "https://queloflipas.com/bases-un-scooter-el-ctrico-s3",
+    "categoria": "otros",
+    "esfuerzo": "muy_bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  },
+  {
+   "id": "6070b74606b55a48",
+   "url": "https://www.livenation.es/concursos/baseslegales-adviento26",
+   "titulo": "Sortean 5 viajes para dos con entradas a un concierto de 2027",
+   "organizador": "Live Nation España, S.A.U.",
+   "premio": "5 viajes para 2 personas (transporte, una noche de hotel de 3 estrellas o más y 2 entradas a un concierto de 2027), de 500 a 800 € cada uno",
+   "fecha_fin": "2026-12-18",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-14",
+   "ficha": {
+    "url": "https://www.livenation.es/concursos/baseslegales-adviento26",
+    "titulo": "Sortean 5 viajes para dos con entradas a un concierto de 2027",
+    "organizador": "Live Nation España, S.A.U.",
+    "premio": "5 viajes para 2 personas (transporte, una noche de hotel de 3 estrellas o más y 2 entradas a un concierto de 2027), de 500 a 800 € cada uno",
+    "valor_estimado_eur": 800.0,
+    "numero_ganadores": 5,
+    "fecha_inicio": "2026-12-14",
+    "fecha_fin": "2026-12-18",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "seguir_cuenta",
+      "descripcion": "Seguir a @livenationesp y @azulmarinoviajes en Instagram"
+     },
+     {
+      "tipo": "dar_like",
+      "descripcion": "Dar me gusta a la publicación del sorteo"
+     },
+     {
+      "tipo": "comentar",
+      "descripcion": "Comentar «adviento» y etiquetar a un amigo"
+     },
+     {
+      "tipo": "registro_web",
+      "descripcion": "Registrarse en la plataforma de Azulmarino con el enlace recibido por mensaje privado"
+     }
+    ],
+    "url_participacion": "https://livemusic.azulmarino.com/es-es/sorteos/azulmarino-livenation",
+    "url_bases_legales": "https://www.livenation.es/concursos/baseslegales-adviento26",
+    "categoria": "experiencias",
+    "esfuerzo": "medio",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-13T19:33:57Z"
+ "actualizado": "2026-12-14T07:11:48Z"
 }

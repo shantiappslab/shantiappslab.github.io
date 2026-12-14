@@ -493,5 +493,85 @@
   "fecha": "2026-12-13",
   "resultado": "descartado",
   "motivo": "es un descuento para quienes participaron en sorteos anteriores, no un sorteo"
+ },
+ "https://www.sportlife.es/noticias/sorteamos-10-inscripciones-doble-carrera-papa-noel-octopus-energy-barcelona_337634_102.html": {
+  "fecha": "2026-12-14",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://realturf.com/es/bases-legales-sorteo-navidad/": {
+  "fecha": "2026-12-14",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://queloflipas.com/bases-un-scooter-el-ctrico-s3": {
+  "fecha": "2026-12-14",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.livenation.es/concursos/baseslegales-adviento26": {
+  "fecha": "2026-12-14",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://todosobres.com/sorteo": {
+  "fecha": "2026-12-14",
+  "resultado": "descartado",
+  "motivo": "terminó el 1 de diciembre de 2026"
+ },
+ "https://www.vivagym.com/es-es/bases-legales-sorteo/": {
+  "fecha": "2026-12-14",
+  "resultado": "descartado",
+  "motivo": "terminó en marzo de 2026 y solo para socios"
+ },
+ "https://viceroy.es/pages/bases-legales-sorteo-navidad": {
+  "fecha": "2026-12-14",
+  "resultado": "descartado",
+  "motivo": "terminó en diciembre de 2025"
+ },
+ "https://media-pro.chcenergia.es/chc-app/public/2026-09/030926_bases-legales-sorteo-navidad-chc-energia-2026revaj3final_aecrevaj.pdf": {
+  "fecha": "2026-12-14",
+  "resultado": "descartado",
+  "motivo": "solo para clientes de CHC Energía"
+ },
+ "https://viajesdeza.com/bases-del-sorteo-excursion-de-viajes-deza/": {
+  "fecha": "2026-12-14",
+  "resultado": "descartado",
+  "motivo": "fecha del sorteo ambigua y solo para quienes han hecho viajes"
+ },
+ "https://www.mixa.com.es/legales-sorteo-cuidado-corporal-gratis": {
+  "fecha": "2026-12-14",
+  "resultado": "descartado",
+  "motivo": "no se pudo abrir (HTTP 500)"
+ },
+ "https://www.dia.es/tiendas/bases-legales-sorteo-seleccion": {
+  "fecha": "2026-12-14",
+  "resultado": "descartado",
+  "motivo": "sorteo de 2021, terminado"
+ },
+ "https://www.bardinet.es/bases-legales-concurso/": {
+  "fecha": "2026-12-14",
+  "resultado": "descartado",
+  "motivo": "terminó en junio de 2026"
+ },
+ "https://www.wastingtime.com/bases-legales/": {
+  "fecha": "2026-12-14",
+  "resultado": "descartado",
+  "motivo": "requiere papeleta física de centros escolares; sorteo en 2027"
+ },
+ "https://cabreiroa.es/bases-legales/ganaconcabreiroa-2026/": {
+  "fecha": "2026-12-14",
+  "resultado": "descartado",
+  "motivo": "terminó en julio de 2026 y requiere comprar botellas"
+ },
+ "https://ybarraentucocina.com/recetas/bases-25-11-2026": {
+  "fecha": "2026-12-14",
+  "resultado": "descartado",
+  "motivo": "terminó el 30 de noviembre de 2026"
+ },
+ "https://www.nestlefamilyclub.es/bases-promocion-cesta-navidad-2026": {
+  "fecha": "2026-12-14",
+  "resultado": "descartado",
+  "motivo": "no se pudo abrir (403)"
  }
 }
