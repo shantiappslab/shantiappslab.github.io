@@ -573,5 +573,25 @@
   "fecha": "2026-12-14",
   "resultado": "descartado",
   "motivo": "no se pudo abrir (403)"
+ },
+ "https://www.elespanol.com/zona_n/sorteos/siente-ritmo-caribeno-guerra-starlite-occident-madrid/1_2326.html": {
+  "fecha": "2026-12-15",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/vive-estreno-fanciulla-west-directo-met/1_2320.html": {
+  "fecha": "2026-12-15",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/teatro-real-espera-vive-fedora-palco-espanol/1_2327.html": {
+  "fecha": "2026-12-15",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://mibp.es/ccms-api/v1/attachments/download/6abd322949502f0e6d15fb71?project=portal": {
+  "fecha": "2026-12-15",
+  "resultado": "descartado",
+  "motivo": "promoción de repostaje (requiere compra) ya terminada el 30-11-2026"
  }
 }

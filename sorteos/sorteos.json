@@ -1892,7 +1892,148 @@
     "detalle": "HTTP 403",
     "fallos": 0
    }
+  },
+  {
+   "id": "6d26db20b4c0b543",
+   "url": "https://www.elespanol.com/zona_n/sorteos/siente-ritmo-caribeno-guerra-starlite-occident-madrid/1_2326.html",
+   "titulo": "Sortean una entrada doble para ver a Juan Luis Guerra en Starlite Occident Madrid",
+   "organizador": "El León de El Español Publicaciones, S.A.",
+   "premio": "1 entrada doble para el concierto del 18 de diciembre de 2026 a las 21:30",
+   "fecha_fin": "2026-12-17",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-15",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/siente-ritmo-caribeno-guerra-starlite-occident-madrid/1_2326.html",
+    "titulo": "Sortean una entrada doble para ver a Juan Luis Guerra en Starlite Occident Madrid",
+    "organizador": "El León de El Español Publicaciones, S.A.",
+    "premio": "1 entrada doble para el concierto del 18 de diciembre de 2026 a las 21:30",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-12-11",
+    "fecha_fin": "2026-12-17",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/siente-ritmo-caribeno-guerra-starlite-occident-madrid/1_2326.html",
+    "url_bases_legales": null,
+    "categoria": "experiencias",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  },
+  {
+   "id": "1e509dfdef0a1f55",
+   "url": "https://www.elespanol.com/zona_n/sorteos/vive-estreno-fanciulla-west-directo-met/1_2320.html",
+   "titulo": "Sortean 5 entradas dobles para ver La Fanciulla del West del MET en Cine Yelmo",
+   "organizador": "El León de El Español Publicaciones, S.A.",
+   "premio": "5 entradas dobles para la proyección del 23 de enero de 2027 a las 19:00 en salas de Cine Yelmo",
+   "fecha_fin": "2026-12-19",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-15",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/vive-estreno-fanciulla-west-directo-met/1_2320.html",
+    "titulo": "Sortean 5 entradas dobles para ver La Fanciulla del West del MET en Cine Yelmo",
+    "organizador": "El León de El Español Publicaciones, S.A.",
+    "premio": "5 entradas dobles para la proyección del 23 de enero de 2027 a las 19:00 en salas de Cine Yelmo",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 5,
+    "fecha_inicio": "2026-12-11",
+    "fecha_fin": "2026-12-19",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/vive-estreno-fanciulla-west-directo-met/1_2320.html",
+    "url_bases_legales": null,
+    "categoria": "experiencias",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  },
+  {
+   "id": "129706550f243b74",
+   "url": "https://www.elespanol.com/zona_n/sorteos/teatro-real-espera-vive-fedora-palco-espanol/1_2327.html",
+   "titulo": "Sortean dos entradas dobles para Fedora desde el palco de El Español en el Teatro Real",
+   "organizador": "El León de El Español Publicaciones, S.A.",
+   "premio": "2 entradas dobles en el palco de El Español del Teatro Real para Fedora el 7 de enero de 2027 a las 19:30",
+   "fecha_fin": "2027-01-04",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-15",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/teatro-real-espera-vive-fedora-palco-espanol/1_2327.html",
+    "titulo": "Sortean dos entradas dobles para Fedora desde el palco de El Español en el Teatro Real",
+    "organizador": "El León de El Español Publicaciones, S.A.",
+    "premio": "2 entradas dobles en el palco de El Español del Teatro Real para Fedora el 7 de enero de 2027 a las 19:30",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-12-14",
+    "fecha_fin": "2027-01-04",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/teatro-real-espera-vive-fedora-palco-espanol/1_2327.html",
+    "url_bases_legales": null,
+    "categoria": "experiencias",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-14T21:42:51Z"
+ "actualizado": "2026-12-15T07:10:54Z"
 }
