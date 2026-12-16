@@ -558,8 +558,8 @@
    "notario": null,
    "enlace": {
     "comprobado": "2026-12-16",
-    "estado": "ok",
-    "detalle": "200",
+    "estado": "dudoso",
+    "detalle": "HTTP 403",
     "fallos": 0
    }
   },
@@ -611,8 +611,8 @@
    "notario": null,
    "enlace": {
     "comprobado": "2026-12-16",
-    "estado": "ok",
-    "detalle": "200",
+    "estado": "dudoso",
+    "detalle": "HTTP 403",
     "fallos": 0
    }
   },
@@ -717,8 +717,8 @@
    "notario": null,
    "enlace": {
     "comprobado": "2026-12-16",
-    "estado": "ok",
-    "detalle": "200",
+    "estado": "dudoso",
+    "detalle": "HTTP 403",
     "fallos": 0
    }
   },
@@ -770,8 +770,8 @@
    "notario": null,
    "enlace": {
     "comprobado": "2026-12-16",
-    "estado": "ok",
-    "detalle": "200",
+    "estado": "dudoso",
+    "detalle": "HTTP 403",
     "fallos": 0
    }
   },
@@ -823,8 +823,8 @@
    "notario": null,
    "enlace": {
     "comprobado": "2026-12-16",
-    "estado": "ok",
-    "detalle": "200",
+    "estado": "dudoso",
+    "detalle": "HTTP 403",
     "fallos": 0
    }
   },
@@ -1035,8 +1035,8 @@
    "notario": null,
    "enlace": {
     "comprobado": "2026-12-16",
-    "estado": "ok",
-    "detalle": "200",
+    "estado": "dudoso",
+    "detalle": "HTTP 403",
     "fallos": 0
    }
   },
@@ -1941,8 +1941,8 @@
    "notario": null,
    "enlace": {
     "comprobado": "2026-12-16",
-    "estado": "ok",
-    "detalle": "200",
+    "estado": "dudoso",
+    "detalle": "HTTP 403",
     "fallos": 0
    }
   },
@@ -1994,8 +1994,8 @@
    "notario": null,
    "enlace": {
     "comprobado": "2026-12-16",
-    "estado": "ok",
-    "detalle": "200",
+    "estado": "dudoso",
+    "detalle": "HTTP 403",
     "fallos": 0
    }
   },
@@ -2047,8 +2047,8 @@
    "notario": null,
    "enlace": {
     "comprobado": "2026-12-16",
-    "estado": "ok",
-    "detalle": "200",
+    "estado": "dudoso",
+    "detalle": "HTTP 403",
     "fallos": 0
    }
   },
@@ -2089,8 +2089,14 @@
     "senales_estafa": [],
     "confianza": "alta"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-16",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   }
  ],
- "actualizado": "2026-12-16T07:11:29Z"
+ "actualizado": "2026-12-16T15:40:10Z"
 }
