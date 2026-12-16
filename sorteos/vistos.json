@@ -593,5 +593,30 @@
   "fecha": "2026-12-15",
   "resultado": "descartado",
   "motivo": "promoción de repostaje (requiere compra) ya terminada el 30-11-2026"
+ },
+ "https://www.druni.es/blog/bases-legales-sorteo-viaje-laponia-2026/": {
+  "fecha": "2026-12-16",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.lowi.es/bases-de-la-promocion-lowi-sorteos-basecarga/": {
+  "fecha": "2026-12-16",
+  "resultado": "descartado",
+  "motivo": "sorteo terminado en febrero de 2026"
+ },
+ "https://www.civitatis.com/blog/?p=165543": {
+  "fecha": "2026-12-16",
+  "resultado": "descartado",
+  "motivo": "encuesta terminada en septiembre de 2026"
+ },
+ "https://www.elespanol.com/zona_n/sorteos/real-madrid-celta-vigo-vive-bernabeu-grande/1_2245.html": {
+  "fecha": "2026-12-16",
+  "resultado": "descartado",
+  "motivo": "sorteo terminado el 19 de noviembre de 2026"
+ },
+ "https://www.samsung.com/es/offer/": {
+  "fecha": "2026-12-16",
+  "resultado": "descartado",
+  "motivo": "solo descuentos, ningún sorteo activo"
  }
 }

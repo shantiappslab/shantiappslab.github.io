@@ -2051,7 +2051,46 @@
     "detalle": "200",
     "fallos": 0
    }
+  },
+  {
+   "id": "69b848ea916bb851",
+   "url": "https://www.druni.es/blog/bases-legales-sorteo-viaje-laponia-2026/",
+   "titulo": "Sortean un viaje a Laponia para dos personas entre quienes sigan a Druni en Instagram",
+   "organizador": "DRUNI S.A.",
+   "premio": "Viaje a Laponia para dos personas con vuelos, 3 noches de hotel y visita organizada para conocer a Papá Noel",
+   "fecha_fin": "2027-01-10",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-16",
+   "ficha": {
+    "url": "https://www.druni.es/blog/bases-legales-sorteo-viaje-laponia-2026/",
+    "titulo": "Sortean un viaje a Laponia para dos personas entre quienes sigan a Druni en Instagram",
+    "organizador": "DRUNI S.A.",
+    "premio": "Viaje a Laponia para dos personas con vuelos, 3 noches de hotel y visita organizada para conocer a Papá Noel",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-10-18",
+    "fecha_fin": "2027-01-10",
+    "ambito": "España (excepto Ceuta y Melilla)",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "seguir_cuenta",
+      "descripcion": "Seguir @druni_perfumerias en Instagram y mantener la cuenta activa durante el sorteo"
+     }
+    ],
+    "url_participacion": null,
+    "url_bases_legales": "https://www.druni.es/blog/bases-legales-sorteo-viaje-laponia-2026/",
+    "categoria": "viajes",
+    "esfuerzo": "muy_bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-16T00:47:48Z"
+ "actualizado": "2026-12-16T07:11:29Z"
 }
