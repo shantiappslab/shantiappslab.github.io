@@ -47,7 +47,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "dudoso",
     "detalle": "HTTP 403",
     "fallos": 0
@@ -206,7 +206,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -251,7 +251,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -304,7 +304,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -353,7 +353,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -402,7 +402,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -451,7 +451,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -504,7 +504,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -557,7 +557,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -610,7 +610,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -716,7 +716,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -769,7 +769,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -822,7 +822,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1034,7 +1034,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1136,7 +1136,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1230,7 +1230,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1243,7 +1243,7 @@
    "organizador": "NEOX Producciones Digitales, S.L. (Tecnonauta)",
    "premio": "PlayStation 5 Pro con GTA VI o iPhone Duo, a elección del ganador",
    "fecha_fin": "2026-12-14",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -1336,7 +1336,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1385,7 +1385,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1434,7 +1434,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1483,7 +1483,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1496,7 +1496,7 @@
    "organizador": "El León de El Español Publicaciones, S.A.",
    "premio": "20 entradas dobles para la función del 19 de diciembre a las 12:00 h en el Teatro Maravillas (Madrid)",
    "fecha_fin": "2026-12-15",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -1585,7 +1585,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1642,7 +1642,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1655,7 +1655,7 @@
    "organizador": "El León de El Español Publicaciones, S.A.",
    "premio": "5 entradas dobles para el concierto Billboard No. 1s del 15 de diciembre de 2026 a las 21:30 en Starlite Occident Madrid",
    "fecha_fin": "2026-12-14",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -1740,7 +1740,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1785,7 +1785,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1830,7 +1830,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1887,7 +1887,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-14",
+    "comprobado": "2026-12-16",
     "estado": "dudoso",
     "detalle": "HTTP 403",
     "fallos": 0
@@ -1938,7 +1938,13 @@
     "senales_estafa": [],
     "confianza": "media"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-16",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "1e509dfdef0a1f55",
@@ -1985,7 +1991,13 @@
     "senales_estafa": [],
     "confianza": "media"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-16",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "129706550f243b74",
@@ -2032,8 +2044,14 @@
     "senales_estafa": [],
     "confianza": "media"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-16",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   }
  ],
- "actualizado": "2026-12-15T07:10:54Z"
+ "actualizado": "2026-12-16T00:47:48Z"
 }
