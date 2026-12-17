@@ -2096,7 +2096,93 @@
     "detalle": "200",
     "fallos": 0
    }
+  },
+  {
+   "id": "8c4ca2c7f009d06d",
+   "url": "https://www.lowi.es/bases-legales-lowi-sorteos-lowipedrea-dic26/",
+   "titulo": "Lowi regala un mes de tarifa a clientes que acierten las 3 últimas cifras del Gordo de Navidad",
+   "organizador": "Vodafone España, S.L.U. (Lowi)",
+   "premio": "Un mes gratis de la tarifa móvil y/o fibra de la línea con la que se participa",
+   "fecha_fin": "2026-12-21",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-17",
+   "ficha": {
+    "url": "https://www.lowi.es/bases-legales-lowi-sorteos-lowipedrea-dic26/",
+    "titulo": "Lowi regala un mes de tarifa a clientes que acierten las 3 últimas cifras del Gordo de Navidad",
+    "organizador": "Vodafone España, S.L.U. (Lowi)",
+    "premio": "Un mes gratis de la tarifa móvil y/o fibra de la línea con la que se participa",
+    "valor_estimado_eur": null,
+    "numero_ganadores": null,
+    "fecha_inicio": "2026-12-09",
+    "fecha_fin": "2026-12-21",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": true,
+    "requisitos": [
+     {
+      "tipo": "otro",
+      "descripcion": "Ser cliente de Lowi con la línea activa y al corriente de pago"
+     },
+     {
+      "tipo": "otro",
+      "descripcion": "En la app Mi Lowi, apartado LOSdeLOWI, elegir 3 cifras del 0 al 9"
+     }
+    ],
+    "url_participacion": null,
+    "url_bases_legales": "https://www.lowi.es/bases-legales-lowi-sorteos-lowipedrea-dic26/",
+    "categoria": "otros",
+    "esfuerzo": "muy_bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "b3a76f2a013b6f10",
+   "url": "https://www.eroski.es/sorteo-roscon",
+   "titulo": "Sortean 500 ingresos de 11,95 € en la tarjeta Eroski Club por comprar roscón de marca Eroski",
+   "organizador": "EROSKI, S. COOP.",
+   "premio": "500 ingresos de 11,95 € cada uno en la tarjeta Eroski Club",
+   "fecha_fin": "2027-01-05",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-17",
+   "ficha": {
+    "url": "https://www.eroski.es/sorteo-roscon",
+    "titulo": "Sortean 500 ingresos de 11,95 € en la tarjeta Eroski Club por comprar roscón de marca Eroski",
+    "organizador": "EROSKI, S. COOP.",
+    "premio": "500 ingresos de 11,95 € cada uno en la tarjeta Eroski Club",
+    "valor_estimado_eur": 5975.0,
+    "numero_ganadores": 500,
+    "fecha_inicio": "2026-11-12",
+    "fecha_fin": "2027-01-05",
+    "ambito": "España (excepto tiendas de Galicia, Asturias, León, Zamora y Palencia)",
+    "edad_minima": null,
+    "requiere_compra": true,
+    "requisitos": [
+     {
+      "tipo": "otro",
+      "descripcion": "Ser socio de Eroski Club o Eroski Club Oro con teléfono de contacto válido"
+     },
+     {
+      "tipo": "codigo_o_ticket_compra",
+      "descripcion": "Comprar cualquier roscón de marca Eroski pasando la tarjeta por caja"
+     }
+    ],
+    "url_participacion": null,
+    "url_bases_legales": "https://www.eroski.es/sorteo-roscon",
+    "categoria": "alimentacion",
+    "esfuerzo": "medio",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-16T15:40:10Z"
+ "actualizado": "2026-12-17T07:11:40Z"
 }

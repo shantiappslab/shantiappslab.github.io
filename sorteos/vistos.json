@@ -618,5 +618,25 @@
   "fecha": "2026-12-16",
   "resultado": "descartado",
   "motivo": "solo descuentos, ningún sorteo activo"
+ },
+ "https://www.lowi.es/bases-legales-lowi-sorteos-lowipedrea-dic26/": {
+  "fecha": "2026-12-17",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.eroski.es/sorteo-roscon": {
+  "fecha": "2026-12-17",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.coca-cola.com/es/es/legal/bases-promocionales-sorteo-cena": {
+  "fecha": "2026-12-17",
+  "resultado": "descartado",
+  "motivo": "promoción de septiembre 2026 ya terminada, solo Comunidad de Madrid"
+ },
+ "https://www.lowi.es/bases-sorteo-diciembre-jamones/": {
+  "fecha": "2026-12-17",
+  "resultado": "descartado",
+  "motivo": "404, no se abre"
  }
 }
