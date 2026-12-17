@@ -47,7 +47,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "dudoso",
     "detalle": "HTTP 403",
     "fallos": 0
@@ -206,7 +206,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -251,7 +251,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -304,7 +304,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -353,7 +353,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -366,7 +366,7 @@
    "organizador": "Froiz Supermercados",
    "premio": "1.000 cestas de Navidad de unos 20 productos (jamón, vino, cava, turrón...)",
    "fecha_fin": "2026-12-16",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "creado": "2026-12-02",
@@ -451,7 +451,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -504,7 +504,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -557,9 +557,9 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
-    "estado": "dudoso",
-    "detalle": "HTTP 403",
+    "comprobado": "2026-12-17",
+    "estado": "ok",
+    "detalle": "200",
     "fallos": 0
    }
   },
@@ -610,9 +610,9 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
-    "estado": "dudoso",
-    "detalle": "HTTP 403",
+    "comprobado": "2026-12-17",
+    "estado": "ok",
+    "detalle": "200",
     "fallos": 0
    }
   },
@@ -716,9 +716,9 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
-    "estado": "dudoso",
-    "detalle": "HTTP 403",
+    "comprobado": "2026-12-17",
+    "estado": "ok",
+    "detalle": "200",
     "fallos": 0
    }
   },
@@ -769,9 +769,9 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
-    "estado": "dudoso",
-    "detalle": "HTTP 403",
+    "comprobado": "2026-12-17",
+    "estado": "ok",
+    "detalle": "200",
     "fallos": 0
    }
   },
@@ -822,9 +822,9 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
-    "estado": "dudoso",
-    "detalle": "HTTP 403",
+    "comprobado": "2026-12-17",
+    "estado": "ok",
+    "detalle": "200",
     "fallos": 0
    }
   },
@@ -1034,9 +1034,9 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
-    "estado": "dudoso",
-    "detalle": "HTTP 403",
+    "comprobado": "2026-12-17",
+    "estado": "ok",
+    "detalle": "200",
     "fallos": 0
    }
   },
@@ -1136,7 +1136,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1230,7 +1230,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1336,7 +1336,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1385,7 +1385,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1434,7 +1434,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1483,7 +1483,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1585,7 +1585,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1642,7 +1642,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1708,7 +1708,7 @@
    "organizador": "Sport Life Ibérica, S.A.U.",
    "premio": "10 inscripciones dobles para la carrera de 5 km del 20 de diciembre de 2026 en el Parc del Fòrum, Barcelona",
    "fecha_fin": "2026-12-16",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -1785,7 +1785,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1830,7 +1830,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1887,7 +1887,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "dudoso",
     "detalle": "HTTP 403",
     "fallos": 0
@@ -1940,9 +1940,9 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
-    "estado": "dudoso",
-    "detalle": "HTTP 403",
+    "comprobado": "2026-12-17",
+    "estado": "ok",
+    "detalle": "200",
     "fallos": 0
    }
   },
@@ -1993,9 +1993,9 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
-    "estado": "dudoso",
-    "detalle": "HTTP 403",
+    "comprobado": "2026-12-17",
+    "estado": "ok",
+    "detalle": "200",
     "fallos": 0
    }
   },
@@ -2046,9 +2046,9 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
-    "estado": "dudoso",
-    "detalle": "HTTP 403",
+    "comprobado": "2026-12-17",
+    "estado": "ok",
+    "detalle": "200",
     "fallos": 0
    }
   },
@@ -2091,7 +2091,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-16",
+    "comprobado": "2026-12-17",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2138,7 +2138,13 @@
     "senales_estafa": [],
     "confianza": "alta"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-17",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "b3a76f2a013b6f10",
@@ -2181,8 +2187,14 @@
     "senales_estafa": [],
     "confianza": "alta"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-17",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   }
  ],
- "actualizado": "2026-12-17T07:11:40Z"
+ "actualizado": "2026-12-17T11:16:47Z"
 }
