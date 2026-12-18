@@ -260,9 +260,9 @@
   "motivo": "promoción terminada en julio de 2024"
  },
  "https://www.puromarketing.com/56/217886/burger-king-reparte-suerte-esta-navidad-roscon-king-20000-premios": {
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-18",
   "resultado": "descartado",
-  "motivo": "noticia, requiere comprar menú y no se encuentra web oficial con bases"
+  "motivo": "artículo de prensa, sin bases oficiales; requiere menú"
  },
  "https://imaginaenergia.com/wp-content/uploads/2026/07/BBLL-Codigo-Dorado.pdf": {
   "fecha": "2026-12-06",
@@ -638,5 +638,35 @@
   "fecha": "2026-12-17",
   "resultado": "descartado",
   "motivo": "404, no se abre"
+ },
+ "https://finantresnoticias.com/bancos/kutxabank-sorteo-navidad-2026-devolucion-compras-500-euros/": {
+  "fecha": "2026-12-18",
+  "resultado": "descartado",
+  "motivo": "medio secundario, sin página oficial legible de Kutxabank; solo para clientes con compras"
+ },
+ "https://issuu.com/kutxabank/docs/bases_legales_navidad": {
+  "fecha": "2026-12-18",
+  "resultado": "descartado",
+  "motivo": "bases de 2015, no del sorteo actual"
+ },
+ "https://iberdrola.es/luz/sorteo": {
+  "fecha": "2026-12-18",
+  "resultado": "descartado",
+  "motivo": "la web no se abre (403)"
+ },
+ "https://www.hisense.es/wp-content/uploads/2025/11/BBLL-Gana-una-experiencia-con-Hisense-ECI.pdf": {
+  "fecha": "2026-12-18",
+  "resultado": "descartado",
+  "motivo": "no se abre (403) y es de 2025"
+ },
+ "https://www.thebicestercollection.com/la-roca-village/es/legal/mas-shopping-mas-regalos-grand-prize": {
+  "fecha": "2026-12-18",
+  "resultado": "descartado",
+  "motivo": "404, y solo para miembros con compras"
+ },
+ "https://www.financieraelcorteingles.es/ns/documents/01_bbll_sorteoviajes_a4_cast": {
+  "fecha": "2026-12-18",
+  "resultado": "descartado",
+  "motivo": "periodo de participación terminado el 30-09-2026"
  }
 }
