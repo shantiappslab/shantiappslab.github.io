@@ -47,7 +47,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "dudoso",
     "detalle": "HTTP 403",
     "fallos": 0
@@ -206,7 +206,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -251,7 +251,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -304,7 +304,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -353,7 +353,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -451,7 +451,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -504,7 +504,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -517,7 +517,7 @@
    "organizador": "El León de El Español Publicaciones, S.A.",
    "premio": "3 experiencias dobles para el concierto del 21 de diciembre de 2026 a las 19:30 en el Auditorio Nacional de Música",
    "fecha_fin": "2026-12-17",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -610,7 +610,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -716,7 +716,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -769,7 +769,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -822,7 +822,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1034,7 +1034,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1136,7 +1136,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1230,7 +1230,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1336,7 +1336,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1385,7 +1385,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1434,7 +1434,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1483,7 +1483,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1585,7 +1585,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1642,7 +1642,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1785,7 +1785,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1830,7 +1830,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1887,7 +1887,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "dudoso",
     "detalle": "HTTP 403",
     "fallos": 0
@@ -1900,7 +1900,7 @@
    "organizador": "El León de El Español Publicaciones, S.A.",
    "premio": "1 entrada doble para el concierto del 18 de diciembre de 2026 a las 21:30",
    "fecha_fin": "2026-12-17",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -1993,7 +1993,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2046,7 +2046,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2091,7 +2091,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2140,7 +2140,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2189,12 +2189,12 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-17",
+    "comprobado": "2026-12-18",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
    }
   }
  ],
- "actualizado": "2026-12-18T07:11:44Z"
+ "actualizado": "2026-12-18T10:49:59Z"
 }
