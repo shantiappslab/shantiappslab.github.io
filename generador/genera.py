@@ -76,10 +76,16 @@ class Web:
         ref = "utm_source%3Dweb%26utm_medium%3D" + idioma + "%26utm_campaign%3D" + campanya
         return "https://play.google.com/store/apps/details?id=%s&amp;referrer=%s" % (self.cfg["paquet"], ref)
 
+    def appstore(self):
+        """Fitxa de l'App Store, si l'app també és per a iPhone ("appstore": id a la configuració)."""
+        return "https://apps.apple.com/app/id" + self.cfg["appstore"] if self.cfg.get("appstore") else None
+
     # ---------- peces ----------
     def pagina(self, idioma, ruta, titol, desc, cos, alternatives, campanya, imatge=None, dades=(), tipus="website"):
         t = self.cfg["textos"][idioma]
         img = DOMINI + (imatge or self.cfg["icona"])
+        # Safari de l'iPhone: bàner del sistema amb l'app
+        banner = '<meta name="apple-itunes-app" content="app-id=%s">' % self.cfg["appstore"] if self.appstore() else ""
         og = (f'<meta property="og:type" content="{tipus}"><meta property="og:site_name" content="{e(self.cfg["app"])}">'
               f'<meta property="og:title" content="{e(titol)}"><meta property="og:description" content="{e(desc)}">'
               f'<meta property="og:url" content="{DOMINI}{ruta}"><meta property="og:image" content="{img}">'
@@ -100,7 +106,7 @@ class Web:
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{DOMINI}{ruta}">{alt}
 {og}
-<link rel="icon" href="{self.cfg['icona']}">
+<link rel="icon" href="{self.cfg['icona']}">{banner}
 <link rel="preload" href="/recursos/fredoka.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/recursos/bolets.css?v={self.versio_css}">{ld}
 </head>
@@ -121,10 +127,12 @@ class Web:
     def baixa(self, idioma, campanya, text=None):
         """Targeta gran per descarregar l'app (totes les crides a baixar-la de la web són aquesta targeta)."""
         t = self.cfg["textos"][idioma]
+        ios = (f'<a class="gran" href="{self.appstore()}">{e(t["boto_gran"])}<small>{e(t["boto_gran_sub_ios"])}</small></a>'
+               if self.appstore() else "")
         return (f'<aside class="baixa"><img src="{self.cfg["icona"]}" width="72" height="72" alt="">'
                 f'<b>{e(t["targeta_titol"])}</b><p>{e(text or t["targeta_text"])}</p>'
                 f'<a class="gran" href="{self.play(campanya, idioma)}">{e(t["boto_gran"])}'
-                f'<small>{e(t["boto_gran_sub"])}</small></a></aside>')
+                f'<small>{e(t["boto_gran_sub"])}</small></a>{ios}</aside>')
 
     def il_lustracio(self, bosc, alt, carrega='loading="lazy"'):
         """Il·lustració d'un bosc (aquarel·la de l'app; mai bolets)."""
@@ -369,11 +377,13 @@ class Web:
         parts.append(f'<p class="enllacos"><a href="{self.url_llistat("comestibles", idioma)}">{e(t["tots_comestibles"])}</a>'
                      f'<a href="{self.url_llistat("toxics", idioma)}">{e(t["tots_toxics"])}</a></p>')
         app = {"@context": "https://schema.org", "@type": "MobileApplication", "name": self.cfg["app"],
-               "operatingSystem": "Android", "applicationCategory": "ReferenceApplication", "inLanguage": self.idiomes,
+               "operatingSystem": "Android, iOS" if self.appstore() else "Android", "applicationCategory": "ReferenceApplication", "inLanguage": self.idiomes,
                "description": t["app_descripcio"], "image": DOMINI + self.cfg["icona"],
                "url": "https://play.google.com/store/apps/details?id=" + self.cfg["paquet"],
                "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
                "publisher": {"@type": "Organization", "name": "Shanti Apps Lab"}}
+        if self.appstore():
+            app["sameAs"] = [self.appstore()]
         return self.pagina(idioma, self.base(idioma), t["titol_portada"], t["portada_desc"],
                            "\n".join(parts), {i: self.base(i) for i in self.idiomes}, "portada", dades=[app])
 

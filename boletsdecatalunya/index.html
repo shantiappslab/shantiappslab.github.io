@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bolets de Catalunya</title>
-<meta name="description" content="Guia de bolets de Catalunya per a Android. Funciona sense connexió.">
+<meta name="description" content="Guia de bolets de Catalunya per a Android i iPhone. Funciona sense connexió.">
 <style>
   :root { --bg: #f4efe6; --card: #ffffff; --text: #3b2a1e; --muted: #7a6a5c; --accent: #2e7d32; }
   * { box-sizing: border-box; }
@@ -18,7 +18,8 @@
   a.button { display: block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600;
              font-size: 18px; padding: 16px; border-radius: 14px; }
   a.alt { display: inline-block; margin-top: 16px; color: var(--muted); font-size: 14px; }
-  .note { margin-top: 24px; font-size: 13px; }
+  a.alt + a.alt { display: block; }
+  [hidden] { display: none !important; }
 </style>
 </head>
 <body>
@@ -27,8 +28,8 @@
   <h1>Bolets de Catalunya</h1>
   <p>La guia de bolets de Catalunya al teu mòbil. Funciona sense connexió.</p>
   <a class="button" id="play" href="https://play.google.com/store/apps/details?id=com.shantiappslab.boletsdecatalunya&amp;referrer=utm_source%3Dinstagram">Descarrega-la a Google Play</a>
-  <a class="alt" href="https://play.google.com/store/apps/details?id=com.shantiappslab.boletsdecatalunya&amp;referrer=utm_source%3Dinstagram">Obrir al navegador</a>
-  <p class="note" id="ios" hidden>De moment només està disponible per a Android.</p>
+  <a class="alt" href="https://play.google.com/store/apps/details?id=com.shantiappslab.boletsdecatalunya&amp;referrer=utm_source%3Dinstagram" id="nav">Obrir al navegador</a>
+  <a class="alt" id="ios" href="https://apps.apple.com/app/id6842940941">Tens un iPhone? Descarrega-la a l'App Store</a>
 </main>
 <script>
   // Al navegador d'Instagram (Android), els enllaços a play.google.com s'obren com a web;
@@ -43,7 +44,10 @@
         + encodeURIComponent(web) + ";end";
       document.getElementById("play").href = intent;
     } else if (/iphone|ipad|ipod/i.test(ua)) {
-      document.getElementById("ios").hidden = false;
+      var boto = document.getElementById("play");
+      boto.href = document.getElementById("ios").href;
+      boto.textContent = "Descarrega-la a l'App Store";
+      document.getElementById("ios").hidden = document.getElementById("nav").hidden = true;
     }
   })();
 </script>
