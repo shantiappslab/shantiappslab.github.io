@@ -47,7 +47,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "dudoso",
     "detalle": "HTTP 403",
     "fallos": 0
@@ -206,7 +206,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -251,7 +251,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -304,7 +304,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -353,7 +353,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -451,7 +451,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -504,7 +504,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -570,7 +570,7 @@
    "organizador": "El León de El Español Publicaciones, S.A.",
    "premio": "Bono para dos personas: visita guiada a bodega y viñedos y cata de tres vinos con tapas, válido 1 año",
    "fecha_fin": "2026-12-18",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -716,7 +716,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -769,7 +769,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -822,7 +822,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1034,7 +1034,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1136,7 +1136,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1230,7 +1230,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1336,7 +1336,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1385,7 +1385,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1434,7 +1434,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1483,7 +1483,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1585,7 +1585,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1598,7 +1598,7 @@
    "organizador": "HIPERKIT COCINAS, S.L. (CocinaFácil)",
    "premio": "Un décimo de la Lotería de Navidad (nº 57645, sorteo del 22 de diciembre de 2026)",
    "fecha_fin": "2026-12-18",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -1785,7 +1785,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1830,7 +1830,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1843,7 +1843,7 @@
    "organizador": "Live Nation España, S.A.U.",
    "premio": "5 viajes para 2 personas (transporte, una noche de hotel de 3 estrellas o más y 2 entradas a un concierto de 2027), de 500 a 800 € cada uno",
    "fecha_fin": "2026-12-18",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -1993,7 +1993,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2046,7 +2046,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2091,7 +2091,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2140,7 +2140,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2189,12 +2189,12 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-18",
+    "comprobado": "2026-12-19",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
    }
   }
  ],
- "actualizado": "2026-12-19T07:11:29Z"
+ "actualizado": "2026-12-19T10:21:29Z"
 }
