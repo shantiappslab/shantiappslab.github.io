@@ -668,5 +668,55 @@
   "fecha": "2026-12-18",
   "resultado": "descartado",
   "motivo": "periodo de participación terminado el 30-09-2026"
+ },
+ "https://www.oppo.com/es/store/events/launch/find-x10-subcribe-to-win-tc": {
+  "fecha": "2026-12-19",
+  "resultado": "descartado",
+  "motivo": "promoción OPPO de septiembre-octubre 2026 ya terminada, cupón y no sorteo"
+ },
+ "https://www.oppo.com/es/store/events/launch/find-x10-launch-event-early-bird-tc": {
+  "fecha": "2026-12-19",
+  "resultado": "descartado",
+  "motivo": "reserva con depósito de 49 € y compra, terminada en octubre"
+ },
+ "https://www.oppo.com/es/articles/find-x10-series/best-christmas-find-x10-series-deals/": {
+  "fecha": "2026-12-19",
+  "resultado": "descartado",
+  "motivo": "no hay oferta navideña verificada en España"
+ },
+ "https://www.coca-cola.com/es/es/legal/burger-king-ticketmaster": {
+  "fecha": "2026-12-19",
+  "resultado": "descartado",
+  "motivo": "terminada el 20 de abril de 2026 y requiere compra"
+ },
+ "https://www.coca-cola.com/es/es/legal/bases-sorteo-encuesta": {
+  "fecha": "2026-12-19",
+  "resultado": "descartado",
+  "motivo": "terminada el 20 de marzo de 2026"
+ },
+ "https://elpozoconlaroja.elpozo.com/assets/pdf/bbll_elpozo.pdf": {
+  "fecha": "2026-12-19",
+  "resultado": "descartado",
+  "motivo": "PDF ilegible, sin datos ni fecha de fin verificables"
+ },
+ "https://disfruta.thegoodburger.com/wp-content/uploads/2025/11/BASES-LEGALES-NAVIDAD-2025.pdf": {
+  "fecha": "2026-12-19",
+  "resultado": "descartado",
+  "motivo": "promoción de 2025, PDF ilegible"
+ },
+ "https://www.riu.com/blog/calendario-adviento-12-dias-magia-riu-2026/": {
+  "fecha": "2026-12-19",
+  "resultado": "descartado",
+  "motivo": "blog sin bases legibles ni fecha de inicio; las bases no se abren (JavaScript)"
+ },
+ "https://www.consumer.es/bases-legales-sorteo-instagram-enero27": {
+  "fecha": "2026-12-19",
+  "resultado": "descartado",
+  "motivo": "sorteo de Instagram que empieza el 4 de enero de 2027, aún no abierto"
+ },
+ "https://www.holidayguru.es/revista-de-viajes/faq-calendario-adviento": {
+  "fecha": "2026-12-19",
+  "resultado": "descartado",
+  "motivo": "concurso cerrado"
  }
 }
