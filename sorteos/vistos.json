@@ -718,5 +718,35 @@
   "fecha": "2026-12-19",
   "resultado": "descartado",
   "motivo": "concurso cerrado"
+ },
+ "https://leitelarsa.es/unanoioguresgratis": {
+  "fecha": "2026-12-20",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.viaserviajes.com/viaja_gratis": {
+  "fecha": "2026-12-20",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.ociokart.com/el-olentzero-y-los-reyes-magos-llegan-a-ociokart-con-un-regalo-muy-especial/": {
+  "fecha": "2026-12-20",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.zurich.es/documents/d/new-zurich-seguros/baseslegales_sorteohipoteca_2026": {
+  "fecha": "2026-12-20",
+  "resultado": "descartado",
+  "motivo": "solo clientes de Zurich; inscripción cerrada el 13-12-2026"
+ },
+ "https://www.torredelmar.org/bases-legales-sorteo/": {
+  "fecha": "2026-12-20",
+  "resultado": "descartado",
+  "motivo": "sorteo local con compra mínima, comercio de una localidad"
+ },
+ "https://www.milka.com/es/": {
+  "fecha": "2026-12-20",
+  "resultado": "descartado",
+  "motivo": "promoción Milka Monopoly con compra; sin fechas ni bases visibles y no coincide con la pista"
  }
 }
