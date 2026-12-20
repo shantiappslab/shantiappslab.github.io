@@ -47,7 +47,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "dudoso",
     "detalle": "HTTP 403",
     "fallos": 0
@@ -206,7 +206,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -251,7 +251,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -304,7 +304,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -353,7 +353,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -451,7 +451,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -504,7 +504,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -716,7 +716,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -769,7 +769,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -822,7 +822,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1034,7 +1034,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1136,7 +1136,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1230,7 +1230,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1336,7 +1336,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1385,7 +1385,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1434,7 +1434,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1483,7 +1483,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1585,7 +1585,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1785,7 +1785,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1830,7 +1830,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1953,7 +1953,7 @@
    "organizador": "El León de El Español Publicaciones, S.A.",
    "premio": "5 entradas dobles para la proyección del 23 de enero de 2027 a las 19:00 en salas de Cine Yelmo",
    "fecha_fin": "2026-12-19",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -2046,7 +2046,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2091,7 +2091,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2140,7 +2140,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2189,7 +2189,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-19",
+    "comprobado": "2026-12-20",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2236,7 +2236,13 @@
     "senales_estafa": [],
     "confianza": "alta"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-20",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "5ee6a9773670dd56",
@@ -2279,7 +2285,13 @@
     "senales_estafa": [],
     "confianza": "alta"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-20",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "7990e2178296fdbf",
@@ -2322,8 +2334,14 @@
     "senales_estafa": [],
     "confianza": "alta"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-20",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   }
  ],
- "actualizado": "2026-12-20T07:11:47Z"
+ "actualizado": "2026-12-20T10:26:59Z"
 }
