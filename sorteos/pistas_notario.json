@@ -295,7 +295,7 @@
   "fecha_protocolo": "2026-11-25",
   "colegio": "Colegio Notarial de Galicia",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04768.pdf/e8b38bb5-a89b-9f85-fa48-7553589135b5?version=1.0&t=1796035882701&download=true",
-  "estado": "sin_web",
+  "estado": "caducada",
   "url_oficial": null,
   "detectada": "2026-12-02"
  },
@@ -415,7 +415,7 @@
   "fecha_protocolo": "2026-12-02",
   "colegio": "Colegio Notarial de Cataluña",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04803.pdf/31aa78bb-ccff-e623-b0e5-9b149b18eae5?version=1.0&t=1796385687328&download=true",
-  "estado": "sin_web",
+  "estado": "caducada",
   "url_oficial": null,
   "detectada": "2026-12-05"
  },
@@ -1255,7 +1255,7 @@
   "fecha_protocolo": "2026-12-17",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04863.pdf/0a855876-e904-c64a-8764-8b9b40177f32?version=1.0&t=1797515462330&download=true",
-  "estado": "sin_web",
+  "estado": "caducada",
   "url_oficial": null,
   "detectada": "2026-12-18"
  },
@@ -1378,5 +1378,65 @@
   "estado": "sin_web",
   "url_oficial": null,
   "detectada": "2026-12-19"
+ },
+ {
+  "id": "75275",
+  "promocion": "MAHOU PROMO MÚSICA - Movistar Arena enero 2027",
+  "empresa": "MAHOU, S.A.",
+  "inicio": "2026-12-23",
+  "fin": "2027-01-18",
+  "notario": "Ignacio García-Noblejas Santa-Olalla",
+  "protocolo": "4387",
+  "fecha_protocolo": "2026-12-21",
+  "colegio": "Colegio Notarial de Madrid",
+  "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04878.pdf/b0c5706e-9050-328e-9884-a585c410d3ca?version=1.0&t=1797851069243&download=true",
+  "estado": "nueva",
+  "url_oficial": null,
+  "detectada": "2026-12-21"
+ },
+ {
+  "id": "75274",
+  "promocion": "PHYSIORELAX SESIÓN FISIOTERAPIA",
+  "empresa": "ALMIRALL, S.A.",
+  "inicio": "2027-01-04",
+  "fin": "2027-12-31",
+  "notario": "Manuel González-Meneses García-Valdecasas",
+  "protocolo": "2523",
+  "fecha_protocolo": "2026-12-17",
+  "colegio": "Colegio Notarial de Madrid",
+  "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04877.pdf/231ba781-09a6-3891-1221-f4a9931fa183?version=1.0&t=1797848497080&download=true",
+  "estado": "nueva",
+  "url_oficial": null,
+  "detectada": "2026-12-21"
+ },
+ {
+  "id": "75273",
+  "promocion": "JUNTOS DISFRUTAMOS DEL CARNAVAL DE CANARIAS – WINSTON 2027",
+  "empresa": "JT INTERNATIONAL IBERIA, S.L.U.",
+  "inicio": "2027-01-07",
+  "fin": "2027-03-15",
+  "notario": "Manuel González-Meneses García-Valdecasas",
+  "protocolo": "2516",
+  "fecha_protocolo": "2026-12-17",
+  "colegio": "Colegio Notarial de Madrid",
+  "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04876.pdf/f8658ffc-0d87-a289-5ea2-74734f9e2091?version=1.0&t=1797848383429&download=true",
+  "estado": "nueva",
+  "url_oficial": null,
+  "detectada": "2026-12-21"
+ },
+ {
+  "id": "75272",
+  "promocion": "CAMPAÑA ESPECIAL DE 100 PREMIOS DE 200 EUROS POR CONSEGUIR 5 RECOMENDACIONES EN EL PROGRAMA “MGM” 2027",
+  "empresa": "REPSOL COMERCIALIZADORA DE ELECTRICIDAD Y GAS, S.L.U.",
+  "inicio": "2027-01-01",
+  "fin": "2027-06-30",
+  "notario": "Juan Kutz Azqueta",
+  "protocolo": "2563",
+  "fecha_protocolo": "2026-12-18",
+  "colegio": "Colegio Notarial de Madrid",
+  "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04875.pdf/5a40f0be-34b1-42fb-f877-29a21fdbe37a?version=1.0&t=1797848245595&download=true",
+  "estado": "nueva",
+  "url_oficial": null,
+  "detectada": "2026-12-21"
  }
 ]
