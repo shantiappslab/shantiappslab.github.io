@@ -2341,7 +2341,46 @@
     "detalle": "200",
     "fallos": 0
    }
+  },
+  {
+   "id": "368ec29099ddf08d",
+   "url": "https://www.sportlife.es/ciclismoafondo/noticias/sorteo-estrena-conjunto-este-invierno-con-ale_338104_102.html",
+   "titulo": "Sortean dos equipaciones de invierno de ciclismo Alé entre quienes rellenen un cuestionario",
+   "organizador": "Sport Life Ibérica (Ciclismo a Fondo) con Alé",
+   "premio": "Dos conjuntos Alé: maillot Fondo 3.0 con culotte largo Winter 2.0 (hombre) y maillot Flowery con culotte largo Winter 2.0 (mujer)",
+   "fecha_fin": "2027-01-13",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-21",
+   "ficha": {
+    "url": "https://www.sportlife.es/ciclismoafondo/noticias/sorteo-estrena-conjunto-este-invierno-con-ale_338104_102.html",
+    "titulo": "Sortean dos equipaciones de invierno de ciclismo Alé entre quienes rellenen un cuestionario",
+    "organizador": "Sport Life Ibérica (Ciclismo a Fondo) con Alé",
+    "premio": "Dos conjuntos Alé: maillot Fondo 3.0 con culotte largo Winter 2.0 (hombre) y maillot Flowery con culotte largo Winter 2.0 (mujer)",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 2,
+    "fecha_inicio": null,
+    "fecha_fin": "2027-01-13",
+    "ambito": "España (residentes legales, incluidas islas, Ceuta y Melilla)",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Rellenar el cuestionario online con tus datos personales antes del 13 de enero de 2027 a las 23:45"
+     }
+    ],
+    "url_participacion": "https://es.surveymonkey.com/r/sorteo-CAF-ALE2026",
+    "url_bases_legales": null,
+    "categoria": "deporte",
+    "esfuerzo": "muy_bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-20T10:26:59Z"
+ "actualizado": "2026-12-21T07:11:57Z"
 }
