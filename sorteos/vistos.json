@@ -788,5 +788,25 @@
   "fecha": "2026-12-21",
   "resultado": "descartado",
   "motivo": "promoción de 2025 terminada"
+ },
+ "https://blog.supermercadosmas.com/un-ano-con-mucho-mas/": {
+  "fecha": "2026-12-22",
+  "resultado": "descartado",
+  "motivo": "la web no se pudo abrir (403); sin datos oficiales no se hace ficha"
+ },
+ "https://www.elcorteingles.es/sorteos-y-concursos/": {
+  "fecha": "2026-12-22",
+  "resultado": "descartado",
+  "motivo": "la web no se pudo abrir (403)"
+ },
+ "https://www.promo-highco.com/mydatastats/2026_Bases_Legales_Cestas_Navidad.pdf": {
+  "fecha": "2026-12-22",
+  "resultado": "descartado",
+  "motivo": "sorteo de Froiz ya terminado (17-12-2026)"
+ },
+ "https://corsevilla.es/bases-legales-sorteo-instagram-lote-de-productos-diciembre-2026/": {
+  "fecha": "2026-12-22",
+  "resultado": "descartado",
+  "motivo": "sorteo en Instagram ya terminado (16-12-2026)"
  }
 }
