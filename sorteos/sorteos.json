@@ -47,7 +47,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "dudoso",
     "detalle": "HTTP 403",
     "fallos": 0
@@ -206,7 +206,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -219,7 +219,7 @@
    "organizador": "Mercavila",
    "premio": "Cesta de Navidad gourmet en baúl (vinos, paleta, ibéricos, quesos, turrones…)",
    "fecha_fin": "2026-12-21",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "creado": "2026-12-02",
@@ -304,7 +304,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -353,7 +353,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -451,7 +451,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -464,7 +464,7 @@
    "organizador": "Fundación EROSKI (Eroski Consumer)",
    "premio": "Lote de productos navideños: piquillos, espárragos, alcachofas, bonito, aceite, queso Idiazabal, foie y tejas de chocolate",
    "fecha_fin": "2026-12-21",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -716,7 +716,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -769,7 +769,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -822,7 +822,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1034,7 +1034,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1136,7 +1136,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1230,7 +1230,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1336,7 +1336,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1385,7 +1385,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1434,7 +1434,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1483,7 +1483,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1585,7 +1585,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1785,7 +1785,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1830,7 +1830,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2046,7 +2046,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2091,9 +2091,9 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
-    "estado": "ok",
-    "detalle": "200",
+    "comprobado": "2026-12-22",
+    "estado": "dudoso",
+    "detalle": "HTTP 406",
     "fallos": 0
    }
   },
@@ -2104,7 +2104,7 @@
    "organizador": "Vodafone España, S.L.U. (Lowi)",
    "premio": "Un mes gratis de la tarifa móvil y/o fibra de la línea con la que se participa",
    "fecha_fin": "2026-12-21",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -2189,7 +2189,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2238,7 +2238,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2287,7 +2287,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2336,7 +2336,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2381,12 +2381,12 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-21",
+    "comprobado": "2026-12-22",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
    }
   }
  ],
- "actualizado": "2026-12-22T07:10:50Z"
+ "actualizado": "2026-12-22T12:09:36Z"
 }
