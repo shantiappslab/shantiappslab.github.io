@@ -435,9 +435,9 @@
   "motivo": ""
  },
  "https://www.lowi.es/bases-de-la-promocion-lowi-sorteos-pack-navideno-dic26/": {
-  "fecha": "2026-12-12",
+  "fecha": "2026-12-23",
   "resultado": "descartado",
-  "motivo": "participación terminada el 11-12-2026 y solo para clientes"
+  "motivo": "terminó el 11-12-2026 y solo para clientes de Lowi"
  },
  "https://www.civitatis.com/blog/?p=170252": {
   "fecha": "2026-12-12",
@@ -665,9 +665,9 @@
   "motivo": "404, y solo para miembros con compras"
  },
  "https://www.financieraelcorteingles.es/ns/documents/01_bbll_sorteoviajes_a4_cast": {
-  "fecha": "2026-12-18",
+  "fecha": "2026-12-23",
   "resultado": "descartado",
-  "motivo": "periodo de participación terminado el 30-09-2026"
+  "motivo": "terminó el 30-09-2026 y exige tarjeta y compra"
  },
  "https://www.oppo.com/es/store/events/launch/find-x10-subcribe-to-win-tc": {
   "fecha": "2026-12-19",
@@ -808,5 +808,30 @@
   "fecha": "2026-12-22",
   "resultado": "descartado",
   "motivo": "sorteo en Instagram ya terminado (16-12-2026)"
+ },
+ "https://ulloaoptico.com/sorteo-navidad-modo-activo": {
+  "fecha": "2026-12-23",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://app-sorteos.com/t/H6kQnoOIfUIi": {
+  "fecha": "2026-12-23",
+  "resultado": "descartado",
+  "motivo": "sorteo de Vitis de 2025, ya terminado; agregador"
+ },
+ "https://www.consumer.es/bases-legales-sorteo-lote-productos-navidenos": {
+  "fecha": "2026-12-23",
+  "resultado": "descartado",
+  "motivo": "sorteo de Eroski Consumer de 2025, terminado"
+ },
+ "https://infinitaviajes.com/sorteos": {
+  "fecha": "2026-12-23",
+  "resultado": "descartado",
+  "motivo": "sorteo de marzo-abril 2026, terminado"
+ },
+ "https://www.coca-cola.com/es/es/legal/bases-promocionales-magicas-navidades-coca-cola": {
+  "fecha": "2026-12-23",
+  "resultado": "descartado",
+  "motivo": "PDF solo con acta notarial, sin datos de la promoción"
  }
 }

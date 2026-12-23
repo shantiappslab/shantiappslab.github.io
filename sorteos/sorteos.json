@@ -2386,7 +2386,50 @@
     "detalle": "200",
     "fallos": 0
    }
+  },
+  {
+   "id": "8944821315cea452",
+   "url": "https://ulloaoptico.com/sorteo-navidad-modo-activo",
+   "titulo": "Sortean una cesta deportiva en cada tienda Ulloa Óptico entre quienes encarguen lentes Rodenstock",
+   "organizador": "Representaciones de Óptica, S.A. (Ulloa Óptico)",
+   "premio": "Una cesta por tienda: bolsa de deporte, funda guardatodo, mancuernas de 1 kg, bandas elásticas, comba y botella deportiva",
+   "fecha_fin": "2027-01-03",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-23",
+   "ficha": {
+    "url": "https://ulloaoptico.com/sorteo-navidad-modo-activo",
+    "titulo": "Sortean una cesta deportiva en cada tienda Ulloa Óptico entre quienes encarguen lentes Rodenstock",
+    "organizador": "Representaciones de Óptica, S.A. (Ulloa Óptico)",
+    "premio": "Una cesta por tienda: bolsa de deporte, funda guardatodo, mancuernas de 1 kg, bandas elásticas, comba y botella deportiva",
+    "valor_estimado_eur": 54.0,
+    "numero_ganadores": null,
+    "fecha_inicio": "2026-12-01",
+    "fecha_fin": "2027-01-03",
+    "ambito": "España (tiendas Ulloa Óptico)",
+    "edad_minima": 18,
+    "requiere_compra": true,
+    "requisitos": [
+     {
+      "tipo": "codigo_o_ticket_compra",
+      "descripcion": "Hacer en una tienda Ulloa Óptico un encargo con lentes oftálmicas Rodenstock o de otra marca de Indo"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Rellenar el tarjetón con nombre, DNI/NIE y teléfono y dejarlo en la urna de esa tienda"
+     }
+    ],
+    "url_participacion": null,
+    "url_bases_legales": "https://ulloaoptico.com/sorteo-navidad-modo-activo",
+    "categoria": "deporte",
+    "esfuerzo": "alto",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-22T12:09:36Z"
+ "actualizado": "2026-12-23T07:11:52Z"
 }
