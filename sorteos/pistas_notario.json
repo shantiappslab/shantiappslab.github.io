@@ -565,7 +565,7 @@
   "fecha_protocolo": "2026-12-04",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04813.pdf/36267822-676a-8fa1-1ac6-e73b409f78a0?version=1.0&t=1796807408865&download=true",
-  "estado": "sin_web",
+  "estado": "caducada",
   "url_oficial": null,
   "detectada": "2026-12-09"
  },
@@ -670,7 +670,7 @@
   "fecha_protocolo": "2026-12-03",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04805.pdf/e778dc00-1c57-90a8-9d92-4a3abce18d22?version=1.0&t=1796805762463&download=true",
-  "estado": "sin_web",
+  "estado": "caducada",
   "url_oficial": null,
   "detectada": "2026-12-09"
  },
@@ -790,7 +790,7 @@
   "fecha_protocolo": "2026-12-11",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04848.pdf/cf6cad56-7d23-ccdd-20a5-989d949a083c?version=1.0&t=1797355234669&download=true",
-  "estado": "sin_web",
+  "estado": "caducada",
   "url_oficial": null,
   "detectada": "2026-12-16"
  },
@@ -1270,7 +1270,7 @@
   "fecha_protocolo": "2026-12-17",
   "colegio": "Colegio Notarial de Cataluña",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04862.pdf/f90d053b-9d2e-37a8-9f84-32fec8fa6376?version=1.0&t=1797515336797&download=true",
-  "estado": "sin_web",
+  "estado": "caducada",
   "url_oficial": null,
   "detectada": "2026-12-18"
  },
@@ -1285,7 +1285,7 @@
   "fecha_protocolo": "2026-12-17",
   "colegio": "Colegio Notarial de Cataluña",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04861.pdf/a9b7d406-e28a-6892-3d0a-3b3360b370f5?version=1.0&t=1797515236202&download=true",
-  "estado": "sin_web",
+  "estado": "caducada",
   "url_oficial": null,
   "detectada": "2026-12-18"
  },
@@ -1300,7 +1300,7 @@
   "fecha_protocolo": "2026-12-17",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04860.pdf/f39ad352-a1a0-e8af-164b-e94358e85fc7?version=1.0&t=1797514410347&download=true",
-  "estado": "sin_web",
+  "estado": "caducada",
   "url_oficial": null,
   "detectada": "2026-12-18"
  },
