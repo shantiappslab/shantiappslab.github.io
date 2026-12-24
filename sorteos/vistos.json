@@ -815,9 +815,9 @@
   "motivo": ""
  },
  "https://app-sorteos.com/t/H6kQnoOIfUIi": {
-  "fecha": "2026-12-23",
+  "fecha": "2026-12-24",
   "resultado": "descartado",
-  "motivo": "sorteo de Vitis de 2025, ya terminado; agregador"
+  "motivo": "sorteo de Vitis en Instagram ya terminado (dic 2025) y en agregador"
  },
  "https://www.consumer.es/bases-legales-sorteo-lote-productos-navidenos": {
   "fecha": "2026-12-23",
@@ -833,5 +833,45 @@
   "fecha": "2026-12-23",
   "resultado": "descartado",
   "motivo": "PDF solo con acta notarial, sin datos de la promoción"
+ },
+ "https://www.babyauto.com/sorteo-navidad/": {
+  "fecha": "2026-12-24",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.telefonica.com/es/sorteos/sorteo-gafas-meta-quest/": {
+  "fecha": "2026-12-24",
+  "resultado": "descartado",
+  "motivo": "sorteo cerrado"
+ },
+ "https://www.aena.es/es/landing/surfingairport": {
+  "fecha": "2026-12-24",
+  "resultado": "descartado",
+  "motivo": "sin fecha de fin y requiere compra"
+ },
+ "https://www.coca-cola.com/es/es/legal/bases-promocionales-silla-plex-ccme": {
+  "fecha": "2026-12-24",
+  "resultado": "descartado",
+  "motivo": "terminado en nov 2025"
+ },
+ "https://iqq.es/bases-sorteo-bodas-2027/": {
+  "fecha": "2026-12-24",
+  "resultado": "descartado",
+  "motivo": "solo parejas con boda en Cataluña, mecánica de participación no especificada"
+ },
+ "https://voedia.es/": {
+  "fecha": "2026-12-24",
+  "resultado": "descartado",
+  "motivo": "regalo con compra, no sorteo"
+ },
+ "https://www.elcorteingles.es/sorteos-y-concursos/share-a-coke/": {
+  "fecha": "2026-12-24",
+  "resultado": "descartado",
+  "motivo": "no se pudo abrir (403)"
+ },
+ "https://www.sevillafactory.com/bases-legales-%C2%B7-sorteo-instagram-kit-sevillafactory/": {
+  "fecha": "2026-12-24",
+  "resultado": "descartado",
+  "motivo": "no se pudo abrir (verificación anti-bot)"
  }
 }

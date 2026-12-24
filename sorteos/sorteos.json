@@ -2435,7 +2435,50 @@
     "detalle": "200",
     "fallos": 0
    }
+  },
+  {
+   "id": "2a2314271de5339a",
+   "url": "https://www.babyauto.com/sorteo-navidad/",
+   "titulo": "Sortean tres sillas de coche Babyauto Batela por Navidad",
+   "organizador": "Safety Babyauto, S.L.",
+   "premio": "3 sillas de coche Babyauto Batela (una por ganador), envío gratuito",
+   "fecha_fin": "2027-01-05",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-24",
+   "ficha": {
+    "url": "https://www.babyauto.com/sorteo-navidad/",
+    "titulo": "Sortean tres sillas de coche Babyauto Batela por Navidad",
+    "organizador": "Safety Babyauto, S.L.",
+    "premio": "3 sillas de coche Babyauto Batela (una por ganador), envío gratuito",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 3,
+    "fecha_inicio": "2026-12-18",
+    "fecha_fin": "2027-01-05",
+    "ambito": "España peninsular (excluye Baleares, Canarias, Ceuta y Melilla)",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "seguir_cuenta",
+      "descripcion": "Seguir las tres cuentas de Instagram indicadas en la página del sorteo"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Dejar tu email en el formulario y aceptar las bases (una participación por email)"
+     }
+    ],
+    "url_participacion": "https://www.babyauto.com/sorteo-navidad/",
+    "url_bases_legales": "https://www.babyauto.com/bases-sorteo-navidad/",
+    "categoria": "infantil",
+    "esfuerzo": "muy_bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-23T11:52:17Z"
+ "actualizado": "2026-12-24T07:11:40Z"
 }
