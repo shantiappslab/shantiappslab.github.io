@@ -2478,7 +2478,93 @@
     "confianza": "alta"
    },
    "notario": null
+  },
+  {
+   "id": "94e42a02cd0997b5",
+   "url": "https://www.arenal.com/blog/bases-del-sorteo-a-paris-para-2-personas",
+   "titulo": "Sortean un viaje a París para dos personas entre seguidores de Arenal",
+   "organizador": "Arenal Perfumerías, S.L.U.",
+   "premio": "Un viaje a París para dos personas (no canjeable por dinero)",
+   "fecha_fin": "2027-01-11",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-25",
+   "ficha": {
+    "url": "https://www.arenal.com/blog/bases-del-sorteo-a-paris-para-2-personas",
+    "titulo": "Sortean un viaje a París para dos personas entre seguidores de Arenal",
+    "organizador": "Arenal Perfumerías, S.L.U.",
+    "premio": "Un viaje a París para dos personas (no canjeable por dinero)",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-09-22",
+    "fecha_fin": "2027-01-11",
+    "ambito": "España, salvo Ceuta y Melilla",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "seguir_cuenta",
+      "descripcion": "Seguir a @arenalperfumerias en Instagram con una cuenta personal activa"
+     },
+     {
+      "tipo": "otro",
+      "descripcion": "Si resultas ganador, confirmar el premio por mensaje privado antes del 15 de enero de 2027"
+     }
+    ],
+    "url_participacion": null,
+    "url_bases_legales": "https://www.arenal.com/blog/bases-del-sorteo-a-paris-para-2-personas",
+    "categoria": "viajes",
+    "esfuerzo": "muy_bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "82a206305caec56b",
+   "url": "https://eder.gal/gana-viaje-gratis-eder/",
+   "titulo": "Sortean un viaje para dos a Marrakech, París, Roma o Londres entre clientes de Burger Eder",
+   "organizador": "Ederlaupe, S.L.",
+   "premio": "Viaje para dos con vuelos y hotel de 4 estrellas a elegir entre Marrakech, París, Roma o Londres",
+   "fecha_fin": "2027-01-05",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-25",
+   "ficha": {
+    "url": "https://eder.gal/gana-viaje-gratis-eder/",
+    "titulo": "Sortean un viaje para dos a Marrakech, París, Roma o Londres entre clientes de Burger Eder",
+    "organizador": "Ederlaupe, S.L.",
+    "premio": "Viaje para dos con vuelos y hotel de 4 estrellas a elegir entre Marrakech, París, Roma o Londres",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-07-01",
+    "fecha_fin": "2027-01-05",
+    "ambito": "Locales Burger Eder de Ferrol y Narón",
+    "edad_minima": null,
+    "requiere_compra": true,
+    "requisitos": [
+     {
+      "tipo": "codigo_o_ticket_compra",
+      "descripcion": "Consumir 30 € o más en un mismo ticket en Burger Eder (Ferrol o Narón)"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Rellenar el formulario con tus datos y el número de ticket antes del 5 de enero de 2027"
+     }
+    ],
+    "url_participacion": "https://eder.gal/gana-viaje-gratis-eder/",
+    "url_bases_legales": "https://eder.gal/wp-content/uploads/2026/06/Bases_Legales_Burger_Eder_Airhopping_ACTUALIZADAS.pdf",
+    "categoria": "viajes",
+    "esfuerzo": "alto",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-24T07:11:40Z"
+ "actualizado": "2026-12-25T07:12:10Z"
 }

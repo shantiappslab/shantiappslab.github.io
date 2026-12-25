@@ -525,9 +525,9 @@
   "motivo": "terminó en marzo de 2026 y solo para socios"
  },
  "https://viceroy.es/pages/bases-legales-sorteo-navidad": {
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-25",
   "resultado": "descartado",
-  "motivo": "terminó en diciembre de 2025"
+  "motivo": "terminó el 29 de diciembre de 2025"
  },
  "https://media-pro.chcenergia.es/chc-app/public/2026-09/030926_bases-legales-sorteo-navidad-chc-energia-2026revaj3final_aecrevaj.pdf": {
   "fecha": "2026-12-14",
@@ -540,9 +540,9 @@
   "motivo": "fecha del sorteo ambigua y solo para quienes han hecho viajes"
  },
  "https://www.mixa.com.es/legales-sorteo-cuidado-corporal-gratis": {
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-25",
   "resultado": "descartado",
-  "motivo": "no se pudo abrir (HTTP 500)"
+  "motivo": "terminó el 4 de diciembre de 2025"
  },
  "https://www.dia.es/tiendas/bases-legales-sorteo-seleccion": {
   "fecha": "2026-12-14",
@@ -873,5 +873,35 @@
   "fecha": "2026-12-24",
   "resultado": "descartado",
   "motivo": "no se pudo abrir (verificación anti-bot)"
+ },
+ "https://www.arenal.com/blog/bases-del-sorteo-a-paris-para-2-personas": {
+  "fecha": "2026-12-25",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://eder.gal/gana-viaje-gratis-eder/": {
+  "fecha": "2026-12-25",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://motionbyzurita.com/bases-legales-del-sorteo-navidad-2026": {
+  "fecha": "2026-12-25",
+  "resultado": "descartado",
+  "motivo": "terminó el 6 de enero de 2026"
+ },
+ "https://mcd-es.s3.eu-west-1.amazonaws.com/bl0.mcdonalds.es/b-b-l-l_-sorteo_-a-p-p_-viaje_-transilvania_2026-pdf-e0f787bf.pdf": {
+  "fecha": "2026-12-25",
+  "resultado": "descartado",
+  "motivo": "PDF ilegible, no se pudo leer ni fechas ni requisitos"
+ },
+ "https://www.quironsalud.com/es/bases-legales-concurso-navideno-2026": {
+  "fecha": "2026-12-25",
+  "resultado": "descartado",
+  "motivo": "la web no se abre (403), no se pueden leer los datos"
+ },
+ "https://blog.supermercadosmas.com/12-uvas-12-ganadores/": {
+  "fecha": "2026-12-25",
+  "resultado": "descartado",
+  "motivo": "la web no se abre (403), no se pueden leer los datos"
  }
 }
