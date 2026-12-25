@@ -7,7 +7,7 @@
    "organizador": "Salad Brands (Big Ibai)",
    "premio": "24 premios, uno por cada casilla del calendario (equipamiento, drops, planes y experiencias)",
    "fecha_fin": "2026-12-23",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "creado": "2026-12-02",
@@ -206,7 +206,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -304,7 +304,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -353,7 +353,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -451,7 +451,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -716,7 +716,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -769,7 +769,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -782,7 +782,7 @@
    "organizador": "El León de El Español Publicaciones, S.A.",
    "premio": "6 entradas dobles para «Tantra en Carabanchel», el 28/12 a las 18:00 en el Teatro Arlequín Gran Vía",
    "fecha_fin": "2026-12-24",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -1034,7 +1034,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1136,7 +1136,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1230,7 +1230,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1336,7 +1336,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1349,7 +1349,7 @@
    "organizador": "Viajes Para Ti, S.L.U. (Buscounchollo.com)",
    "premio": "24 viajes para dos personas, uno por cada sorteo diario del 1 al 24 de diciembre",
    "fecha_fin": "2026-12-24",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -1398,7 +1398,7 @@
    "organizador": "ACB (acb.com)",
    "premio": "Más de 30 regalos tras 24 puertas: experiencias VIP, tecnología, material deportivo, escapadas, entradas y suscripciones",
    "fecha_fin": "2026-12-24",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -1585,7 +1585,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1785,7 +1785,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1830,7 +1830,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2046,7 +2046,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2091,7 +2091,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "dudoso",
     "detalle": "HTTP 406",
     "fallos": 0
@@ -2189,7 +2189,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2238,7 +2238,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2287,7 +2287,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2336,7 +2336,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2381,7 +2381,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2430,7 +2430,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-23",
+    "comprobado": "2026-12-25",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2477,7 +2477,13 @@
     "senales_estafa": [],
     "confianza": "alta"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-25",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "94e42a02cd0997b5",
@@ -2520,7 +2526,13 @@
     "senales_estafa": [],
     "confianza": "alta"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-25",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   },
   {
    "id": "82a206305caec56b",
@@ -2563,8 +2575,14 @@
     "senales_estafa": [],
     "confianza": "media"
    },
-   "notario": null
+   "notario": null,
+   "enlace": {
+    "comprobado": "2026-12-25",
+    "estado": "ok",
+    "detalle": "200",
+    "fallos": 0
+   }
   }
  ],
- "actualizado": "2026-12-25T07:12:10Z"
+ "actualizado": "2026-12-25T11:50:14Z"
 }
