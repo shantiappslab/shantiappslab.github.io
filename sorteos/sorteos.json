@@ -206,7 +206,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -304,7 +304,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -353,7 +353,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -451,7 +451,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -716,7 +716,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -769,7 +769,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1034,7 +1034,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1136,7 +1136,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1230,7 +1230,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1296,7 +1296,7 @@
    "organizador": "DOC MALAGA SITECO SLU (McArthurGlen Designer Outlet Málaga)",
    "premio": "24 premios, uno por sorteo diario (por ejemplo, un bolso de Maje el 2 de diciembre), a recoger en el outlet",
    "fecha_fin": "2026-12-25",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -1585,7 +1585,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1785,7 +1785,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1830,7 +1830,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2046,7 +2046,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2091,9 +2091,9 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
-    "estado": "dudoso",
-    "detalle": "HTTP 406",
+    "comprobado": "2026-12-26",
+    "estado": "ok",
+    "detalle": "200",
     "fallos": 0
    }
   },
@@ -2189,7 +2189,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2238,7 +2238,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2287,7 +2287,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2336,7 +2336,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2381,7 +2381,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2430,7 +2430,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2479,7 +2479,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2528,7 +2528,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2577,12 +2577,12 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-25",
+    "comprobado": "2026-12-26",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
    }
   }
  ],
- "actualizado": "2026-12-26T07:11:19Z"
+ "actualizado": "2026-12-26T11:18:43Z"
 }
