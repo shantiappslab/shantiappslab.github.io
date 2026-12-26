@@ -903,5 +903,30 @@
   "fecha": "2026-12-25",
   "resultado": "descartado",
   "motivo": "la web no se abre (403), no se pueden leer los datos"
+ },
+ "https://www.panini.es/concursos": {
+  "fecha": "2026-12-26",
+  "resultado": "descartado",
+  "motivo": "listado de concursos sin fechas ni premios; los sorteos de la temporada ya tienen ganadores"
+ },
+ "https://www.coca-cola.com/es/es/legal/momentos-en-tu-bar": {
+  "fecha": "2026-12-26",
+  "resultado": "descartado",
+  "motivo": "terminó el 31/05/2026 y requería compra"
+ },
+ "https://www.coca-cola.com/es/es/offerings/proximamente-christmas": {
+  "fecha": "2026-12-26",
+  "resultado": "descartado",
+  "motivo": "página sin datos de promoción (sin fechas ni premios)"
+ },
+ "https://www.ouigo.com/es/bbll-sorteo-preestreno-las-3000-maravillas": {
+  "fecha": "2026-12-26",
+  "resultado": "descartado",
+  "motivo": "terminó el 30/08/2026"
+ },
+ "https://www.redbull.com/es-es/events/red-bull-padel-cross": {
+  "fecha": "2026-12-26",
+  "resultado": "descartado",
+  "motivo": "página de evento sin sorteo identificable ni bases; no se pudo leer"
  }
 }
