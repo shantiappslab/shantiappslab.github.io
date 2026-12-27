@@ -2582,7 +2582,97 @@
     "detalle": "200",
     "fallos": 0
    }
+  },
+  {
+   "id": "98f59e107d14b83b",
+   "url": "https://orujodegalicia.org/sorteo-de-navidad-2026/",
+   "titulo": "Sortean dos lotes de aguardiente gallego con polo del Consello Regulador",
+   "organizador": "Consello Regulador de Augardentes e Licores Tradicionais de Galicia",
+   "premio": "Un polo azul marino y una botella a elegir (aguardiente o licor) para cada uno de los 2 ganadores",
+   "fecha_fin": "2027-01-05",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-27",
+   "ficha": {
+    "url": "https://orujodegalicia.org/sorteo-de-navidad-2026/",
+    "titulo": "Sortean dos lotes de aguardiente gallego con polo del Consello Regulador",
+    "organizador": "Consello Regulador de Augardentes e Licores Tradicionais de Galicia",
+    "premio": "Un polo azul marino y una botella a elegir (aguardiente o licor) para cada uno de los 2 ganadores",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 2,
+    "fecha_inicio": "2026-12-19",
+    "fecha_fin": "2027-01-05",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "seguir_cuenta",
+      "descripcion": "Seguir la cuenta del Consello Regulador en la red social del sorteo"
+     },
+     {
+      "tipo": "dar_like",
+      "descripcion": "Dar me gusta a la publicación del sorteo"
+     },
+     {
+      "tipo": "compartir",
+      "descripcion": "Compartir la publicación en stories"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Comentar en cada foto la ciudad donde se tomó"
+     }
+    ],
+    "url_participacion": "https://orujodegalicia.org/sorteo-de-navidad-2026/",
+    "url_bases_legales": "https://orujodegalicia.org/sorteo-de-navidad-2026/",
+    "categoria": "alimentacion",
+    "esfuerzo": "medio",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "5cbe3d251f1972f5",
+   "url": "https://proconsi.com/sorteo-navidad-proconsi/",
+   "titulo": "Sortean unos auriculares inalámbricos Nothing Headphone por Navidad",
+   "organizador": "PROCONSI, S.L.",
+   "premio": "Auriculares inalámbricos Nothing Headphone",
+   "fecha_fin": "2027-01-07",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-27",
+   "ficha": {
+    "url": "https://proconsi.com/sorteo-navidad-proconsi/",
+    "titulo": "Sortean unos auriculares inalámbricos Nothing Headphone por Navidad",
+    "organizador": "PROCONSI, S.L.",
+    "premio": "Auriculares inalámbricos Nothing Headphone",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-12-11",
+    "fecha_fin": "2027-01-07",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "otro",
+      "descripcion": "Seguir las instrucciones de la publicación del sorteo en Instagram, Facebook, LinkedIn o X"
+     }
+    ],
+    "url_participacion": "https://proconsi.com/sorteo-navidad-proconsi/",
+    "url_bases_legales": "https://proconsi.com/sorteo-navidad-proconsi/",
+    "categoria": "tecnologia",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-26T11:18:43Z"
+ "actualizado": "2026-12-27T07:11:14Z"
 }

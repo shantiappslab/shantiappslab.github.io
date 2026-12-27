@@ -928,5 +928,30 @@
   "fecha": "2026-12-26",
   "resultado": "descartado",
   "motivo": "página de evento sin sorteo identificable ni bases; no se pudo leer"
+ },
+ "https://orujodegalicia.org/sorteo-de-navidad-2026/": {
+  "fecha": "2026-12-27",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://proconsi.com/sorteo-navidad-proconsi/": {
+  "fecha": "2026-12-27",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://rufinonavarro.com/base-sorteo-vive-ilusion-navidad-con-rufino-navarro/": {
+  "fecha": "2026-12-27",
+  "resultado": "descartado",
+  "motivo": "solo presencial en un showroom de Torrejón de Ardoz, no abierto a toda España"
+ },
+ "https://www.pedro-munoz.es/comunicacion/noticias/llega-el-gran-sorteo-de-la-navidad-dentro-de-si-es-en-pedro-munoz-mejor/": {
+  "fecha": "2026-12-27",
+  "resultado": "descartado",
+  "motivo": "campaña local con compra en comercios"
+ },
+ "https://www.elsaltodiario.com/promociones/un-extra-dulzura-empezar-2027-sorteamos-cinco-lotes-chocolate-artesano-socias": {
+  "fecha": "2026-12-27",
+  "resultado": "descartado",
+  "motivo": "solo para socias"
  }
 }
