@@ -2684,7 +2684,89 @@
     "detalle": "200",
     "fallos": 0
    }
+  },
+  {
+   "id": "fdac075148ddae12",
+   "url": "https://www.imaway.es/blog/sorteos/",
+   "titulo": "Sortean una maleta de cabina y una mochila Roncato entre quienes contraten un seguro de viaje",
+   "organizador": "Prestima, S.L. (Imaway)",
+   "premio": "Maleta de cabina Roncato B-FLYING y mochila IRONIK 2.0 (unos 231 €)",
+   "fecha_fin": "2027-01-07",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-28",
+   "ficha": {
+    "url": "https://www.imaway.es/blog/sorteos/",
+    "titulo": "Sortean una maleta de cabina y una mochila Roncato entre quienes contraten un seguro de viaje",
+    "organizador": "Prestima, S.L. (Imaway)",
+    "premio": "Maleta de cabina Roncato B-FLYING y mochila IRONIK 2.0 (unos 231 €)",
+    "valor_estimado_eur": 231.0,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-12-14",
+    "fecha_fin": "2027-01-07",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": true,
+    "requisitos": [
+     {
+      "tipo": "codigo_o_ticket_compra",
+      "descripcion": "Contratar una póliza de seguro de viaje en imaway.es durante la promoción; debe estar pagada y vigente el día del sorteo"
+     }
+    ],
+    "url_participacion": "https://www.imaway.es/",
+    "url_bases_legales": "https://www.imaway.es/wp-content/uploads/2026/12/TERMINOS-Y-CONDICIONES-DEL-SORTEO-ANO-NUEVO-VIAJES-NUEVOS-GANA-UNA-MALETA-DE-CABINA-Y-MOCHILA-RONCATO-AL-CONTRATAR-TU-POLIZA-IMAWAY-1.pdf",
+    "categoria": "viajes",
+    "esfuerzo": "alto",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "b64b6b5fca8b0431",
+   "url": "https://www.civitatis.com/blog/bases-legales-concurso-encuentra-las-parejas/",
+   "titulo": "Concurso de memoria de Civitatis: dos vales de 500 € para viajar",
+   "organizador": "Civitatis Tours S.L.",
+   "premio": "2 vales de descuento de 500 € cada uno para el wallet de Civitatis (caducan el 31/03/2027)",
+   "fecha_fin": "2027-01-10",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-28",
+   "ficha": {
+    "url": "https://www.civitatis.com/blog/bases-legales-concurso-encuentra-las-parejas/",
+    "titulo": "Concurso de memoria de Civitatis: dos vales de 500 € para viajar",
+    "organizador": "Civitatis Tours S.L.",
+    "premio": "2 vales de descuento de 500 € cada uno para el wallet de Civitatis (caducan el 31/03/2027)",
+    "valor_estimado_eur": 1000.0,
+    "numero_ganadores": 2,
+    "fecha_inicio": "2026-12-28",
+    "fecha_fin": "2027-01-10",
+    "ambito": "Internacional para público hispanohablante (incluye España)",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Estar registrado en la web de Civitatis"
+     },
+     {
+      "tipo": "otro",
+      "descripcion": "Jugar a «Memory Cards» desde Mi Cuenta - Concursos (web o app): una sola oportunidad por persona"
+     }
+    ],
+    "url_participacion": "https://www.civitatis.com/blog/bases-legales-concurso-encuentra-las-parejas/",
+    "url_bases_legales": "https://www.civitatis.com/blog/bases-legales-concurso-encuentra-las-parejas/",
+    "categoria": "viajes",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-27T11:28:28Z"
+ "actualizado": "2026-12-28T07:11:33Z"
 }

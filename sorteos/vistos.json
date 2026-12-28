@@ -953,5 +953,35 @@
   "fecha": "2026-12-27",
   "resultado": "descartado",
   "motivo": "solo para socias"
+ },
+ "https://www.imaway.es/blog/sorteos/": {
+  "fecha": "2026-12-28",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.civitatis.com/blog/bases-legales-concurso-encuentra-las-parejas/": {
+  "fecha": "2026-12-28",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://survivorstravel.com/sorteo/": {
+  "fecha": "2026-12-28",
+  "resultado": "descartado",
+  "motivo": "no se explica cómo conseguir la papeleta; mecánica poco clara"
+ },
+ "https://lagrancestadelamancha.es/": {
+  "fecha": "2026-12-28",
+  "resultado": "descartado",
+  "motivo": "hay que comprar papeletas de pago"
+ },
+ "https://www.pedro-munoz.es/wp-content/uploads/2026/11/BASES-2026-2027-SI-ES-EN-PEDRO-MUNOZ-MEJOR.pdf": {
+  "fecha": "2026-12-28",
+  "resultado": "descartado",
+  "motivo": "promoción local de comercios, papeletas por compra"
+ },
+ "https://aportamas.vidacaixa.es/sorteo-2026_-viaje-de-tus-sue%C3%B1os_noticia": {
+  "fecha": "2026-12-28",
+  "resultado": "descartado",
+  "motivo": "la web devolvió 503; no se pudo leer"
  }
 }
