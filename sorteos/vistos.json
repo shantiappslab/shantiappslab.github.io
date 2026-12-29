@@ -983,5 +983,30 @@
   "fecha": "2026-12-28",
   "resultado": "descartado",
   "motivo": "la web devolvió 503; no se pudo leer"
+ },
+ "https://www.apalmeria-agendacultural.com/sorteo-puerto-almeria-balearia-viaje-melilla-bases-navidad/": {
+  "fecha": "2026-12-29",
+  "resultado": "descartado",
+  "motivo": "participación solo por Instagram, sin web oficial con bases legibles ni edad/ámbito"
+ },
+ "https://www.musaat.es/wp-content/uploads/2026/10/Bases-legales_sorteo-formalizacion-2027.pdf": {
+  "fecha": "2026-12-29",
+  "resultado": "descartado",
+  "motivo": "solo para mutualistas que renuevan su seguro; no abierto al público"
+ },
+ "https://www.roomsmadrid.es/sorteo-iphone": {
+  "fecha": "2026-12-29",
+  "resultado": "descartado",
+  "motivo": "requiere consumo de 80 € en hotel y no publica bases"
+ },
+ "https://www.carrefour.es/bases-legales-aniversario.e": {
+  "fecha": "2026-12-29",
+  "resultado": "descartado",
+  "motivo": "la web devuelve 403 y es una ruleta de octubre 2026 ligada a compra"
+ },
+ "https://www.coca-cola.com/us/es/legal/sorteo-navideno-de-coca-cola": {
+  "fecha": "2026-12-29",
+  "resultado": "descartado",
+  "motivo": "promoción de EE. UU., no España"
  }
 }
