@@ -1008,5 +1008,15 @@
   "fecha": "2026-12-29",
   "resultado": "descartado",
   "motivo": "promoción de EE. UU., no España"
+ },
+ "https://www.reasonwhy.es/actualidad/sorteo-premio-retransmision-campanadas-atresmedia": {
+  "fecha": "2026-12-30",
+  "resultado": "descartado",
+  "motivo": "noticia sobre Atresmedia, sin bases ni fechas oficiales; no hay inscripción"
+ },
+ "https://www.abanca.com/es/tarjetas/tarjetas-credito/promocion-viajes": {
+  "fecha": "2026-12-30",
+  "resultado": "descartado",
+  "motivo": "no abre (404) y no menciona la promoción Cannes de la pista"
  }
 }

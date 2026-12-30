@@ -1660,7 +1660,7 @@
   "fecha_protocolo": "2026-12-23",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04908.pdf/2ee194cb-628c-0f8e-37af-69c8e6700bff?version=1.0&t=1798538085927&download=true",
-  "estado": "nueva",
+  "estado": "sin_web",
   "url_oficial": null,
   "detectada": "2026-12-29"
  },
@@ -1690,7 +1690,7 @@
   "fecha_protocolo": "2026-12-24",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04906.pdf/d868a65d-ff72-cb4e-b00e-6aa956a75feb?version=1.0&t=1798535265092&download=true",
-  "estado": "nueva",
+  "estado": "sin_web",
   "url_oficial": null,
   "detectada": "2026-12-29"
  },
@@ -1705,7 +1705,7 @@
   "fecha_protocolo": "2026-12-24",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04905.pdf/07db3ac4-a4e7-d3dd-ac48-02edefcb7a21?version=1.0&t=1798534911294&download=true",
-  "estado": "nueva",
+  "estado": "sin_web",
   "url_oficial": null,
   "detectada": "2026-12-29"
  },
@@ -1750,7 +1750,7 @@
   "fecha_protocolo": "2026-12-29",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04902.pdf/b68709bc-b6fd-7bc4-ddc7-40019b595174?version=1.0&t=1798533842103&download=true",
-  "estado": "nueva",
+  "estado": "sin_web",
   "url_oficial": null,
   "detectada": "2026-12-29"
  },
@@ -1765,7 +1765,7 @@
   "fecha_protocolo": "2026-12-17",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04901.pdf/667a5f45-3542-8882-9a31-432c456af0d1?version=1.0&t=1798533652082&download=true",
-  "estado": "nueva",
+  "estado": "sin_web",
   "url_oficial": null,
   "detectada": "2026-12-29"
  },
@@ -1780,7 +1780,7 @@
   "fecha_protocolo": "2026-12-17",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04900.pdf/a6362c4b-39f0-4955-9b0d-f1822b9607dc?version=1.0&t=1798533440901&download=true",
-  "estado": "nueva",
+  "estado": "sin_web",
   "url_oficial": null,
   "detectada": "2026-12-29"
  },
@@ -1795,7 +1795,7 @@
   "fecha_protocolo": "2026-12-21",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04899.pdf/2be8bff2-cd54-2d1e-1391-cae545e61c79?version=1.0&t=1798533111205&download=true",
-  "estado": "nueva",
+  "estado": "sin_web",
   "url_oficial": null,
   "detectada": "2026-12-29"
  },
@@ -1825,7 +1825,7 @@
   "fecha_protocolo": "2026-12-18",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04897.pdf/a04e8965-1109-ff20-440e-4a0e0685ab69?version=1.0&t=1798532537958&download=true",
-  "estado": "nueva",
+  "estado": "sin_web",
   "url_oficial": null,
   "detectada": "2026-12-29"
  },
@@ -1840,7 +1840,7 @@
   "fecha_protocolo": "2026-12-28",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04896.pdf/36efb01b-d47c-cb7f-3e51-408608ac099b?version=1.0&t=1798532142207&download=true",
-  "estado": "nueva",
+  "estado": "sin_web",
   "url_oficial": null,
   "detectada": "2026-12-29"
  },
@@ -1870,7 +1870,7 @@
   "fecha_protocolo": "2026-12-23",
   "colegio": "Colegio Notarial de Cataluña",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04894.pdf/29d02de0-d3f5-68f5-3465-460f4c44dc75?version=1.0&t=1798531028846&download=true",
-  "estado": "nueva",
+  "estado": "sin_web",
   "url_oficial": null,
   "detectada": "2026-12-29"
  },
@@ -1885,7 +1885,7 @@
   "fecha_protocolo": "2026-12-23",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04893.pdf/8229dff6-2112-732f-2adf-ad0d15252ad3?version=1.0&t=1798530826765&download=true",
-  "estado": "nueva",
+  "estado": "sin_web",
   "url_oficial": null,
   "detectada": "2026-12-29"
  }
