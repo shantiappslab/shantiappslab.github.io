@@ -190,7 +190,7 @@
   "fecha_protocolo": "2026-11-27",
   "colegio": "Colegio Notarial de Galicia",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04771.pdf/dfdae332-6dd2-4540-1f35-955799b2bbc3?version=1.0&t=1796036543394&download=true",
-  "estado": "sin_web",
+  "estado": "caducada",
   "url_oficial": null,
   "detectada": "2026-12-02"
  },
@@ -655,7 +655,7 @@
   "fecha_protocolo": "2026-12-03",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04806.pdf/baea7b07-13a4-d418-70df-236981838e08?version=1.0&t=1796805909660&download=true",
-  "estado": "sin_web",
+  "estado": "caducada",
   "url_oficial": null,
   "detectada": "2026-12-09"
  },
@@ -685,7 +685,7 @@
   "fecha_protocolo": "2026-12-03",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04804.pdf/f837d011-1980-60e6-2fdf-ac47c5e73fcb?version=1.0&t=1796805566966&download=true",
-  "estado": "sin_web",
+  "estado": "caducada",
   "url_oficial": null,
   "detectada": "2026-12-09"
  },
