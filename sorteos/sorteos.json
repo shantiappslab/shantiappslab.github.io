@@ -2778,7 +2778,93 @@
     "detalle": "200",
     "fallos": 0
    }
+  },
+  {
+   "id": "f4d487603da229b5",
+   "url": "https://www.digimobil.es/bases/sponsorship-digiconlosrayistas-camisetas-oct26",
+   "titulo": "Regalan 1.000 camisetas del Rayo Vallecano a nuevos clientes de fibra de Digi",
+   "organizador": "DIGI Spain Telecom, S.A.",
+   "premio": "Camiseta oficial de la segunda equipación 26/27 del Rayo Vallecano (talla M, L o XL)",
+   "fecha_fin": "2027-01-31",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-31",
+   "ficha": {
+    "url": "https://www.digimobil.es/bases/sponsorship-digiconlosrayistas-camisetas-oct26",
+    "titulo": "Regalan 1.000 camisetas del Rayo Vallecano a nuevos clientes de fibra de Digi",
+    "organizador": "DIGI Spain Telecom, S.A.",
+    "premio": "Camiseta oficial de la segunda equipación 26/27 del Rayo Vallecano (talla M, L o XL)",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1000,
+    "fecha_inicio": null,
+    "fecha_fin": "2027-01-31",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": true,
+    "requisitos": [
+     {
+      "tipo": "otro",
+      "descripcion": "Contratar el servicio de fibra de Digi como nuevo cliente durante la promoción"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Rellenar el formulario de participación en digimobil.es/digiconlosblanquinegros con los datos de la contratación"
+     }
+    ],
+    "url_participacion": "https://www.digimobil.es/digiconlosblanquinegros/registro",
+    "url_bases_legales": "https://www.digimobil.es/bases/sponsorship-digiconlosrayistas-camisetas-oct26",
+    "categoria": "deporte",
+    "esfuerzo": "alto",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
+  },
+  {
+   "id": "f760e34c6ccb08d9",
+   "url": "https://www.digimobil.es/bases/sponsorship-digiconlospucelanos-camisetas-oct26",
+   "titulo": "Sortean 100 camisetas del Real Valladolid entre nuevos clientes de fibra de Digi",
+   "organizador": "DIGI Spain Telecom, S.A.",
+   "premio": "Camiseta oficial de la primera equipación 26/27 del Real Valladolid CF (talla S, M, L o XL)",
+   "fecha_fin": "2027-01-31",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2026-12-31",
+   "ficha": {
+    "url": "https://www.digimobil.es/bases/sponsorship-digiconlospucelanos-camisetas-oct26",
+    "titulo": "Sortean 100 camisetas del Real Valladolid entre nuevos clientes de fibra de Digi",
+    "organizador": "DIGI Spain Telecom, S.A.",
+    "premio": "Camiseta oficial de la primera equipación 26/27 del Real Valladolid CF (talla S, M, L o XL)",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 100,
+    "fecha_inicio": null,
+    "fecha_fin": "2027-01-31",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": true,
+    "requisitos": [
+     {
+      "tipo": "otro",
+      "descripcion": "Contratar el servicio de fibra de Digi como nuevo cliente durante la promoción"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Rellenar el formulario de participación en la web de la promoción con los datos de la contratación"
+     }
+    ],
+    "url_participacion": "https://www.digimobil.es/digiconlospucelanos/registro",
+    "url_bases_legales": "https://www.digimobil.es/bases/sponsorship-digiconlospucelanos-camisetas-oct26",
+    "categoria": "deporte",
+    "esfuerzo": "alto",
+    "senales_estafa": [],
+    "confianza": "media"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2026-12-30T12:20:10Z"
+ "actualizado": "2026-12-31T07:11:54Z"
 }

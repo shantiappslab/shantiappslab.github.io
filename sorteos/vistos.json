@@ -1018,5 +1018,20 @@
   "fecha": "2026-12-30",
   "resultado": "descartado",
   "motivo": "no abre (404) y no menciona la promoción Cannes de la pista"
+ },
+ "https://www.digimobil.es/bases/sponsorship-digiconlosrayistas-camisetas-oct26": {
+  "fecha": "2026-12-31",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.digimobil.es/bases/sponsorship-digiconlospucelanos-camisetas-oct26": {
+  "fecha": "2026-12-31",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.atlantisaquarium-madrid.es/content/dam/mxa/files/Bases%20legales%20del%20sorteo%20Pirata.pdf": {
+  "fecha": "2026-12-31",
+  "resultado": "descartado",
+  "motivo": "terminó el 2 de enero de 2026 y era por Instagram"
  }
 }
