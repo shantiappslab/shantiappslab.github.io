@@ -206,7 +206,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -264,7 +264,7 @@
    "organizador": "Royal (Mondelēz International)",
    "premio": "23 Thermomix",
    "fecha_fin": "2026-12-31",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "creado": "2026-12-02",
@@ -317,7 +317,7 @@
    "organizador": "GnG (talleres)",
    "premio": "iPad A16 Wi-Fi de 128 GB con Apple Pencil USB-C",
    "fecha_fin": "2026-12-31",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "creado": "2026-12-02",
@@ -451,7 +451,7 @@
    "notario": null,
    "pais": "ES",
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -716,7 +716,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -769,7 +769,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1034,7 +1034,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1194,7 +1194,7 @@
    "organizador": "Santa Lucía, S.A., Compañía de Seguros y Reaseguros",
    "premio": "5 tarjetas de pago Visa/Mastercard de 2.000 € cada una",
    "fecha_fin": "2026-12-31",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -1549,7 +1549,7 @@
    "organizador": "Línea Directa Aseguradora, S.A.",
    "premio": "Reembolso de un año de hipoteca (12 cuotas), hasta 12.000 € netos; la aseguradora asume el IRPF",
    "fecha_fin": "2026-12-31",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -1785,7 +1785,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -1798,7 +1798,7 @@
    "organizador": "Aby Marketing Dreams, S.L.",
    "premio": "Tarjeta regalo de 250 € enviada por email (las bases titulan el sorteo como patinete eléctrico, pero describen una tarjeta regalo)",
    "fecha_fin": "2026-12-31",
-   "estado": "activo",
+   "estado": "finalizado",
    "votos": 0,
    "origen": "bot",
    "pais": "ES",
@@ -2046,7 +2046,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2091,7 +2091,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "dudoso",
     "detalle": "HTTP 406",
     "fallos": 0
@@ -2189,7 +2189,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2238,7 +2238,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2287,7 +2287,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2336,7 +2336,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2381,7 +2381,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2430,7 +2430,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2479,7 +2479,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2528,7 +2528,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2577,7 +2577,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2634,7 +2634,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2679,7 +2679,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2724,7 +2724,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2773,7 +2773,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2822,7 +2822,7 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
@@ -2871,12 +2871,12 @@
    },
    "notario": null,
    "enlace": {
-    "comprobado": "2026-12-31",
+    "comprobado": "2027-01-01",
     "estado": "ok",
     "detalle": "200",
     "fallos": 0
    }
   }
  ],
- "actualizado": "2026-12-31T12:45:11Z"
+ "actualizado": "2027-01-01T13:15:14Z"
 }
