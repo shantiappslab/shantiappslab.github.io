@@ -1810,8 +1810,8 @@
   "fecha_protocolo": "2026-12-28",
   "colegio": "Colegio Notarial de Madrid",
   "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04898.pdf/2cfd9836-d9ed-93e2-34b0-8218c2d75648?version=1.0&t=1798532771977&download=true",
-  "estado": "nueva",
-  "url_oficial": null,
+  "estado": "con_web",
+  "url_oficial": "https://www.suchard.es/",
   "detectada": "2026-12-29"
  },
  {

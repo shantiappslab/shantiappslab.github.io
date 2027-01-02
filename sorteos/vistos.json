@@ -105,9 +105,9 @@
   "motivo": "no es un sorteo (oferta comercial) y es de 2025"
  },
  "https://www.lacoste.com/es/fw26-padel-sorteo.html": {
-  "fecha": "2026-12-03",
+  "fecha": "2027-01-02",
   "resultado": "descartado",
-  "motivo": "no se pudo abrir (403)"
+  "motivo": "no se puede abrir (403)"
  },
  "https://www.viena.es/es/concurs/participa": {
   "fecha": "2026-12-03",
@@ -1033,5 +1033,50 @@
   "fecha": "2026-12-31",
   "resultado": "descartado",
   "motivo": "terminó el 2 de enero de 2026 y era por Instagram"
+ },
+ "https://www.elespanol.com/mujer/comunidad/experiencias__eventos_y_sorteos/secret-secreto-miriam-llantada-conseguir-brushing-peluqueria/1_2344.html": {
+  "fecha": "2027-01-02",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/vive-preestreno-asterix-reino-nubia-kinepolis-madrid/1_2348.html": {
+  "fecha": "2027-01-02",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/disfruta-palco-bernabeu-vive-real-madrid-lask/1_2347.html": {
+  "fecha": "2027-01-02",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/vive-metropolitano-partidazo-atletico-madrid-real-sociedad/1_2346.html": {
+  "fecha": "2027-01-02",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/vive-enero-experiencia-unica-the-island-neverland/1_2334.html": {
+  "fecha": "2027-01-02",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/vive-metropolitano-partidazo-atletico-madrid-racing-santander/1_2333.html": {
+  "fecha": "2027-01-02",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/real-madrid-levante-vive-partidazo-bernabeu/1_2331.html": {
+  "fecha": "2027-01-02",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://gurudelpadel.com/sorteo/": {
+  "fecha": "2027-01-02",
+  "resultado": "publicado",
+  "motivo": ""
+ },
+ "https://www.elespanol.com/zona_n/sorteos/londres-butaca-llega-hamlet-cine-yelmo/1_2319.html": {
+  "fecha": "2027-01-02",
+  "resultado": "descartado",
+  "motivo": "fecha de fin incoherente (14 de enero de 2026, anterior al inicio)"
  }
 }

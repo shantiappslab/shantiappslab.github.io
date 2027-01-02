@@ -203,7 +203,17 @@
     "senales_estafa": [],
     "confianza": "alta"
    },
-   "notario": null,
+   "notario": {
+    "empresa": "MONDELEZ ESPAÑA SERVICES, S.L.U.",
+    "promocion": "SORTEO NAVIDEÑO SUCHARD 2026",
+    "inicio": "2026-09-01",
+    "fin": "2027-01-06",
+    "notario": "Pablo Jacinto Ramallo Taboada",
+    "protocolo": "5433",
+    "fecha_protocolo": "2026-12-28",
+    "colegio": "Colegio Notarial de Madrid",
+    "url_bases": "https://www.notariado.org/portal/documents/176535/48575331/000_04898.pdf/2cfd9836-d9ed-93e2-34b0-8218c2d75648?version=1.0&t=1798532771977&download=true"
+   },
    "pais": "ES",
    "enlace": {
     "comprobado": "2027-01-01",
@@ -2876,7 +2886,379 @@
     "detalle": "200",
     "fallos": 0
    }
+  },
+  {
+   "id": "c69d4fdfbd0a61ab",
+   "url": "https://www.elespanol.com/mujer/comunidad/experiencias__eventos_y_sorteos/secret-secreto-miriam-llantada-conseguir-brushing-peluqueria/1_2344.html",
+   "titulo": "Sortean un pack de The Secret Brush y The Secret Bag de Miriam Llantada",
+   "organizador": "El León de El Español Publicaciones",
+   "premio": "1 pack con cepillo The Secret Brush y estuche The Secret Bag",
+   "fecha_fin": "2027-01-24",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2027-01-02",
+   "ficha": {
+    "url": "https://www.elespanol.com/mujer/comunidad/experiencias__eventos_y_sorteos/secret-secreto-miriam-llantada-conseguir-brushing-peluqueria/1_2344.html",
+    "titulo": "Sortean un pack de The Secret Brush y The Secret Bag de Miriam Llantada",
+    "organizador": "El León de El Español Publicaciones",
+    "premio": "1 pack con cepillo The Secret Brush y estuche The Secret Bag",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-12-24",
+    "fecha_fin": "2027-01-24",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Estar registrado en la Comunidad de Magas de El Español"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página con provincia y fecha"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/mujer/comunidad/experiencias__eventos_y_sorteos/secret-secreto-miriam-llantada-conseguir-brushing-peluqueria/1_2344.html",
+    "url_bases_legales": "https://www.elespanol.com/mujer/comunidad/experiencias__eventos_y_sorteos/secret-secreto-miriam-llantada-conseguir-brushing-peluqueria/1_2344.html",
+    "categoria": "belleza",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "949c77fa9749527b",
+   "url": "https://www.elespanol.com/zona_n/sorteos/vive-preestreno-asterix-reino-nubia-kinepolis-madrid/1_2348.html",
+   "titulo": "Sortean 5 packs con invitación cuádruple al preestreno de Astérix en Madrid",
+   "organizador": "El León de El Español Publicaciones",
+   "premio": "5 packs: invitación cuádruple al preestreno, peluche, camiseta infantil, mochila y libro",
+   "fecha_fin": "2027-01-07",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2027-01-02",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/vive-preestreno-asterix-reino-nubia-kinepolis-madrid/1_2348.html",
+    "titulo": "Sortean 5 packs con invitación cuádruple al preestreno de Astérix en Madrid",
+    "organizador": "El León de El Español Publicaciones",
+    "premio": "5 packs: invitación cuádruple al preestreno, peluche, camiseta infantil, mochila y libro",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 5,
+    "fecha_inicio": null,
+    "fecha_fin": "2027-01-07",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página con provincia y fecha"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/vive-preestreno-asterix-reino-nubia-kinepolis-madrid/1_2348.html",
+    "url_bases_legales": "https://www.elespanol.com/zona_n/sorteos/vive-preestreno-asterix-reino-nubia-kinepolis-madrid/1_2348.html",
+    "categoria": "experiencias",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "ac91cdb3643cdd2b",
+   "url": "https://www.elespanol.com/zona_n/sorteos/disfruta-palco-bernabeu-vive-real-madrid-lask/1_2347.html",
+   "titulo": "Sortean una entrada doble VIP para el Real Madrid - LASK en el Bernabéu",
+   "organizador": "El León de El Español Publicaciones",
+   "premio": "1 entrada doble VIP para Real Madrid - LASK (19/01/2027, Champions)",
+   "fecha_fin": "2027-01-14",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2027-01-02",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/disfruta-palco-bernabeu-vive-real-madrid-lask/1_2347.html",
+    "titulo": "Sortean una entrada doble VIP para el Real Madrid - LASK en el Bernabéu",
+    "organizador": "El León de El Español Publicaciones",
+    "premio": "1 entrada doble VIP para Real Madrid - LASK (19/01/2027, Champions)",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": null,
+    "fecha_fin": "2027-01-14",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página con provincia y fecha"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/disfruta-palco-bernabeu-vive-real-madrid-lask/1_2347.html",
+    "url_bases_legales": "https://www.elespanol.com/zona_n/sorteos/disfruta-palco-bernabeu-vive-real-madrid-lask/1_2347.html",
+    "categoria": "deporte",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "6456545486f1d209",
+   "url": "https://www.elespanol.com/zona_n/sorteos/vive-metropolitano-partidazo-atletico-madrid-real-sociedad/1_2346.html",
+   "titulo": "Sortean una entrada doble VIP para el Atlético - Real Sociedad",
+   "organizador": "El León de El Español Publicaciones",
+   "premio": "1 entrada doble VIP para Atlético de Madrid - Real Sociedad (17/01/2027)",
+   "fecha_fin": "2027-01-14",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2027-01-02",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/vive-metropolitano-partidazo-atletico-madrid-real-sociedad/1_2346.html",
+    "titulo": "Sortean una entrada doble VIP para el Atlético - Real Sociedad",
+    "organizador": "El León de El Español Publicaciones",
+    "premio": "1 entrada doble VIP para Atlético de Madrid - Real Sociedad (17/01/2027)",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-12-29",
+    "fecha_fin": "2027-01-14",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página con provincia y fecha"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/vive-metropolitano-partidazo-atletico-madrid-real-sociedad/1_2346.html",
+    "url_bases_legales": "https://www.elespanol.com/zona_n/sorteos/vive-metropolitano-partidazo-atletico-madrid-real-sociedad/1_2346.html",
+    "categoria": "deporte",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "28655c1f242b9f89",
+   "url": "https://www.elespanol.com/zona_n/sorteos/vive-enero-experiencia-unica-the-island-neverland/1_2334.html",
+   "titulo": "Sortean 28 entradas cuádruples para The Island of Neverland en Madrid",
+   "organizador": "El León de El Español Publicaciones",
+   "premio": "28 entradas cuádruples para la sesión del 17/01/2027, 12:30 h",
+   "fecha_fin": "2027-01-13",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2027-01-02",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/vive-enero-experiencia-unica-the-island-neverland/1_2334.html",
+    "titulo": "Sortean 28 entradas cuádruples para The Island of Neverland en Madrid",
+    "organizador": "El León de El Español Publicaciones",
+    "premio": "28 entradas cuádruples para la sesión del 17/01/2027, 12:30 h",
+    "valor_estimado_eur": null,
+    "numero_ganadores": null,
+    "fecha_inicio": "2026-12-16",
+    "fecha_fin": "2027-01-13",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página con provincia y fecha"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/vive-enero-experiencia-unica-the-island-neverland/1_2334.html",
+    "url_bases_legales": "https://www.elespanol.com/zona_n/sorteos/vive-enero-experiencia-unica-the-island-neverland/1_2334.html",
+    "categoria": "experiencias",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "f2f705fb429bb432",
+   "url": "https://www.elespanol.com/zona_n/sorteos/vive-metropolitano-partidazo-atletico-madrid-racing-santander/1_2333.html",
+   "titulo": "Sortean una entrada doble VIP para el Atlético - Racing de Santander",
+   "organizador": "El León de El Español Publicaciones",
+   "premio": "1 entrada doble VIP para Atlético de Madrid - Racing de Santander",
+   "fecha_fin": "2027-01-07",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2027-01-02",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/vive-metropolitano-partidazo-atletico-madrid-racing-santander/1_2333.html",
+    "titulo": "Sortean una entrada doble VIP para el Atlético - Racing de Santander",
+    "organizador": "El León de El Español Publicaciones",
+    "premio": "1 entrada doble VIP para Atlético de Madrid - Racing de Santander",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": "2026-12-15",
+    "fecha_fin": "2027-01-07",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página con provincia y fecha"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/vive-metropolitano-partidazo-atletico-madrid-racing-santander/1_2333.html",
+    "url_bases_legales": "https://www.elespanol.com/zona_n/sorteos/vive-metropolitano-partidazo-atletico-madrid-racing-santander/1_2333.html",
+    "categoria": "deporte",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "7ed491de52c7b040",
+   "url": "https://www.elespanol.com/zona_n/sorteos/real-madrid-levante-vive-partidazo-bernabeu/1_2331.html",
+   "titulo": "Sortean una entrada doble VIP para el Real Madrid - Levante",
+   "organizador": "El León de El Español Publicaciones",
+   "premio": "1 entrada doble VIP para Real Madrid - Levante (Jornada 19 de Liga)",
+   "fecha_fin": "2027-01-07",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2027-01-02",
+   "ficha": {
+    "url": "https://www.elespanol.com/zona_n/sorteos/real-madrid-levante-vive-partidazo-bernabeu/1_2331.html",
+    "titulo": "Sortean una entrada doble VIP para el Real Madrid - Levante",
+    "organizador": "El León de El Español Publicaciones",
+    "premio": "1 entrada doble VIP para Real Madrid - Levante (Jornada 19 de Liga)",
+    "valor_estimado_eur": null,
+    "numero_ganadores": 1,
+    "fecha_inicio": null,
+    "fecha_fin": "2027-01-07",
+    "ambito": "España",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "registro_web",
+      "descripcion": "Ser suscriptor de El Español o darse de alta como tal"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Completar el formulario de la página con provincia y fecha"
+     },
+     {
+      "tipo": "responder_pregunta",
+      "descripcion": "Responder correctamente a las preguntas"
+     }
+    ],
+    "url_participacion": "https://www.elespanol.com/zona_n/sorteos/real-madrid-levante-vive-partidazo-bernabeu/1_2331.html",
+    "url_bases_legales": "https://www.elespanol.com/zona_n/sorteos/real-madrid-levante-vive-partidazo-bernabeu/1_2331.html",
+    "categoria": "deporte",
+    "esfuerzo": "bajo",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
+  },
+  {
+   "id": "e54769ae1b87b844",
+   "url": "https://gurudelpadel.com/sorteo/",
+   "titulo": "Sortean 3 cajas GurudelPadel Academy Pro con 74 vídeos de técnica",
+   "organizador": "GurudelPadel Stella Sports Hub, S.L.",
+   "premio": "3 premios: caja GurudelPadel Academy Pro con código para 74 vídeos de Íñigo Jofre",
+   "fecha_fin": "2027-01-03",
+   "estado": "activo",
+   "votos": 0,
+   "origen": "bot",
+   "pais": "ES",
+   "creado": "2027-01-02",
+   "ficha": {
+    "url": "https://gurudelpadel.com/sorteo/",
+    "titulo": "Sortean 3 cajas GurudelPadel Academy Pro con 74 vídeos de técnica",
+    "organizador": "GurudelPadel Stella Sports Hub, S.L.",
+    "premio": "3 premios: caja GurudelPadel Academy Pro con código para 74 vídeos de Íñigo Jofre",
+    "valor_estimado_eur": 49.99,
+    "numero_ganadores": 3,
+    "fecha_inicio": "2026-12-14",
+    "fecha_fin": "2027-01-03",
+    "ambito": "España peninsular y Baleares",
+    "edad_minima": 18,
+    "requiere_compra": false,
+    "requisitos": [
+     {
+      "tipo": "otro",
+      "descripcion": "Encontrar las tres estrellas escondidas en los perfiles de pádel en gurudelpadel.com/universo"
+     },
+     {
+      "tipo": "rellenar_formulario",
+      "descripcion": "Pulsar una estrella y enviar nombre, email y aceptación de las bases"
+     }
+    ],
+    "url_participacion": "https://gurudelpadel.com/universo",
+    "url_bases_legales": "https://gurudelpadel.com/sorteo/",
+    "categoria": "deporte",
+    "esfuerzo": "medio",
+    "senales_estafa": [],
+    "confianza": "alta"
+   },
+   "notario": null
   }
  ],
- "actualizado": "2027-01-01T13:15:14Z"
+ "actualizado": "2027-01-02T07:11:57Z"
 }
